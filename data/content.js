@@ -40,7 +40,7 @@ window.WALLETLENS_CONTENT = {
           date: "December 2026",
           groups: [
             {
-              title: "Features for {badge} subscribers",
+              title: "For {badge} subscribers",
               badge: "business",
               items: [
                 "Group expenses by business trip or project with dates, reporting currency, and clear settlement status.",
@@ -51,7 +51,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Features for {badge} subscribers",
+              title: "For {badge} subscribers",
               badge: "pro",
               items: [
                 "Generate polished PDF reports with a summary, category breakdown, VAT/tax table, and numbered receipt attachments.",
@@ -63,7 +63,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Features for all users",
+              title: "For everyone",
               items: [
                 "Extract VAT, tax amounts, merchant tax IDs, and purchase country/city automatically on your device.",
                 "Enjoy next-generation local merchant learning that remembers your preferred store names and categories.",
@@ -118,7 +118,7 @@ window.WALLETLENS_CONTENT = {
           date: "Декабрь 2026",
           groups: [
             {
-              title: "Функции для подписчиков {badge}",
+              title: "Для подписчиков {badge}",
               badge: "business",
               items: [
                 "Объединяйте расходы по командировкам и проектам с датами, валютой отчёта и наглядным статусом расчёта.",
@@ -129,7 +129,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Функции для подписчиков {badge}",
+              title: "Для подписчиков {badge}",
               badge: "pro",
               items: [
                 "Формируйте аккуратные PDF-отчёты с итоговой сводкой, разбивкой по категориям, налоговой таблицей (НДС) и пронумерованными чеками.",
@@ -141,7 +141,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Функции для всех пользователей",
+              title: "Для всех пользователей",
               items: [
                 "Автоматическое распознавание НДС, суммы налога, налогового номера продавца, страны и города покупки прямо на устройстве.",
                 "Новое поколение локального автообучения запоминает привычные названия магазинов и категории.",
@@ -196,7 +196,7 @@ window.WALLETLENS_CONTENT = {
           date: "Грудень 2026",
           groups: [
             {
-              title: "Функції для підписників {badge}",
+              title: "Для підписників {badge}",
               badge: "business",
               items: [
                 "Об’єднуйте витрати за відрядженнями та проєктами з датами, валютою звіту й прозорим статусом розрахунку.",
@@ -207,7 +207,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Функції для підписників {badge}",
+              title: "Для підписників {badge}",
               badge: "pro",
               items: [
                 "Створюйте охайні PDF-звіти з підсумками, розбивкою за категоріями, податковою таблицею (ПДВ) і пронумерованими чеками.",
@@ -219,7 +219,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Функції для всіх користувачів",
+              title: "Для всіх користувачів",
               items: [
                 "Автоматичне розпізнавання ПДВ, сум податків, податкового номера продавця, країни та міста покупки просто на пристрої.",
                 "Нове покоління локального автонавчання запам’ятовує звичні назви магазинів і категорії.",
@@ -274,7 +274,7 @@ window.WALLETLENS_CONTENT = {
           date: "Dezember 2026",
           groups: [
             {
-              title: "Funktionen für {badge}-Abonnenten",
+              title: "Für {badge}-Abonnenten",
               badge: "business",
               items: [
                 "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Berichtswährung und Abrechnungsstatus.",
@@ -285,7 +285,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funktionen für {badge}-Abonnenten",
+              title: "Für {badge}-Abonnenten",
               badge: "pro",
               items: [
                 "Erstellen Sie strukturierte PDF-Berichte mit Gesamtübersicht, Kategoriesummen, MwSt.-/Steueraufstellung und nummerierten Belegen.",
@@ -297,7 +297,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funktionen für alle Benutzer",
+              title: "Für alle Benutzer",
               items: [
                 "Automatische Erkennung von MwSt., Steuerbeträgen, Steuernummern sowie Land und Stadt des Einkaufs direkt auf dem Gerät.",
                 "Lokales Händler-Lernen der nächsten Generation merkt sich Ihre bevorzugten Namen und Kategorien.",
@@ -352,7 +352,7 @@ window.WALLETLENS_CONTENT = {
           date: "Diciembre de 2026",
           groups: [
             {
-              title: "Funciones para suscriptores de {badge}",
+              title: "Para suscriptores de {badge}",
               badge: "business",
               items: [
                 "Agrupa gastos por viaje de negocios o proyecto con fechas, divisa del informe y estado de liquidación.",
@@ -363,7 +363,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funciones para suscriptores de {badge}",
+              title: "Para suscriptores de {badge}",
               badge: "pro",
               items: [
                 "Genera informes PDF impecables con resumen general, totales por categoría, desglose de IVA/impuestos y recibos numerados.",
@@ -375,7 +375,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funciones para todos los usuarios",
+              title: "Para todos los usuarios",
               items: [
                 "Extrae automáticamente IVA, importes fiscales, NIF/ID fiscal del comercio y país o ciudad directamente en tu dispositivo.",
                 "El aprendizaje local de comercios de nueva generación recuerda tus nombres y categorías preferidas.",
@@ -430,7 +430,7 @@ window.WALLETLENS_CONTENT = {
           date: "Décembre 2026",
           groups: [
             {
-              title: "Fonctionnalités pour les abonnés {badge}",
+              title: "Pour les abonnés {badge}",
               badge: "business",
               items: [
                 "Regroupez vos dépenses par déplacement ou projet avec dates, devise du rapport et statut de règlement.",
@@ -441,7 +441,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Fonctionnalités pour les abonnés {badge}",
+              title: "Pour les abonnés {badge}",
               badge: "pro",
               items: [
                 "Générez des rapports PDF soignés avec synthèse, totaux par catégorie, récapitulatif de TVA/taxes et justificatifs numérotés.",
@@ -453,7 +453,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Fonctionnalités pour tous les utilisateurs",
+              title: "Pour tous les utilisateurs",
               items: [
                 "Extraction automatique de la TVA, des montants de taxe, numéros fiscaux et pays/ville d’achat sur l’appareil.",
                 "Apprentissage local nouvelle génération mémorisant vos noms d’enseignes et catégories préférées.",
@@ -508,7 +508,7 @@ window.WALLETLENS_CONTENT = {
           date: "Dicembre 2026",
           groups: [
             {
-              title: "Funzionalità per gli abbonati {badge}",
+              title: "Per gli abbonati {badge}",
               badge: "business",
               items: [
                 "Raggruppa le spese per trasferta o progetto con date, valuta del report e stato di rimborso sempre chiaro.",
@@ -519,7 +519,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funzionalità per gli abbonati {badge}",
+              title: "Per gli abbonati {badge}",
               badge: "pro",
               items: [
                 "Crea report PDF curati con riepilogo generale, totali per categoria, prospetto IVA/imposte e ricevute numerate.",
@@ -531,7 +531,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funzionalità per tutti gli utenti",
+              title: "Per tutti gli utenti",
               items: [
                 "Estrazione automatica di IVA, imposte, partita IVA dell’esercente e paese/città direttamente sul dispositivo.",
                 "Apprendimento locale di nuova generazione che ricorda nomi e categorie dei tuoi negozi abituali.",
@@ -586,7 +586,7 @@ window.WALLETLENS_CONTENT = {
           date: "2026年12月",
           groups: [
             {
-              title: "{badge} サブスクリプション向けの機能",
+              title: "{badge} 登録者向け",
               badge: "business",
               items: [
                 "出張やプロジェクトごとに経費をまとめ、期間・レポート通貨・精算ステータスを一目で管理できます。",
@@ -597,7 +597,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "{badge} サブスクリプション向けの機能",
+              title: "{badge} 登録者向け",
               badge: "pro",
               items: [
                 "集計サマリー、カテゴリ別内訳、消費税/VAT集計、連番付きレシート一覧を備えた美しいPDFレポートを作成できます。",
@@ -609,7 +609,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "すべてのユーザー向けの機能",
+              title: "すべてのユーザー向け",
               items: [
                 "消費税・VAT、税額、事業者登録番号、購入国・都市をデバイス上で自動抽出します。",
                 "次世代ローカル学習エンジンにより、よく使う店舗名やカテゴリを賢く記憶します。",
@@ -664,7 +664,7 @@ window.WALLETLENS_CONTENT = {
           date: "Grudzień 2026",
           groups: [
             {
-              title: "Funkcje dla subskrybentów {badge}",
+              title: "Dla subskrybentów {badge}",
               badge: "business",
               items: [
                 "Grupuj wydatki według podróży służbowej lub projektu z datami, walutą raportu i czytelnym statusem rozliczenia.",
@@ -675,7 +675,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funkcje dla subskrybentów {badge}",
+              title: "Dla subskrybentów {badge}",
               badge: "pro",
               items: [
                 "Twórz przejrzyste raporty PDF z podsumowaniem, podziałem na kategorie, zestawieniem VAT/podatków i ponumerowanymi paragonami.",
@@ -687,7 +687,7 @@ window.WALLETLENS_CONTENT = {
               ]
             },
             {
-              title: "Funkcje dla wszystkich użytkowników",
+              title: "Dla wszystkich użytkowników",
               items: [
                 "Automatyczne odczytywanie VAT, kwot podatku, numeru NIP/ID sprzedawcy oraz kraju i miasta zakupu na urządzeniu.",
                 "Lokalne uczenie sklepów nowej generacji zapamiętuje Twoje ulubione nazwy i kategorie.",
