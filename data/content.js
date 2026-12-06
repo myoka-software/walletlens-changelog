@@ -93,7 +93,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Private by Default.",
+          lead: "Complete Privacy.",
           text: "No accounts, no cloud servers, and no third-party trackers. All transactions, receipts, OCR recognition, and expense reports stay exclusively on your device, protected by Face ID or Touch ID."
         }
       ]
@@ -172,7 +172,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Приватность по умолчанию.",
+          lead: "Полная приватность.",
           text: "Без аккаунтов, облачных серверов и сторонних трекеров. Вся история операций, чеки, распознавание и отчёты хранятся исключительно локально на Вашем устройстве под защитой Face ID или Touch ID."
         }
       ]
@@ -251,7 +251,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Приватність за замовчуванням.",
+          lead: "Повна приватність.",
           text: "Жодних акаунтів, хмарних серверів і сторонніх трекерів. Усі транзакції, чеки, розпізнавання та звіти зберігаються виключно локально на Вашому пристрої під захистом Face ID або Touch ID."
         }
       ]
@@ -330,7 +330,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Privatsphäre als Standard.",
+          lead: "Volle Privatsphäre.",
           text: "Keine Konten, keine Cloud-Server und keine Tracker von Drittanbietern. Alle Buchungen, Belege, OCR-Erkennung und Abrechnungen bleiben ausschließlich lokal auf Ihrem Gerät — geschützt durch Face ID oder Touch ID."
         }
       ]
@@ -409,7 +409,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Privacidad por defecto.",
+          lead: "Privacidad total.",
           text: "Sin cuentas, sin servidores en la nube y sin rastreadores de terceros. Todo tu historial, recibos, OCR e informes permanecen exclusivamente en tu dispositivo, protegidos con Face ID o Touch ID."
         }
       ]
@@ -488,7 +488,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Confidentialité par défaut.",
+          lead: "Confidentialité totale.",
           text: "Aucun compte, aucun serveur cloud et aucun traceur tiers. Toutes vos opérations, reçus, reconnaissance OCR et notes de frais restent exclusivement sur votre appareil, protégés par Face ID ou Touch ID."
         }
       ]
@@ -567,7 +567,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Privacy per impostazione predefinita.",
+          lead: "Privacy totale.",
           text: "Nessun account, nessun server cloud e nessun tracker di terze parti. Cronologia, ricevute, OCR e note spese rimangono esclusivamente sul tuo dispositivo, protetti da Face ID o Touch ID."
         }
       ]
@@ -646,7 +646,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "デフォルトで完全なプライバシー。",
+          lead: "完全なプライバシー。",
           text: "アカウント登録なし、クラウドサーバーなし、サードパーティ追跡なし。すべての取引、レシート、OCR処理、経費レポートはFace ID / Touch ID保護のもとデバイス内のみに保存されます。"
         }
       ]
@@ -725,7 +725,7 @@ window.WALLETLENS_CONTENT = {
           badge: "pro"
         },
         {
-          lead: "Prywatność w standardzie.",
+          lead: "Pełna prywatność.",
           text: "Bez kont, bez serwerów w chmurze i bez zewnętrznych trackerów. Wszystkie transakcje, paragony, OCR i raporty pozostają wyłącznie lokalnie na Twoim urządzeniu, chronione przez Face ID lub Touch ID."
         }
       ]
