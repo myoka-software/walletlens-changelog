@@ -178,18 +178,12 @@
     }
 
     h1 {
-      margin: 0 0 16px;
+      margin: 0;
       font-size: clamp(30px, 5vw, 40px);
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.12;
       text-wrap: balance;
-    }
-
-    .lead {
-      margin: 0;
-      color: var(--text-primary);
-      text-wrap: pretty;
     }
 
     hr {
@@ -458,7 +452,6 @@
 
   <main id="top" class="article" itemscope itemtype="https://schema.org/TechArticle">
     <h1 id="hero-title" itemprop="headline">Complete Feature List</h1>
-    <p id="hero-intro" class="lead" itemprop="description">WalletLens is updated regularly with new capabilities. Keep the app up to date to get the latest features.</p>
 
     <noscript>
       <p class="noscript-note">JavaScript is disabled in your browser. Showing summary in English:</p>
@@ -559,7 +552,6 @@
         select.setAttribute("aria-label", data.languageLabel);
 
         document.getElementById("hero-title").textContent = data.heroTitle;
-        document.getElementById("hero-intro").textContent = data.heroIntro;
         document.getElementById("history-heading").textContent = data.historyTitle;
         document.getElementById("core-heading").textContent = data.coreTitle;
         document.getElementById("core-intro").textContent = data.coreIntro;

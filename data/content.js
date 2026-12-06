@@ -23,7 +23,6 @@ window.WALLETLENS_CONTENT = {
     en: {
       pageTitle: "Complete Feature List — WalletLens",
       heroTitle: "Complete Feature List",
-      heroIntro: "WalletLens is updated regularly with new capabilities. Keep the app up to date to get the latest features. Below is the complete overview of what’s new in each version and the core features included in WalletLens.",
       historyTitle: "Version History",
       coreTitle: "Core Features",
       coreIntro: "Everything built into WalletLens for fast, private everyday finance tracking on your device.",
@@ -102,7 +101,6 @@ window.WALLETLENS_CONTENT = {
     ru: {
       pageTitle: "Полный список функций — WalletLens",
       heroTitle: "Полный список функций",
-      heroIntro: "Приложение WalletLens регулярно развивается и получает новые возможности. Используйте актуальную версию, чтобы иметь доступ ко всему функционалу. Ниже приведена история релизов и обзор базовых возможностей.",
       historyTitle: "История версий",
       coreTitle: "Базовые возможности",
       coreIntro: "Всё, что встроено в WalletLens для быстрого и приватного учёта финансов прямо на Вашем устройстве.",
@@ -181,7 +179,6 @@ window.WALLETLENS_CONTENT = {
     uk: {
       pageTitle: "Повний список функцій — WalletLens",
       heroTitle: "Повний список функцій",
-      heroIntro: "Застосунок WalletLens регулярно розвивається й отримує нові можливості. Використовуйте актуальну версію, щоб мати доступ до всього функціоналу. Нижче наведено історію релізів та огляд базових можливостей.",
       historyTitle: "Історія версій",
       coreTitle: "Базові можливості",
       coreIntro: "Усе, що вбудовано у WalletLens для швидкого та приватного обліку фінансів просто на Вашому пристрої.",
@@ -260,7 +257,6 @@ window.WALLETLENS_CONTENT = {
     de: {
       pageTitle: "Vollständige Liste der Funktionen — WalletLens",
       heroTitle: "Vollständige Liste der Funktionen",
-      heroIntro: "WalletLens wird regelmäßig mit neuen Funktionen aktualisiert. Halten Sie die App auf dem neuesten Stand, um alle Möglichkeiten zu nutzen. Unten finden Sie die Übersicht aller Neuerungen jeder Version sowie die Kernfunktionen von WalletLens.",
       historyTitle: "Versionsverlauf",
       coreTitle: "Kernfunktionen",
       coreIntro: "Alles, was WalletLens für schnelles, privates Finanzmanagement direkt auf Ihrem Gerät mitbringt.",
@@ -339,7 +335,6 @@ window.WALLETLENS_CONTENT = {
     es: {
       pageTitle: "Lista completa de funciones — WalletLens",
       heroTitle: "Lista completa de funciones",
-      heroIntro: "WalletLens se actualiza periódicamente con nuevas funciones. Mantén la app al día para disfrutar de todas sus capacidades. A continuación encontrarás las novedades de cada versión y el resumen de las funciones principales.",
       historyTitle: "Historial de versiones",
       coreTitle: "Funciones principales",
       coreIntro: "Todo lo que incluye WalletLens para un control financiero rápido y privado directamente en tu dispositivo.",
@@ -418,7 +413,6 @@ window.WALLETLENS_CONTENT = {
     fr: {
       pageTitle: "Liste complète des fonctionnalités — WalletLens",
       heroTitle: "Liste complète des fonctionnalités",
-      heroIntro: "WalletLens est régulièrement mis à jour avec de nouvelles fonctionnalités. Utilisez la dernière version pour profiter de toutes les possibilités. Voici le détail des nouveautés par version ainsi que les fonctionnalités essentielles de WalletLens.",
       historyTitle: "Historique des versions",
       coreTitle: "Fonctionnalités essentielles",
       coreIntro: "Tout ce qu’intègre WalletLens pour un suivi financier rapide et confidentiel directement sur votre appareil.",
@@ -497,7 +491,6 @@ window.WALLETLENS_CONTENT = {
     it: {
       pageTitle: "Elenco completo delle funzionalità — WalletLens",
       heroTitle: "Elenco completo delle funzionalità",
-      heroIntro: "WalletLens viene aggiornato regolarmente con nuove funzioni. Mantieni l’app aggiornata per accedere a tutte le novità. Di seguito trovi l’elenco delle novità introdotte in ogni versione e le funzionalità principali di WalletLens.",
       historyTitle: "Cronologia delle versioni",
       coreTitle: "Funzionalità principali",
       coreIntro: "Tutto ciò che WalletLens offre per una gestione finanziaria rapida e privata direttamente sul tuo dispositivo.",
@@ -576,7 +569,6 @@ window.WALLETLENS_CONTENT = {
     ja: {
       pageTitle: "すべての機能のリスト — WalletLens",
       heroTitle: "すべての機能のリスト",
-      heroIntro: "WalletLensは定期的にアップデートされ、新しい機能が追加されます。最新バージョンをご利用いただくことで、すべての機能にアクセスできます。各バージョンで追加された新機能と基本機能の一覧は以下のとおりです。",
       historyTitle: "バージョン履歴",
       coreTitle: "基本機能",
       coreIntro: "デバイス上で高速かつプライベートに家計・経費を管理するためのWalletLensの中核機能。",
@@ -655,7 +647,6 @@ window.WALLETLENS_CONTENT = {
     pl: {
       pageTitle: "Pełna lista funkcji — WalletLens",
       heroTitle: "Pełna lista funkcji",
-      heroIntro: "Aplikacja WalletLens jest regularnie aktualizowana i wzbogacana o nowe możliwości. Korzystaj z najnowszej wersji, aby mieć dostęp do wszystkich funkcji. Poniżej znajdziesz listę nowości w poszczególnych wersjach oraz przegląd funkcji podstawowych.",
       historyTitle: "Historia wersji",
       coreTitle: "Podstawowe możliwości",
       coreIntro: "Wszystko, co oferuje WalletLens do szybkiego i prywatnego zarządzania finansami bezpośrednio na Twoim urządzeniu.",
