@@ -45,7 +45,7 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Group expenses by business trip or project with dates, reporting currency, and clear settlement status.",
-                "Track cash advances, automatically calculate reimbursements, and deposit received reimbursements directly into a chosen wallet.",
+                "Track cash advances, automatically calculate reimbursements, and deposit received payouts directly into a chosen wallet.",
                 "Create corporate wallets and cards to separate company-paid expenses from out-of-pocket costs.",
                 "Link existing transactions or scan new receipts directly into an active expense report.",
                 "Add accounting details (employee name and company or client) and export audit-ready PDF reports, complete ZIP archives, or print via AirPrint."
@@ -59,8 +59,8 @@ window.WALLETLENS_CONTENT = {
                 "Export complete ZIP archives bundling the PDF report, structured CSV ledger, and original receipt photos.",
                 "Print reports in one tap directly from your device with AirPrint.",
                 "Automatically convert transactions using live or historical exchange rates for the purchase date.",
-                "Record cross-currency transfers between wallets and view unified multi-currency analytics in your primary currency.",
-                "Unlock unlimited offline receipt scanning, unlimited wallets and custom categories, custom colors, and full analytics history with spending habits and recurring subscriptions."
+                "Transfer funds between wallets across currencies and view unified analytics in your primary currency.",
+                "Unlock unlimited offline receipt scanning, wallets, and custom categories with color themes, plus full analytics history, spending habits, and recurring subscriptions."
               ]
             },
             {
@@ -79,7 +79,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Wallets & Everyday Tracking.",
-          text: "Manage cash, debit and credit cards, personal wallets, and savings in one clean dashboard with instant search, transfers, and rich filters (up to 3 wallets free; unlimited with Pro).",
+          text: "Manage cash, debit and credit cards, and savings in one clean dashboard with instant search, transfers, and rich filters (up to 3 wallets free; unlimited with Pro).",
           badge: "pro"
         },
         {
@@ -89,7 +89,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Flexible Categories.",
-          text: "Start with curated categories and icons or create your own structure (up to 3 custom categories free; unlimited categories and custom colors with Pro).",
+          text: "Start with built-in presets and icons or build your own structure (up to 3 custom categories free; unlimited with custom colors in Pro).",
           badge: "pro"
         },
         {
@@ -102,7 +102,7 @@ window.WALLETLENS_CONTENT = {
     ru: {
       pageTitle: "Полный список функций — WalletLens",
       heroTitle: "Полный список функций",
-      heroIntro: "Приложение WalletLens регулярно обновляется. С каждым обновлением добавляются новые функции. Используйте новейшую версию, чтобы иметь доступ ко всем возможностям. Ниже приведена информация о том, какие новые функции были представлены в каждой из версий, а также обзор базовых возможностей.",
+      heroIntro: "Приложение WalletLens регулярно развивается и получает новые возможности. Используйте актуальную версию, чтобы иметь доступ ко всему функционалу. Ниже приведена история релизов и обзор базовых возможностей.",
       historyTitle: "История версий",
       coreTitle: "Базовые возможности",
       coreIntro: "Всё, что встроено в WalletLens для быстрого и приватного учёта финансов прямо на Вашем устройстве.",
@@ -138,8 +138,8 @@ window.WALLETLENS_CONTENT = {
                 "Выгружайте полные ZIP-архивы: PDF-отчёт, структурированный CSV-реестр и оригиналы фотографий чеков.",
                 "Печатайте отчёты в одно касание прямо с устройства через AirPrint.",
                 "Автоматически конвертируйте операции по актуальному или историческому курсу валют на дату покупки.",
-                "Ведите кросс-валютные переводы между кошельками и смотрите единую мультивалютную аналитику в основной валюте.",
-                "Безлимитное офлайн-сканирование чеков, неограниченное число кошельков и категорий, выбор цветов, полная история аналитики, анализ привычек и регулярных подписок."
+                "Делайте переводы между кошельками в разных валютах и смотрите общую аналитику в основной валюте.",
+                "Безлимитное офлайн-сканирование чеков, кошельки и категории без ограничений, выбор цветов, полная история аналитики, привычки и регулярные подписки."
               ]
             },
             {
@@ -158,7 +158,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Кошельки и ежедневный учёт.",
-          text: "Ведите наличные, банковские карты, личные кошельки и накопления на одном экране с быстрым вводом, переводами, поиском и фильтрами (до 3 кошельков бесплатно; безлимит в Pro).",
+          text: "Ведите наличные, банковские карты и накопления на одном экране с быстрым вводом, переводами, поиском и фильтрами (до 3 кошельков бесплатно; безлимит в Pro).",
           badge: "pro"
         },
         {
@@ -168,7 +168,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Гибкие категории.",
-          text: "Используйте готовый набор категорий и иконок или настраивайте собственную структуру (до 3 пользовательских категорий бесплатно; безлимит и цвета в Pro).",
+          text: "Используйте готовые пресеты и иконки или выстраивайте собственную структуру (до 3 пользовательских категорий бесплатно; безлимит и цвета в Pro).",
           badge: "pro"
         },
         {
@@ -181,7 +181,7 @@ window.WALLETLENS_CONTENT = {
     uk: {
       pageTitle: "Повний список функцій — WalletLens",
       heroTitle: "Повний список функцій",
-      heroIntro: "Застосунок WalletLens регулярно оновлюється. Із кожним оновленням додаються нові функції. Використовуйте найновішу версію, щоб мати доступ до всіх можливостей. Нижче наведено перелік нововведень кожної версії та огляд базових можливостей.",
+      heroIntro: "Застосунок WalletLens регулярно розвивається й отримує нові можливості. Використовуйте актуальну версію, щоб мати доступ до всього функціоналу. Нижче наведено історію релізів та огляд базових можливостей.",
       historyTitle: "Історія версій",
       coreTitle: "Базові можливості",
       coreIntro: "Усе, що вбудовано у WalletLens для швидкого та приватного обліку фінансів просто на Вашому пристрої.",
@@ -217,7 +217,7 @@ window.WALLETLENS_CONTENT = {
                 "Вивантажуйте повні ZIP-архіви: PDF-звіт, структурований CSV-реєстр та оригінали фото чеків.",
                 "Друкуйте звіти в один дотик просто з пристрою через AirPrint.",
                 "Автоматично конвертуйте операції за актуальним або історичним курсом валют на дату покупки.",
-                "Виконуйте крос-валютні перекази між гаманцями та переглядайте єдину мультивалютну аналітику в основній валюті.",
+                "Робіть перекази між гаманцями в різних валютах і переглядайте загальну аналітику в основній валюті.",
                 "Безлімітне офлайн-сканування чеків, необмежена кількість гаманців і категорій, власні кольори, повна історія аналітики, аналіз звичок і регулярних підписок."
               ]
             },
@@ -237,7 +237,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Гаманці та щоденний облік.",
-          text: "Керуйте готівкою, картками, особистими гаманцями й заощадженнями на одному екрані зі швидким додаванням, переказами, пошуком і фільтрами (до 3 гаманців безкоштовно; безліміт у Pro).",
+          text: "Керуйте готівкою, картками й заощадженнями на одному екрані зі швидким додаванням, переказами, пошуком і фільтрами (до 3 гаманців безкоштовно; безліміт у Pro).",
           badge: "pro"
         },
         {
@@ -247,7 +247,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Гнучкі категорії.",
-          text: "Користуйтеся готовим набором категорій та іконок або створюйте власну структуру (до 3 користувацьких категорій безкоштовно; безліміт і кольори у Pro).",
+          text: "Користуйтеся готовими пресетами та іконками або вибудовуйте власну структуру (до 3 користувацьких категорій безкоштовно; безліміт і кольори у Pro).",
           badge: "pro"
         },
         {
@@ -282,8 +282,8 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Berichtswährung und Abrechnungsstatus.",
-                "Verwalten Sie Barvorschüsse, berechnen Sie Erstattungen automatisch und buchen Sie erhaltene Erstattungen direkt in ein gewähltes Wallet.",
-                "Erstellen Sie Firmen-Wallets und Firmenkarten, um Unternehmensausgaben klar von privat ausgelegten Kosten zu trennen.",
+                "Verwalten Sie Barvorschüsse, berechnen Sie Erstattungen automatisch und buchen Sie erhaltene Beträge direkt in ein gewähltes Wallet.",
+                "Erstellen Sie Firmen-Wallets und -Karten, um Unternehmensausgaben klar von privat ausgelegten Kosten zu trennen.",
                 "Verknüpfen Sie bestehende Transaktionen oder scannen Sie neue Belege direkt in eine aktive Spesenabrechnung.",
                 "Ergänzen Sie Buchhaltungsangaben (Name des Mitarbeiters sowie Unternehmen oder Kunde) und exportieren Sie prüfungsfertige PDF-Berichte, komplette ZIP-Archive oder drucken Sie per AirPrint."
               ]
@@ -296,8 +296,8 @@ window.WALLETLENS_CONTENT = {
                 "Exportieren Sie komplette ZIP-Archive mit PDF-Bericht, CSV-Tabelle und Original-Belegfotos.",
                 "Drucken Sie Berichte mit einem Tippen direkt über AirPrint.",
                 "Rechnen Sie Buchungen automatisch mit aktuellen oder historischen Wechselkursen zum Kaufdatum um.",
-                "Erfassen Sie währungsübergreifende Umbuchungen und sehen Sie einheitliche Mehrwährungs-Analysen in Ihrer Hauptwährung.",
-                "Unbegrenztes Offline-Belegscannen, unbegrenzte Wallets und eigene Kategorien, individuelle Farben sowie voller Analyseverlauf mit Ausgabegewohnheiten und wiederkehrenden Abonnements."
+                "Erfassen Sie Umbuchungen zwischen Wallets in verschiedenen Währungen und sehen Sie einheitliche Analysen in Ihrer Hauptwährung.",
+                "Unbegrenztes Offline-Belegscannen, Wallets und eigene Kategorien ohne Limit, individuelle Farben sowie voller Analyseverlauf mit Ausgabegewohnheiten und wiederkehrenden Abonnements."
               ]
             },
             {
@@ -316,7 +316,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Wallets & tägliche Übersicht.",
-          text: "Verwalten Sie Bargeld, Karten, persönliche Wallets und Ersparnisse an einem Ort mit schneller Eingabe, Umbuchungen, Sofortsuche und Filtern (bis zu 3 Wallets kostenlos; unbegrenzt mit Pro).",
+          text: "Verwalten Sie Bargeld, Karten und Ersparnisse an einem Ort mit schneller Eingabe, Umbuchungen, Sofortsuche und Filtern (bis zu 3 Wallets kostenlos; unbegrenzt mit Pro).",
           badge: "pro"
         },
         {
@@ -326,7 +326,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Flexible Kategorien.",
-          text: "Starten Sie mit durchdachten Standardkategorien oder erstellen Sie eigene Strukturen (bis zu 3 eigene Kategorien kostenlos; unbegrenzt und mit eigenen Farben in Pro).",
+          text: "Starten Sie mit durchdachten Vorlagen und Symbolen oder gestalten Sie Ihre eigene Struktur (bis zu 3 eigene Kategorien kostenlos; unbegrenzt mit Farbauswahl in Pro).",
           badge: "pro"
         },
         {
@@ -361,7 +361,7 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Agrupa gastos por viaje de negocios o proyecto con fechas, divisa del informe y estado de liquidación.",
-                "Controla anticipos en efectivo, calcula reembolsos automáticamente e ingresa el reembolso recibido directamente en la cartera elegida.",
+                "Controla anticipos en efectivo, calcula reembolsos automáticamente e ingresa el importe recibido directamente en la cartera elegida.",
                 "Crea carteras y tarjetas corporativas para separar gastos de empresa de tus pagos personales.",
                 "Vincula transacciones existentes o escanea nuevos recibos directamente en un informe de gastos activo.",
                 "Añade datos contables (nombre del empleado y empresa o cliente) y exporta informes PDF listos para contabilidad, archivos ZIP completos o imprime con AirPrint."
@@ -375,8 +375,8 @@ window.WALLETLENS_CONTENT = {
                 "Exporta archivos ZIP completos con el informe PDF, registro CSV estructurado y fotos originales de los recibos.",
                 "Imprime informes en un toque directamente desde tu dispositivo con AirPrint.",
                 "Convierte operaciones automáticamente con tipos de cambio actuales o históricos de la fecha de compra.",
-                "Registra transferencias entre carteras en distintas divisas y consulta analíticas multidivisa en tu moneda principal.",
-                "Desbloquea escaneos ilimitados sin conexión, carteras y categorías personalizadas ilimitadas, colores propios e historial completo de analíticas con hábitos y suscripciones recurrentes."
+                "Transfiere fondos entre carteras en distintas divisas y consulta analíticas unificadas en tu moneda principal.",
+                "Desbloquea escaneos sin conexión, carteras y categorías personalizadas sin límites, colores propios e historial completo de analíticas con hábitos y suscripciones recurrentes."
               ]
             },
             {
@@ -395,7 +395,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Carteras y control diario.",
-          text: "Organiza efectivo, tarjetas, carteras personales y ahorros en un panel limpio con entrada rápida, transferencias, búsqueda y filtros (hasta 3 carteras gratis; ilimitadas con Pro).",
+          text: "Organiza efectivo, tarjetas y ahorros en un panel limpio con entrada rápida, transferencias, búsqueda y filtros (hasta 3 carteras gratis; ilimitadas con Pro).",
           badge: "pro"
         },
         {
@@ -405,7 +405,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Categorías flexibles.",
-          text: "Empieza con categorías integradas o diseña tu propia estructura (hasta 3 categorías personalizadas gratis; ilimitadas y colores propios con Pro).",
+          text: "Empieza con plantillas e iconos integrados o diseña tu propia estructura (hasta 3 categorías personalizadas gratis; ilimitadas con colores propios en Pro).",
           badge: "pro"
         },
         {
@@ -440,7 +440,7 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Regroupez vos dépenses par déplacement ou projet avec dates, devise du rapport et statut de règlement.",
-                "Suivez les avances de frais, calculez automatiquement les remboursements et créditez le remboursement reçu directement sur le portefeuille de votre choix.",
+                "Suivez les avances de frais, calculez automatiquement les remboursements et créditez le montant reçu directement sur le portefeuille de votre choix.",
                 "Créez des portefeuilles et cartes d’entreprise afin de distinguer frais professionnels et dépenses personnelles.",
                 "Associez des transactions existantes ou numérisez des reçus directement dans une note de frais active.",
                 "Indiquez vos informations comptables (nom du collaborateur et entreprise ou client) et exportez des rapports PDF, des archives ZIP complètes ou imprimez via AirPrint."
@@ -454,8 +454,8 @@ window.WALLETLENS_CONTENT = {
                 "Exportez des archives ZIP complètes incluant le PDF, le grand livre CSV structuré et les photos originales des reçus.",
                 "Imprimez vos rapports en un geste directement depuis votre appareil via AirPrint.",
                 "Convertissez automatiquement vos opérations aux taux de change actuels ou historiques de la date d’achat.",
-                "Enregistrez des virements multidevises entre portefeuilles et consultez des analyses multidevises unifiées dans votre devise principale.",
-                "Numérisation hors ligne illimitée, portefeuilles et catégories personnalisées illimités, couleurs sur mesure et historique analytique complet avec habitudes et abonnements récurrents."
+                "Effectuez des virements entre portefeuilles en différentes devises et consultez des analyses unifiées dans votre devise principale.",
+                "Numérisation hors ligne, portefeuilles et catégories sur mesure sans limite, couleurs personnalisées et historique analytique complet avec habitudes et abonnements récurrents."
               ]
             },
             {
@@ -474,7 +474,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Portefeuilles et suivi quotidien.",
-          text: "Organisez espèces, cartes, portefeuilles personnels et épargne au même endroit avec saisie rapide, virements, recherche et filtres (jusqu’à 3 portefeuilles gratuits ; illimités avec Pro).",
+          text: "Organisez espèces, cartes et épargne au même endroit avec saisie rapide, virements, recherche et filtres (jusqu’à 3 portefeuilles gratuits ; illimités avec Pro).",
           badge: "pro"
         },
         {
@@ -484,7 +484,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Catégories flexibles.",
-          text: "Commencez avec des catégories prêtes à l’emploi ou créez votre propre organisation (jusqu’à 3 catégories personnalisées gratuites ; illimitées et couleurs personnalisées avec Pro).",
+          text: "Commencez avec des modèles et icônes prêts à l’emploi ou créez votre propre organisation (jusqu’à 3 catégories personnalisées gratuites ; illimitées avec choix de couleurs en Pro).",
           badge: "pro"
         },
         {
@@ -519,7 +519,7 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Raggruppa le spese per trasferta o progetto con date, valuta del report e stato di rimborso sempre chiaro.",
-                "Registra gli anticipi di cassa, calcola automaticamente i rimborsi e accredita l’importo rimborsato direttamente nel portafoglio scelto.",
+                "Registra gli anticipi di cassa, calcola automaticamente i rimborsi e accredita l’importo ricevuto direttamente nel portafoglio scelto.",
                 "Crea portafogli e carte aziendali per separare le spese pagate dall’azienda da quelle personali.",
                 "Collega transazioni esistenti o scansiona nuove ricevute direttamente in una nota spese attiva.",
                 "Inserisci i dati contabili (nome del dipendente e azienda o cliente) ed esporta report PDF pronti per la contabilità, archivi ZIP completi o stampa con AirPrint."
@@ -533,8 +533,8 @@ window.WALLETLENS_CONTENT = {
                 "Esporta archivi ZIP completi con report PDF, registro CSV strutturato e foto originali delle ricevute.",
                 "Stampa i report con un tocco direttamente dal tuo dispositivo tramite AirPrint.",
                 "Converti automaticamente le operazioni con tassi di cambio attuali o storici riferiti alla data d’acquisto.",
-                "Registra trasferimenti tra portafogli in valute diverse e consulta analisi multivaluta unificate nella tua valuta principale.",
-                "Scansioni offline illimitate, portafogli e categorie personalizzate illimitati, colori su misura e cronologia analitica completa con abitudini e abbonamenti ricorrenti."
+                "Registra trasferimenti tra portafogli in valute diverse e consulta analisi unificate nella tua valuta principale.",
+                "Scansioni offline, portafogli e categorie personalizzate senza limiti, colori su misura e cronologia analitica completa con abitudini e abbonamenti ricorrenti."
               ]
             },
             {
@@ -553,7 +553,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Portafogli e gestione quotidiana.",
-          text: "Organizza contanti, carte, portafogli personali e risparmi in un’unica schermata con inserimento rapido, trasferimenti, ricerca e filtri (fino a 3 portafogli gratis; illimitati con Pro).",
+          text: "Organizza contanti, carte e risparmi in un’unica schermata con inserimento rapido, trasferimenti, ricerca e filtri (fino a 3 portafogli gratis; illimitati con Pro).",
           badge: "pro"
         },
         {
@@ -563,7 +563,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Categorie flessibili.",
-          text: "Inizia con categorie predefinite o personalizza icone e struttura (fino a 3 categorie personalizzate gratis; illimitate e colori personalizzati con Pro).",
+          text: "Inizia con modelli e icone predefiniti o crea la tua struttura (fino a 3 categorie personalizzate gratis; illimitate con colori su misura in Pro).",
           badge: "pro"
         },
         {
@@ -598,7 +598,7 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "出張やプロジェクトごとに経費をまとめ、期間・レポート通貨・精算ステータスを一目で管理できます。",
-                "仮払金（前渡金）を記録して精算額を自動計算し、受け取った精算金を選択したウォレットに直接入金記録できます。",
+                "仮払金（前渡金）を記録して精算額を自動計算し、受け取った金額を選択したウォレットに直接入金記録できます。",
                 "法人カード・会社用ウォレットを作成し、会社決済と個人立替を明確に分離できます。",
                 "既存の取引をレポートに紐付けたり、レシートをスキャンして直接追加できます。",
                 "経理用情報（氏名および会社名／取引先）を設定し、提出用のPDFレポート、ZIPアーカイブ出力、AirPrint印刷ができます。"
@@ -613,7 +613,7 @@ window.WALLETLENS_CONTENT = {
                 "AirPrint対応で、デバイスからワンタップでそのまま印刷できます。",
                 "購入日の最新または過去の為替レートを使って取引を自動換算します。",
                 "異なる通貨のウォレット間での振替を記録し、メイン通貨に統一された外貨分析を確認できます。",
-                "無制限のオフラインレシートスキャン、無制限のウォレット・カスタムカテゴリ、カスタムカラー、全期間分析・支出習慣・定期サブスクリプション検出が利用できます。"
+                "オフラインレシートスキャン、ウォレット、カスタムカテゴリがすべて無制限。カラー設定、全期間分析、支出習慣、定期サブスクリプション検出も利用できます。"
               ]
             },
             {
@@ -632,7 +632,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "ウォレットと日々の記録。",
-          text: "現金・カード・個人用ウォレットや貯蓄をひとつの画面で管理。素早い入力、振替、検索、フィルターに対応（3ウォレットまで無料、Proで無制限）。",
+          text: "現金・カード・貯蓄をひとつの画面で管理。素早い入力、振替、検索、フィルターに対応（3ウォレットまで無料、Proで無制限）。",
           badge: "pro"
         },
         {
@@ -642,7 +642,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "柔軟なカテゴリ管理。",
-          text: "標準カテゴリに加え、独自のカテゴリとアイコンを作成可能（カスタムカテゴリ3件まで無料、Proで無制限＆カスタムカラー対応）。",
+          text: "標準プリセットとアイコンに加え、独自の構成を作成可能（カスタムカテゴリ3件まで無料、Proで無制限＆カラー設定対応）。",
           badge: "pro"
         },
         {
@@ -677,7 +677,7 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Grupuj wydatki według podróży służbowej lub projektu z datami, walutą raportu i czytelnym statusem rozliczenia.",
-                "Rejestruj zaliczki gotówkowe, automatycznie obliczaj zwroty kosztów i księguj otrzymany zwrot bezpośrednio na wybranym portfelu.",
+                "Rejestruj zaliczki gotówkowe, automatycznie obliczaj zwroty kosztów i księguj otrzymane środki bezpośrednio na wybranym portfelu.",
                 "Twórz portfele i karty firmowe, aby wyraźnie oddzielić wydatki spółki od kosztów własnych.",
                 "Przypisuj istniejące transakcje lub skanuj paragony bezpośrednio do aktywnego raportu wydatków.",
                 "Dodawaj dane księgowe (imię i nazwisko pracownika oraz firmę lub klienta) i eksportuj gotowe raporty PDF, pełne archiwa ZIP lub drukuj przez AirPrint."
@@ -691,8 +691,8 @@ window.WALLETLENS_CONTENT = {
                 "Eksportuj kompletne archiwa ZIP z raportem PDF, uporządkowanym plikiem CSV i oryginalnymi zdjęciami paragonów.",
                 "Drukuj raporty jednym stuknięciem prosto z urządzenia przez AirPrint.",
                 "Automatycznie przeliczaj operacje według bieżącego lub historycznego kursu walut z dnia zakupu.",
-                "Rejestruj przelewy wielowalutowe między portfelami i korzystaj ze spójnej analityki wielowalutowej w głównej walucie.",
-                "Nielimitowane skanowanie paragonów offline, nieograniczona liczba portfeli i własnych kategorii, własne kolory oraz pełna historia analityki z nawykami i wykrywaniem subskrypcji."
+                "Wykonuj przelewy między portfelami w różnych walutach i przeglądaj wspólną analitykę w głównej walucie.",
+                "Nielimitowane skanowanie paragonów offline, portfele i własne kategorie bez ograniczeń, wybór kolorów oraz pełna historia analityki z nawykami i wykrywaniem subskrypcji."
               ]
             },
             {
@@ -711,7 +711,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Portfele i codzienne finanse.",
-          text: "Prowadź gotówkę, karty, portfele osobiste i oszczędności w jednym miejscu z szybkim dodawaniem, przelewami, wyszukiwaniem i filtrami (do 3 portfeli za darmo; bez limitu w Pro).",
+          text: "Prowadź gotówkę, karty i oszczędności w jednym miejscu z szybkim dodawaniem, przelewami, wyszukiwaniem i filtrami (do 3 portfeli za darmo; bez limitu w Pro).",
           badge: "pro"
         },
         {
@@ -721,7 +721,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Elastyczne kategorie.",
-          text: "Korzystaj z gotowych kategorii lub stwórz własny podział i ikony (do 3 własnych kategorii za darmo; bez limitu i własne kolory w Pro).",
+          text: "Korzystaj z gotowych zestawów i ikon lub stwórz własny podział (do 3 własnych kategorii za darmo; bez limitu i wybór kolorów w Pro).",
           badge: "pro"
         },
         {
