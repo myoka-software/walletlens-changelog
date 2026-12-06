@@ -40,18 +40,18 @@ window.WALLETLENS_CONTENT = {
           date: "December 2026",
           groups: [
             {
-              title: "Features for Business subscribers",
+              title: "Features for {badge} subscribers",
               badge: "business",
               items: [
                 "Group expenses by business trip or project with dates, reporting currency, and clear settlement status.",
                 "Track cash advances, automatically calculate reimbursements, and deposit received payouts directly into a chosen wallet.",
                 "Create corporate wallets and cards to separate company-paid expenses from out-of-pocket costs.",
                 "Link existing transactions or scan new receipts directly into an active expense report.",
-                "Add accounting details (employee name and company or client) and export audit-ready PDF reports, complete ZIP archives, or print via AirPrint."
+                "Add accounting details (employee name and company or client) to produce audit-ready expense reports."
               ]
             },
             {
-              title: "Features for Pro subscribers",
+              title: "Features for {badge} subscribers",
               badge: "pro",
               items: [
                 "Generate polished PDF reports with a summary, category breakdown, VAT/tax table, and numbered receipt attachments.",
@@ -118,18 +118,18 @@ window.WALLETLENS_CONTENT = {
           date: "Декабрь 2026",
           groups: [
             {
-              title: "Функции для подписчиков Business",
+              title: "Функции для подписчиков {badge}",
               badge: "business",
               items: [
                 "Объединяйте расходы по командировкам и проектам с датами, валютой отчёта и наглядным статусом расчёта.",
                 "Учитывайте выданные авансы, автоматически рассчитывайте сумму к возмещению и зачисляйте её напрямую в выбранный кошелёк.",
                 "Создавайте корпоративные кошельки и карты, чтобы чётко отделять расходы компании от личных средств.",
-                "Привязывайте существующие транзакции или сканируйте новые чеки сразу в активный авансовый отчёт.",
-                "Указывайте реквизиты для бухгалтерии (ФИО сотрудника и компанию или заказчика) и выгружайте готовые PDF-отчёты, полные ZIP-архивы или печатайте через AirPrint."
+                "Привязывайте существующие операции или сканируйте новые чеки сразу в активный авансовый отчёт.",
+                "Указывайте реквизиты для бухгалтерии (ФИО сотрудника и компанию или заказчика) для готовых к подаче авансовых отчётов."
               ]
             },
             {
-              title: "Функции для подписчиков Pro",
+              title: "Функции для подписчиков {badge}",
               badge: "pro",
               items: [
                 "Формируйте аккуратные PDF-отчёты с итоговой сводкой, разбивкой по категориям, налоговой таблицей (НДС) и пронумерованными чеками.",
@@ -146,7 +146,7 @@ window.WALLETLENS_CONTENT = {
                 "Автоматическое распознавание НДС, суммы налога, налогового номера продавца, страны и города покупки прямо на устройстве.",
                 "Новое поколение локального автообучения запоминает привычные названия магазинов и категории.",
                 "Мгновенное распознавание бумажных чеков и фискальных QR-кодов полностью офлайн (5 бесплатных сканирований каждый месяц).",
-                "Бесплатный экспорт личных транзакций в CSV в любой момент — Ваши данные всегда принадлежат только Вам.",
+                "Бесплатный экспорт личных операций в CSV в любой момент — Ваши данные всегда принадлежат только Вам.",
                 "Внесены улучшения, повышающие производительность, стабильность и удобство работы."
               ]
             }
@@ -196,18 +196,18 @@ window.WALLETLENS_CONTENT = {
           date: "Грудень 2026",
           groups: [
             {
-              title: "Функції для підписників Business",
+              title: "Функції для підписників {badge}",
               badge: "business",
               items: [
                 "Об’єднуйте витрати за відрядженнями та проєктами з датами, валютою звіту й прозорим статусом розрахунку.",
                 "Ведіть облік виданих авансів, автоматично розраховуйте суму до відшкодування та зараховуйте її напряму на обраний гаманець.",
                 "Створюйте корпоративні гаманці й картки, щоб чітко відокремлювати витрати компанії від власних коштів.",
-                "Прив’язуйте наявні транзакції або скануйте нові чеки одразу до активного авансового звіту.",
-                "Вказуйте реквізити для бухгалтерії (ПІБ працівника та компанію або замовника) й експортуйте готові PDF-звіти, повні ZIP-архіви або друкуйте через AirPrint."
+                "Прив’язуйте наявні операції або скануйте нові чеки одразу до активного авансового звіту.",
+                "Вказуйте реквізити для бухгалтерії (ПІБ працівника та компанію або замовника) для готових до подання авансових звітів."
               ]
             },
             {
-              title: "Функції для підписників Pro",
+              title: "Функції для підписників {badge}",
               badge: "pro",
               items: [
                 "Створюйте охайні PDF-звіти з підсумками, розбивкою за категоріями, податковою таблицею (ПДВ) і пронумерованими чеками.",
@@ -224,7 +224,7 @@ window.WALLETLENS_CONTENT = {
                 "Автоматичне розпізнавання ПДВ, сум податків, податкового номера продавця, країни та міста покупки просто на пристрої.",
                 "Нове покоління локального автонавчання запам’ятовує звичні назви магазинів і категорії.",
                 "Миттєве розпізнавання паперових чеків і фіскальних QR-кодів на 100% офлайн (5 безкоштовних сканувань щомісяця).",
-                "Безкоштовний експорт особистих транзакцій у CSV будь-коли — Ваші дані завжди під Вашим контролем.",
+                "Безкоштовний експорт особистих операцій у CSV будь-коли — Ваші дані завжди під Вашим контролем.",
                 "Внесено поліпшення продуктивності, стабільності та зручності користування."
               ]
             }
@@ -249,7 +249,7 @@ window.WALLETLENS_CONTENT = {
         },
         {
           lead: "Повна приватність.",
-          text: "Жодних акаунтів, хмарних серверів і сторонніх трекерів. Усі транзакції, чеки, розпізнавання та звіти зберігаються виключно локально на Вашому пристрої під захистом Face ID або Touch ID."
+          text: "Жодних акаунтів, хмарних серверів і сторонніх трекерів. Усі операції, чеки, розпізнавання та звіти зберігаються виключно локально на Вашому пристрої під захистом Face ID або Touch ID."
         }
       ]
     },
@@ -274,18 +274,18 @@ window.WALLETLENS_CONTENT = {
           date: "Dezember 2026",
           groups: [
             {
-              title: "Funktionen für Business-Abonnenten",
+              title: "Funktionen für {badge}-Abonnenten",
               badge: "business",
               items: [
                 "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Berichtswährung und Abrechnungsstatus.",
                 "Verwalten Sie Barvorschüsse, berechnen Sie Erstattungen automatisch und buchen Sie erhaltene Beträge direkt in ein gewähltes Wallet.",
                 "Erstellen Sie Firmen-Wallets und -Karten, um Unternehmensausgaben klar von privat ausgelegten Kosten zu trennen.",
                 "Verknüpfen Sie bestehende Transaktionen oder scannen Sie neue Belege direkt in eine aktive Spesenabrechnung.",
-                "Ergänzen Sie Buchhaltungsangaben (Name des Mitarbeiters sowie Unternehmen oder Kunde) und exportieren Sie prüfungsfertige PDF-Berichte, komplette ZIP-Archive oder drucken Sie per AirPrint."
+                "Ergänzen Sie Buchhaltungsangaben (Name des Mitarbeiters sowie Unternehmen oder Kunde) für prüfungsfertige Spesenabrechnungen."
               ]
             },
             {
-              title: "Funktionen für Pro-Abonnenten",
+              title: "Funktionen für {badge}-Abonnenten",
               badge: "pro",
               items: [
                 "Erstellen Sie strukturierte PDF-Berichte mit Gesamtübersicht, Kategoriesummen, MwSt.-/Steueraufstellung und nummerierten Belegen.",
@@ -352,18 +352,18 @@ window.WALLETLENS_CONTENT = {
           date: "Diciembre de 2026",
           groups: [
             {
-              title: "Funciones para suscriptores de Business",
+              title: "Funciones para suscriptores de {badge}",
               badge: "business",
               items: [
                 "Agrupa gastos por viaje de negocios o proyecto con fechas, divisa del informe y estado de liquidación.",
                 "Controla anticipos en efectivo, calcula reembolsos automáticamente e ingresa el importe recibido directamente en la cartera elegida.",
                 "Crea carteras y tarjetas corporativas para separar gastos de empresa de tus pagos personales.",
                 "Vincula transacciones existentes o escanea nuevos recibos directamente en un informe de gastos activo.",
-                "Añade datos contables (nombre del empleado y empresa o cliente) y exporta informes PDF listos para contabilidad, archivos ZIP completos o imprime con AirPrint."
+                "Añade datos contables (nombre del empleado y empresa o cliente) para preparar informes de gastos listos para contabilidad."
               ]
             },
             {
-              title: "Funciones para suscriptores de Pro",
+              title: "Funciones para suscriptores de {badge}",
               badge: "pro",
               items: [
                 "Genera informes PDF impecables con resumen general, totales por categoría, desglose de IVA/impuestos y recibos numerados.",
@@ -430,18 +430,18 @@ window.WALLETLENS_CONTENT = {
           date: "Décembre 2026",
           groups: [
             {
-              title: "Fonctionnalités pour les abonnés Business",
+              title: "Fonctionnalités pour les abonnés {badge}",
               badge: "business",
               items: [
                 "Regroupez vos dépenses par déplacement ou projet avec dates, devise du rapport et statut de règlement.",
                 "Suivez les avances de frais, calculez automatiquement les remboursements et créditez le montant reçu directement sur le portefeuille de votre choix.",
                 "Créez des portefeuilles et cartes d’entreprise afin de distinguer frais professionnels et dépenses personnelles.",
                 "Associez des transactions existantes ou numérisez des reçus directement dans une note de frais active.",
-                "Indiquez vos informations comptables (nom du collaborateur et entreprise ou client) et exportez des rapports PDF, des archives ZIP complètes ou imprimez via AirPrint."
+                "Indiquez vos informations comptables (nom du collaborateur et entreprise ou client) pour générer des notes de frais prêtes pour la comptabilité."
               ]
             },
             {
-              title: "Fonctionnalités pour les abonnés Pro",
+              title: "Fonctionnalités pour les abonnés {badge}",
               badge: "pro",
               items: [
                 "Générez des rapports PDF soignés avec synthèse, totaux par catégorie, récapitulatif de TVA/taxes et justificatifs numérotés.",
@@ -508,18 +508,18 @@ window.WALLETLENS_CONTENT = {
           date: "Dicembre 2026",
           groups: [
             {
-              title: "Funzionalità per gli abbonati Business",
+              title: "Funzionalità per gli abbonati {badge}",
               badge: "business",
               items: [
                 "Raggruppa le spese per trasferta o progetto con date, valuta del report e stato di rimborso sempre chiaro.",
                 "Registra gli anticipi di cassa, calcola automaticamente i rimborsi e accredita l’importo ricevuto direttamente nel portafoglio scelto.",
                 "Crea portafogli e carte aziendali per separare le spese pagate dall’azienda da quelle personali.",
                 "Collega transazioni esistenti o scansiona nuove ricevute direttamente in una nota spese attiva.",
-                "Inserisci i dati contabili (nome del dipendente e azienda o cliente) ed esporta report PDF pronti per la contabilità, archivi ZIP completi o stampa con AirPrint."
+                "Inserisci i dati contabili (nome del dipendente e azienda o cliente) per preparare note spese pronte per la contabilità."
               ]
             },
             {
-              title: "Funzionalità per gli abbonati Pro",
+              title: "Funzionalità per gli abbonati {badge}",
               badge: "pro",
               items: [
                 "Crea report PDF curati con riepilogo generale, totali per categoria, prospetto IVA/imposte e ricevute numerate.",
@@ -586,18 +586,18 @@ window.WALLETLENS_CONTENT = {
           date: "2026年12月",
           groups: [
             {
-              title: "Businessサブスクリプション向けの機能",
+              title: "{badge} サブスクリプション向けの機能",
               badge: "business",
               items: [
                 "出張やプロジェクトごとに経費をまとめ、期間・レポート通貨・精算ステータスを一目で管理できます。",
                 "仮払金（前渡金）を記録して精算額を自動計算し、受け取った金額を選択したウォレットに直接入金記録できます。",
                 "法人カード・会社用ウォレットを作成し、会社決済と個人立替を明確に分離できます。",
                 "既存の取引をレポートに紐付けたり、レシートをスキャンして直接追加できます。",
-                "経理用情報（氏名および会社名／取引先）を設定し、提出用のPDFレポート、ZIPアーカイブ出力、AirPrint印刷ができます。"
+                "経理用情報（氏名および会社名／取引先）を設定し、提出用の経費レポートをそのまま作成できます。"
               ]
             },
             {
-              title: "Proサブスクリプション向けの機能",
+              title: "{badge} サブスクリプション向けの機能",
               badge: "pro",
               items: [
                 "集計サマリー、カテゴリ別内訳、消費税/VAT集計、連番付きレシート一覧を備えた美しいPDFレポートを作成できます。",
@@ -664,18 +664,18 @@ window.WALLETLENS_CONTENT = {
           date: "Grudzień 2026",
           groups: [
             {
-              title: "Funkcje dla subskrybentów Business",
+              title: "Funkcje dla subskrybentów {badge}",
               badge: "business",
               items: [
                 "Grupuj wydatki według podróży służbowej lub projektu z datami, walutą raportu i czytelnym statusem rozliczenia.",
                 "Rejestruj zaliczki gotówkowe, automatycznie obliczaj zwroty kosztów i księguj otrzymane środki bezpośrednio na wybranym portfelu.",
                 "Twórz portfele i karty firmowe, aby wyraźnie oddzielić wydatki spółki od kosztów własnych.",
                 "Przypisuj istniejące transakcje lub skanuj paragony bezpośrednio do aktywnego raportu wydatków.",
-                "Dodawaj dane księgowe (imię i nazwisko pracownika oraz firmę lub klienta) i eksportuj gotowe raporty PDF, pełne archiwa ZIP lub drukuj przez AirPrint."
+                "Dodawaj dane księgowe (imię i nazwisko pracownika oraz firmę lub klienta), aby przygotowywać gotowe do rozliczenia raporty wydatków."
               ]
             },
             {
-              title: "Funkcje dla subskrybentów Pro",
+              title: "Funkcje dla subskrybentów {badge}",
               badge: "pro",
               items: [
                 "Twórz przejrzyste raporty PDF z podsumowaniem, podziałem na kategorie, zestawieniem VAT/podatków i ponumerowanymi paragonami.",

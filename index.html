@@ -288,14 +288,14 @@
     /* Apple-authentic regular weight subgroup label above bullet lists */
     .group-label {
       margin: 0 0 12px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
       font-size: 17px;
       font-weight: 400;
-      line-height: 1.4;
+      line-height: 1.45;
       color: var(--text-primary);
+    }
+
+    .group-label .tier-badge {
+      vertical-align: 1.5px;
     }
 
     /* Native Apple-style bullet lists */
@@ -592,9 +592,19 @@
 
             const label = document.createElement("p");
             label.className = "group-label";
-            label.appendChild(document.createTextNode(group.title));
             const badge = createTierBadge(group.badge);
-            if (badge) label.appendChild(badge);
+            if (badge && group.title.includes("{badge}")) {
+              const [before, after] = group.title.split("{badge}");
+              if (before) label.appendChild(document.createTextNode(before));
+              label.appendChild(badge);
+              if (after) label.appendChild(document.createTextNode(after));
+            } else {
+              label.appendChild(document.createTextNode(group.title));
+              if (badge) {
+                label.appendChild(document.createTextNode(" "));
+                label.appendChild(badge);
+              }
+            }
             groupEl.appendChild(label);
 
             const ul = document.createElement("ul");
