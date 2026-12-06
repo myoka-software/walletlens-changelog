@@ -439,7 +439,7 @@
       <a class="brand" href="#top" aria-label="WalletLens">
         <picture>
           <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
-          <img class="brand-icon" src="assets/app-icon-light.png" alt="WalletLens" width="26" height="26">
+          <img class="brand-icon" src="assets/app-icon-light.png" alt="" width="26" height="26">
         </picture>
         <span>WalletLens</span>
       </a>
@@ -528,16 +528,19 @@
         return "en";
       }
 
-      function createTierBadge(tier) {
+      function createTierBadge(tier, decorative) {
         if (!tier) return null;
         const badge = document.createElement("span");
         badge.className = "tier-badge tier-badge--" + tier;
+        if (decorative) {
+          badge.setAttribute("aria-hidden", "true");
+        }
         if (tier === "business") {
           const inner = document.createElement("span");
-          inner.textContent = "BUSINESS";
+          inner.textContent = "Business";
           badge.appendChild(inner);
         } else {
-          badge.textContent = "PRO";
+          badge.textContent = "Pro";
         }
         return badge;
       }
@@ -640,7 +643,7 @@
 
           p.appendChild(document.createTextNode(feat.text));
 
-          const badge = createTierBadge(feat.badge);
+          const badge = createTierBadge(feat.badge, true);
           if (badge) p.appendChild(badge);
 
           li.appendChild(p);
