@@ -2,8 +2,9 @@
  * WalletLens — Complete Feature List & Release Notes
  * Supported locales: en, ru, uk, de, es, fr, it, ja, pl
  *
- * To add a new release (e.g., 2.1):
- * Prepend a new release object to each locale's `releases` array.
+ * Adding a future release (e.g. 2.1):
+ * Prepend a release object to each locale's `releases` array.
+ * No icons or HTML/CSS edits required — just plain text and optional "business" / "pro" badges.
  */
 window.WALLETLENS_CONTENT = {
   supportedLocales: [
@@ -22,13 +23,10 @@ window.WALLETLENS_CONTENT = {
     en: {
       pageTitle: "Complete Feature List — WalletLens",
       heroTitle: "Complete Feature List",
-      heroVersion: "Version 2.0",
-      heroSubtitle: "Everything new in WalletLens 2.0 and the full overview of personal, multi-currency, and business expense capabilities.",
-      whatsNewEyebrow: "Release Notes",
-      whatsNewTitle: "What’s New in WalletLens",
-      coreEyebrow: "Core Platform",
-      coreTitle: "Everything Included in WalletLens",
-      coreSubtitle: "Built for speed, clarity, and complete privacy — right on your device.",
+      heroIntro: "WalletLens is updated regularly with new capabilities. Keep the app up to date to get the latest features. Below is the complete overview of what’s new in each version and the core features included in WalletLens.",
+      historyTitle: "Version History",
+      coreTitle: "Core Features",
+      coreIntro: "Everything built into WalletLens for fast, private everyday finance tracking on your device.",
       subscriptionFootnote: "Some features require a WalletLens Pro or Business subscription.",
       languageLabel: "Language",
       footer: {
@@ -39,54 +37,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Version 2.0",
+          heading: "WalletLens 2.0",
           date: "December 2026",
-          summary: "Our biggest update yet: full business trip expense reporting, audit-ready PDF and ZIP exports, live & historical exchange rates, and next-generation offline receipt & tax recognition.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Trips & Expense Reports",
+              title: "Features for Business subscribers",
               badge: "business",
               items: [
-                { text: "Group expenses by business trip or project with dates, destinations, and clear settlement status." },
-                { text: "Track cash advances and automatically calculate reimbursements and remaining balances." },
-                { text: "Create corporate wallets and cards to separate company-paid expenses from out-of-pocket costs." },
-                { text: "Link existing transactions or scan new receipts directly into an active expense report." },
-                { text: "Add accounting metadata — cost center, project code, and employee details — ready for finance teams." }
+                "Group expenses by business trip or project with dates, destinations, and clear settlement status.",
+                "Track cash advances and automatically calculate reimbursements and remaining balances.",
+                "Create corporate wallets and cards to separate company-paid expenses from out-of-pocket costs.",
+                "Link existing transactions or scan new receipts directly into an active expense report.",
+                "Add accounting metadata — cost center, project code, and employee details — and export audit-ready PDF, ZIP, CSV, or AirPrint expense reports."
               ]
             },
             {
-              icon: "export",
-              title: "PDF, ZIP & AirPrint Export",
+              title: "Features for Pro subscribers",
               badge: "pro",
               items: [
-                { text: "Generate polished PDF reports featuring an executive summary, category totals, VAT/tax breakdown, and numbered receipt attachments." },
-                { text: "Export complete ZIP packages bundling the PDF report, structured CSV ledger, and original receipt photos." },
-                { text: "Print reports in one tap directly from your device with AirPrint." },
-                { text: "Accounting-ready export and AirPrint tailored specifically for Business Expense Reports.", badge: "business" },
-                { text: "Export your personal transactions to CSV anytime for free — your data always stays portable." }
+                "Generate polished PDF reports with a summary, category breakdown, VAT/tax table, and numbered receipt attachments.",
+                "Export complete ZIP archives bundling the PDF report, structured CSV ledger, and original receipt photos.",
+                "Print reports in one tap directly from your device with AirPrint.",
+                "Convert expenses automatically using live and historical exchange rates for the exact purchase date.",
+                "Record cross-currency transfers between wallets and view unified multi-currency analytics in your primary currency.",
+                "Unlock unlimited offline receipt scanning, unlimited wallets and custom categories, custom colors, and full analytics history with spending habits and recurring subscriptions."
               ]
             },
             {
-              icon: "currency",
-              title: "Exchange Rates & Conversion",
-              badge: "pro",
+              title: "Features for all users",
               items: [
-                { text: "Automatically convert expenses using live and historical exchange rates for the exact purchase date." },
-                { text: "Record cross-currency transfers between wallets with transparent exchange rate and amount tracking." },
-                { text: "View unified multi-currency analytics automatically normalized into your primary currency." },
-                { text: "Fetch exchange rates anonymously from public sources without ever transmitting personal or financial data." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Smarter Scanner & Taxes",
-              items: [
-                { text: "Automatically extract VAT, tax amounts, merchant tax IDs, and purchase country/city directly on your device." },
-                { text: "Next-generation local merchant learning remembers your preferred store names and categories over time." },
-                { text: "Instant recognition of paper receipts and fiscal QR codes — 100% offline with zero cloud uploads." },
-                { text: "Includes 5 free receipt scans every month; unlock unlimited receipt scanning with Pro.", badge: "pro" }
+                "Extract VAT, tax amounts, merchant tax IDs, and purchase country/city automatically on your device.",
+                "Enjoy next-generation local merchant learning that remembers your preferred store names and categories.",
+                "Scan paper receipts and fiscal QR codes 100% offline (includes 5 free receipt scans every month).",
+                "Export your personal transactions to CSV anytime for free — your data always stays portable.",
+                "Includes performance, stability, and usability improvements across the app."
               ]
             }
           ]
@@ -94,27 +78,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Wallets & Everyday Tracking",
-          description: "Organize cash, debit cards, and personal or work accounts in one clean dashboard. Add expenses, income, and transfers in seconds with instant search and rich filters. Up to 3 wallets free; unlimited wallets and custom colors with Pro.",
+          lead: "Wallets & Everyday Tracking.",
+          text: "Manage cash, debit and credit cards, and personal or work accounts in one clean dashboard with instant search, transfers, and rich filters (up to 3 wallets free; unlimited with Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Smart Analytics & Insights",
-          description: "Explore spending dynamics, category breakdowns, daily trends, and weekday spending heatmaps. Uncover spending habits, recurring subscriptions, and full historical periods with Pro.",
+          lead: "Smart Analytics & Insights.",
+          text: "Monitor spending dynamics, category breakdowns, daily trends, and weekday spending heatmaps, plus full historical periods, spending habits, and recurring subscription detection with Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Flexible Categories",
-          description: "Start with curated categories or tailor your own icons and structure. Up to 3 custom categories included free; unlimited custom categories and color themes with Pro.",
+          lead: "Flexible Categories.",
+          text: "Start with curated categories and icons or create your own structure (up to 3 custom categories free; unlimited categories and custom colors with Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Private by Default",
-          description: "No accounts, no cloud servers, and no third-party analytics trackers. All transactions, receipts, OCR processing, and expense reports stay exclusively on your device, protected by Face ID or Touch ID."
+          lead: "Private by Default.",
+          text: "No accounts, no cloud servers, and no third-party trackers. All transactions, receipts, OCR recognition, and expense reports stay exclusively on your device, protected by Face ID or Touch ID."
         }
       ]
     },
@@ -122,13 +102,10 @@ window.WALLETLENS_CONTENT = {
     ru: {
       pageTitle: "Полный список функций — WalletLens",
       heroTitle: "Полный список функций",
-      heroVersion: "Версия 2.0",
-      heroSubtitle: "Все нововведения WalletLens 2.0 и полный обзор возможностей для личного бюджета, мультивалютного учёта и командировочных отчётов.",
-      whatsNewEyebrow: "История изменений",
-      whatsNewTitle: "Что нового в WalletLens",
-      coreEyebrow: "Базовые возможности",
-      coreTitle: "Всё, что есть в WalletLens",
-      coreSubtitle: "Создано для скорости, ясности и полной приватности — прямо на Вашем устройстве.",
+      heroIntro: "Приложение WalletLens регулярно обновляется. С каждым обновлением добавляются новые функции. Используйте новейшую версию, чтобы иметь доступ ко всем возможностям. Ниже приведена информация о том, какие новые функции были представлены в каждой из версий, а также обзор базовых возможностей.",
+      historyTitle: "История версий",
+      coreTitle: "Базовые возможности",
+      coreIntro: "Всё, что встроено в WalletLens для быстрого и приватного учёта финансов прямо на Вашем устройстве.",
       subscriptionFootnote: "Некоторые функции требуют подписки WalletLens Pro или Business.",
       languageLabel: "Язык",
       footer: {
@@ -139,54 +116,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Версия 2.0",
+          heading: "WalletLens 2.0",
           date: "Декабрь 2026",
-          summary: "Самое масштабное обновление WalletLens: полноценные авансовые отчёты по командировкам, аудит-экспорт в PDF и ZIP, актуальные и исторические курсы валют, а также новое поколение офлайн-сканера чеков с распознаванием налогов.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Командировки и авансовые отчёты",
+              title: "Функции для подписчиков Business",
               badge: "business",
               items: [
-                { text: "Объединяйте расходы по поездкам и проектам с датами, направлением и наглядным статусом расчёта." },
-                { text: "Учитывайте выданные авансы и автоматически рассчитывайте сумму к возмещению или остаток." },
-                { text: "Создавайте корпоративные счета и карты, чтобы чётко отделять расходы компании от личных средств." },
-                { text: "Привязывайте существующие транзакции или сканируйте новые чеки сразу в нужный отчёт." },
-                { text: "Добавляйте бухгалтерские реквизиты — центр затрат, код проекта и данные сотрудника — для быстрой сдачи отчётности." }
+                "Объединяйте расходы по командировкам и проектам с датами, направлением и наглядным статусом расчёта.",
+                "Учитывайте выданные авансы и автоматически рассчитывайте сумму к возмещению или остаток.",
+                "Создавайте корпоративные кошельки и карты, чтобы чётко отделять расходы компании от личных средств.",
+                "Привязывайте существующие транзакции или сканируйте новые чеки сразу в активный авансовый отчёт.",
+                "Добавляйте бухгалтерские реквизиты (центр затрат, код проекта, данные сотрудника) и выгружайте готовые для бухгалтерии отчёты в PDF, ZIP, CSV или на печать через AirPrint."
               ]
             },
             {
-              icon: "export",
-              title: "Экспорт в PDF, ZIP и AirPrint",
+              title: "Функции для подписчиков Pro",
               badge: "pro",
               items: [
-                { text: "Формируйте аккуратные PDF-отчёты с итоговой сводкой, разбивкой по категориям, налоговой таблицей (НДС) и пронумерованными чеками." },
-                { text: "Выгружайте полные ZIP-архивы: PDF-отчёт, структурированный CSV-реестр и оригиналы фотографий чеков." },
-                { text: "Печатайте готовые отчёты в одно касание прямо с устройства через AirPrint." },
-                { text: "Бухгалтерский экспорт и печать AirPrint, специально адаптированные для командировочных отчётов.", badge: "business" },
-                { text: "Бесплатный экспорт личных транзакций в CSV в любой момент — Ваши данные всегда принадлежат только Вам." }
+                "Формируйте аккуратные PDF-отчёты с итоговой сводкой, разбивкой по категориям, налоговой таблицей (НДС) и пронумерованными чеками.",
+                "Выгружайте полные ZIP-архивы: PDF-отчёт, структурированный CSV-реестр и оригиналы фотографий чеков.",
+                "Печатайте отчёты в одно касание прямо с устройства через AirPrint.",
+                "Автоматически пересчитывайте расходы по актуальному и историческому курсу валют на точную дату покупки.",
+                "Ведите кросс-валютные переводы между счетами и смотрите единую мультивалютную аналитику в основной валюте.",
+                "Безлимитное офлайн-сканирование чеков, неограниченное число кошельков и категорий, выбор цветов, полная история аналитики, анализ привычек и регулярных подписок."
               ]
             },
             {
-              icon: "currency",
-              title: "Курсы валют и конвертация",
-              badge: "pro",
+              title: "Функции для всех пользователей",
               items: [
-                { text: "Автоматический пересчёт трат по актуальному и историческому курсу на точную дату покупки." },
-                { text: "Кросс-валютные переводы между счетами с прозрачным отображением курса и сумм." },
-                { text: "Единая мультивалютная аналитика с автоматическим приведением всех трат к основной валюте." },
-                { text: "Анонимная загрузка курсов из открытых источников без передачи личных или финансовых данных." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Умнее сканер чеков и налоги",
-              items: [
-                { text: "Автоматическое распознавание НДС, суммы налога, налогового номера продавца, страны и города покупки прямо на устройстве." },
-                { text: "Новое поколение локального автообучения запоминает привычные названия магазинов и категории." },
-                { text: "Мгновенное распознавание бумажных чеков и фискальных QR-кодов — полностью офлайн, без отправки фото в облако." },
-                { text: "5 бесплатных сканирований чеков каждый месяц; безлимитное сканирование доступно в Pro.", badge: "pro" }
+                "Автоматическое распознавание НДС, суммы налога, налогового номера продавца, страны и города покупки прямо на устройстве.",
+                "Новое поколение локального автообучения запоминает привычные названия магазинов и категории.",
+                "Мгновенное распознавание бумажных чеков и фискальных QR-кодов полностью офлайн (5 бесплатных сканирований каждый месяц).",
+                "Бесплатный экспорт личных транзакций в CSV в любой момент — Ваши данные всегда принадлежат только Вам.",
+                "Внесены улучшения, повышающие производительность, стабильность и удобство работы."
               ]
             }
           ]
@@ -194,27 +157,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Кошельки и ежедневный учёт",
-          description: "Ведите наличные, банковские карты, личные и рабочие счета на одном экране. Быстрый ввод операций, переводы, мгновенный поиск и гибкие фильтры. До 3 кошельков бесплатно; безлимит и выбор цветов в Pro.",
+          lead: "Кошельки и ежедневный учёт.",
+          text: "Ведите наличные, банковские карты, личные и рабочие счета на одном экране с быстрым вводом, переводами, поиском и фильтрами (до 3 кошельков бесплатно; безлимит в Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Умная аналитика и инсайты",
-          description: "Наглядная динамика трат, структура по категориям, дневные тренды и тепловая карта расходов по дням недели. Глубокая история, анализ привычек и регулярных подписок доступны в Pro.",
+          lead: "Умная аналитика и инсайты.",
+          text: "Отслеживайте динамику трат, разбивку по категориям, дневные тренды и тепловую карту расходов по дням недели; полная история, привычки и регулярные подписки доступны в Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Гибкие категории",
-          description: "Продуманный набор базовых категорий и возможность создавать собственные. До 3 пользовательских категорий бесплатно; безлимит и настройка цветов в Pro.",
+          lead: "Гибкие категории.",
+          text: "Используйте готовый набор категорий и иконок или настраивайте собственную структуру (до 3 пользовательских категорий бесплатно; безлимит и цвета в Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Приватность по умолчанию",
-          description: "Без аккаунтов, облачных серверов и сторонних трекеров. Вся история операций, чеки, распознавание и отчёты хранятся исключительно локально на Вашем устройстве под защитой Face ID или Touch ID."
+          lead: "Приватность по умолчанию.",
+          text: "Без аккаунтов, облачных серверов и сторонних трекеров. Вся история операций, чеки, распознавание и отчёты хранятся исключительно локально на Вашем устройстве под защитой Face ID или Touch ID."
         }
       ]
     },
@@ -222,13 +181,10 @@ window.WALLETLENS_CONTENT = {
     uk: {
       pageTitle: "Повний список функцій — WalletLens",
       heroTitle: "Повний список функцій",
-      heroVersion: "Версія 2.0",
-      heroSubtitle: "Усі нововведення WalletLens 2.0 та повний огляд можливостей для особистих фінансів, мультивалютного обліку та авансових звітів.",
-      whatsNewEyebrow: "Історія змін",
-      whatsNewTitle: "Що нового у WalletLens",
-      coreEyebrow: "Базові можливості",
-      coreTitle: "Усе, що є у WalletLens",
-      coreSubtitle: "Створено для швидкості, ясності та повної приватності — просто на Вашому пристрої.",
+      heroIntro: "Застосунок WalletLens регулярно оновлюється. Із кожним оновленням додаються нові функції. Використовуйте найновішу версію, щоб мати доступ до всіх можливостей. Нижче наведено перелік нововведень кожної версії та огляд базових можливостей.",
+      historyTitle: "Історія версій",
+      coreTitle: "Базові можливості",
+      coreIntro: "Усе, що вбудовано у WalletLens для швидкого та приватного обліку фінансів просто на Вашому пристрої.",
       subscriptionFootnote: "Деякі функції потребують підписки WalletLens Pro або Business.",
       languageLabel: "Мова",
       footer: {
@@ -239,54 +195,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Версія 2.0",
+          heading: "WalletLens 2.0",
           date: "Грудень 2026",
-          summary: "Наймасштабніше оновлення WalletLens: повноцінні звіти про відрядження, аудит-експорт у PDF та ZIP, актуальні й історичні курси валют і нове покоління офлайн-сканера чеків із розпізнаванням податків.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Відрядження та авансові звіти",
+              title: "Функції для підписників Business",
               badge: "business",
               items: [
-                { text: "Об’єднуйте витрати за поїздками та проєктами з датами, напрямками й прозорим статусом розрахунку." },
-                { text: "Ведіть облік виданих авансів та автоматично розраховуйте суму до відшкодування або залишок." },
-                { text: "Створюйте корпоративні рахунки й картки, щоб чітко відокремлювати витрати компанії від власних коштів." },
-                { text: "Прив’язуйте наявні транзакції або скануйте нові чеки одразу до потрібного звіту." },
-                { text: "Додавайте бухгалтерські реквізити — центр витрат, код проєкту та дані працівника — готові для фінвідділу." }
+                "Об’єднуйте витрати за відрядженнями та проєктами з датами, напрямками й прозорим статусом розрахунку.",
+                "Ведіть облік виданих авансів та автоматично розраховуйте суму до відшкодування або залишок.",
+                "Створюйте корпоративні гаманці й картки, щоб чітко відокремлювати витрати компанії від власних коштів.",
+                "Прив’язуйте наявні транзакції або скануйте нові чеки одразу до активного авансового звіту.",
+                "Додавайте бухгалтерські реквізити (центр витрат, код проєкту, дані працівника) та експортуйте готові для бухгалтерії звіти у PDF, ZIP, CSV або через AirPrint."
               ]
             },
             {
-              icon: "export",
-              title: "Експорт у PDF, ZIP та AirPrint",
+              title: "Функції для підписників Pro",
               badge: "pro",
               items: [
-                { text: "Створюйте охайні PDF-звіти з підсумками, розбивкою за категоріями, податковою таблицею (ПДВ) і пронумерованими чеками." },
-                { text: "Вивантажуйте повні ZIP-архіви: PDF-звіт, структурований CSV-реєстр та оригінали фото чеків." },
-                { text: "Друкуйте звіти в один дотик просто з пристрою через AirPrint." },
-                { text: "Бухгалтерський експорт і друк AirPrint, створені спеціально для звітів про відрядження.", badge: "business" },
-                { text: "Безкоштовний експорт особистих транзакцій у CSV будь-коли — Ваші дані завжди під Вашим контролем." }
+                "Створюйте охайні PDF-звіти з підсумками, розбивкою за категоріями, податковою таблицею (ПДВ) і пронумерованими чеками.",
+                "Вивантажуйте повні ZIP-архіви: PDF-звіт, структурований CSV-реєстр та оригінали фото чеків.",
+                "Друкуйте звіти в один дотик просто з пристрою через AirPrint.",
+                "Автоматично перераховуйте витрати за актуальним та історичним курсом валют на точну дату покупки.",
+                "Виконуйте крос-валютні перекази між гаманцями та переглядайте єдину мультивалютну аналітику в основній валюті.",
+                "Безлімітне офлайн-сканування чеків, необмежена кількість гаманців і категорій, власні кольори, повна історія аналітики, аналіз звичок і регулярних підписок."
               ]
             },
             {
-              icon: "currency",
-              title: "Курси валют і конвертація",
-              badge: "pro",
+              title: "Функції для всіх користувачів",
               items: [
-                { text: "Автоматичний перерахунок витрат за актуальним та історичним курсом на точну дату покупки." },
-                { text: "Крос-валютні перекази між гаманцями з прозорим обліком курсу й сум." },
-                { text: "Єдина мультивалютна аналітика з автоматичним переведенням усіх витрат в основну валюту." },
-                { text: "Анонімне завантаження курсів із відкритих джерел без передачі особистих або фінансових даних." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Розумніший сканер чеків і податки",
-              items: [
-                { text: "Автоматичне розпізнавання ПДВ, сум податків, податкового номера продавця, країни та міста покупки просто на пристрої." },
-                { text: "Нове покоління локального автонавчання запам’ятовує звичні назви магазинів і категорії." },
-                { text: "Миттєве розпізнавання паперових чеків і фіскальних QR-кодів — 100% офлайн без надсилання в хмару." },
-                { text: "5 безкоштовних сканувань чеків щомісяця; безлімітне сканування доступне з Pro.", badge: "pro" }
+                "Автоматичне розпізнавання ПДВ, сум податків, податкового номера продавця, країни та міста покупки просто на пристрої.",
+                "Нове покоління локального автонавчання запам’ятовує звичні назви магазинів і категорії.",
+                "Миттєве розпізнавання паперових чеків і фіскальних QR-кодів на 100% офлайн (5 безкоштовних сканувань щомісяця).",
+                "Безкоштовний експорт особистих транзакцій у CSV будь-коли — Ваші дані завжди під Вашим контролем.",
+                "Внесено поліпшення продуктивності, стабільності та зручності користування."
               ]
             }
           ]
@@ -294,27 +236,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Гаманці та щоденний облік",
-          description: "Керуйте готівкою, картками, особистими та робочими рахунками на одному екрані. Швидке додавання операцій, перекази, миттєвий пошук і фільтри. До 3 гаманців безкоштовно; безліміт і власні кольори у Pro.",
+          lead: "Гаманці та щоденний облік.",
+          text: "Керуйте готівкою, картками, особистими й робочими рахунками на одному екрані зі швидким додаванням, переказами, пошуком і фільтрами (до 3 гаманців безкоштовно; безліміт у Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Розумна аналітика та інсайти",
-          description: "Динаміка витрат, розподіл за категоріями, щоденні тренди й теплова карта витрат за днями тижня. Повна історія, аналіз звичок і регулярних підписок доступні у Pro.",
+          lead: "Розумна аналітика та інсайти.",
+          text: "Відстежуйте динаміку витрат, розподіл за категоріями, щоденні тренди й теплову карту за днями тижня; повна історія, звички та регулярні підписки доступні у Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Гнучкі категорії",
-          description: "Продуманий набір стандартних категорій і можливість створювати власні. До 3 користувацьких категорій безкоштовно; безліміт і налаштування кольорів у Pro.",
+          lead: "Гнучкі категорії.",
+          text: "Користуйтеся готовим набором категорій та іконок або створюйте власну структуру (до 3 користувацьких категорій безкоштовно; безліміт і кольори у Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Приватність за замовчуванням",
-          description: "Жодних акаунтів, хмарних серверів і сторонніх трекерів. Усі транзакції, чеки, розпізнавання та звіти зберігаються виключно локально на Вашому пристрої під захистом Face ID або Touch ID."
+          lead: "Приватність за замовчуванням.",
+          text: "Жодних акаунтів, хмарних серверів і сторонніх трекерів. Усі транзакції, чеки, розпізнавання та звіти зберігаються виключно локально на Вашому пристрої під захистом Face ID або Touch ID."
         }
       ]
     },
@@ -322,13 +260,10 @@ window.WALLETLENS_CONTENT = {
     de: {
       pageTitle: "Vollständige Liste der Funktionen — WalletLens",
       heroTitle: "Vollständige Liste der Funktionen",
-      heroVersion: "Version 2.0",
-      heroSubtitle: "Alle Neuerungen in WalletLens 2.0 und die komplette Übersicht aller Funktionen für persönliche Finanzen, Mehrwährungskonten und Spesenabrechnungen.",
-      whatsNewEyebrow: "Versionshinweise",
-      whatsNewTitle: "Neu in WalletLens",
-      coreEyebrow: "Kernfunktionen",
-      coreTitle: "Alles, was WalletLens bietet",
-      coreSubtitle: "Entwickelt für Geschwindigkeit, Klarheit und maximale Privatsphäre — direkt auf Ihrem Gerät.",
+      heroIntro: "WalletLens wird regelmäßig mit neuen Funktionen aktualisiert. Halten Sie die App auf dem neuesten Stand, um alle Möglichkeiten zu nutzen. Unten finden Sie die Übersicht aller Neuerungen jeder Version sowie die Kernfunktionen von WalletLens.",
+      historyTitle: "Versionsverlauf",
+      coreTitle: "Kernfunktionen",
+      coreIntro: "Alles, was WalletLens für schnelles, privates Finanzmanagement direkt auf Ihrem Gerät mitbringt.",
       subscriptionFootnote: "Einige Funktionen erfordern ein WalletLens Pro- oder Business-Abonnement.",
       languageLabel: "Sprache",
       footer: {
@@ -339,54 +274,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Version 2.0",
+          heading: "WalletLens 2.0",
           date: "Dezember 2026",
-          summary: "Unser bisher größtes Update: vollständige Reisekosten- und Spesenabrechnungen, prüfungsfertige PDF- und ZIP-Exporte, aktuelle und historische Wechselkurse sowie Offline-Beleg- und Steuererkennung der nächsten Generation.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Reisen & Spesenabrechnungen",
+              title: "Funktionen für Business-Abonnenten",
               badge: "business",
               items: [
-                { text: "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Reiseziel und Abrechnungsstatus." },
-                { text: "Verwalten Sie Barvorschüsse und berechnen Sie Erstattungen sowie Restsalden automatisch." },
-                { text: "Trennen Sie Firmenkarten und Geschäftskonten sauber von privat ausgelegten Kosten." },
-                { text: "Verknüpfen Sie bestehende Transaktionen oder scannen Sie Belege direkt in eine aktive Abrechnung." },
-                { text: "Ergänzen Sie Buchhaltungsdaten wie Kostenstelle, Projektcode und Mitarbeiterangaben für die Finanzbuchhaltung." }
+                "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Reiseziel und Abrechnungsstatus.",
+                "Verwalten Sie Barvorschüsse und berechnen Sie Erstattungen sowie Restsalden automatisch.",
+                "Trennen Sie Firmenkarten und Geschäftskonten sauber von privat ausgelegten Kosten.",
+                "Verknüpfen Sie bestehende Transaktionen oder scannen Sie neue Belege direkt in eine aktive Spesenabrechnung.",
+                "Ergänzen Sie Buchhaltungsdaten (Kostenstelle, Projektcode, Mitarbeiterangaben) und exportieren Sie prüfungsfertige PDF-, ZIP-, CSV- oder AirPrint-Berichte."
               ]
             },
             {
-              icon: "export",
-              title: "PDF-, ZIP- & AirPrint-Export",
+              title: "Funktionen für Pro-Abonnenten",
               badge: "pro",
               items: [
-                { text: "Erstellen Sie strukturierte PDF-Berichte mit Gesamtübersicht, Kategoriesummen, MwSt.-/Steueraufstellung und nummerierten Belegen." },
-                { text: "Exportieren Sie komplette ZIP-Archive mit PDF-Bericht, CSV-Tabelle und Original-Belegfotos." },
-                { text: "Drucken Sie Berichte mit einem Tippen direkt über AirPrint." },
-                { text: "Buchhaltungsfertiger Export und AirPrint speziell für geschäftliche Spesenabrechnungen.", badge: "business" },
-                { text: "Kostenloser CSV-Export persönlicher Transaktionen jederzeit — Ihre Daten bleiben immer portabel." }
+                "Erstellen Sie strukturierte PDF-Berichte mit Gesamtübersicht, Kategoriesummen, MwSt.-/Steueraufstellung und nummerierten Belegen.",
+                "Exportieren Sie komplette ZIP-Archive mit PDF-Bericht, CSV-Tabelle und Original-Belegfotos.",
+                "Drucken Sie Berichte mit einem Tippen direkt über AirPrint.",
+                "Rechnen Sie Ausgaben automatisch mit aktuellen und historischen Wechselkursen exakt zum Kaufdatum um.",
+                "Erfassen Sie währungsübergreifende Umbuchungen und sehen Sie einheitliche Mehrwährungs-Analysen in Ihrer Hauptwährung.",
+                "Unbegrenztes Offline-Belegscannen, unbegrenzte Geldbörsen und eigene Kategorien, individuelle Farben sowie voller Analyseverlauf mit Ausgabegewohnheiten und wiederkehrenden Abonnements."
               ]
             },
             {
-              icon: "currency",
-              title: "Wechselkurse & Umrechnung",
-              badge: "pro",
+              title: "Funktionen für alle Benutzer",
               items: [
-                { text: "Automatische Umrechnung mit aktuellen und historischen Wechselkursen exakt zum Kaufdatum." },
-                { text: "Währungsübergreifende Umbuchungen zwischen Geldbörsen mit transparenter Kursanzeige." },
-                { text: "Einheitliche Mehrwährungs-Analysen, automatisch in Ihre Hauptwährung umgerechnet." },
-                { text: "Anonyme Kursabfragen über öffentliche Dienste ohne Übermittlung persönlicher oder finanzieller Daten." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Schlauerer Scanner & Steuern",
-              items: [
-                { text: "Automatische Erkennung von MwSt., Steuerbeträgen, Steuernummern sowie Land und Stadt des Einkaufs direkt auf dem Gerät." },
-                { text: "Lokales Händler-Lernen der nächsten Generation merkt sich Ihre bevorzugten Namen und Kategorien." },
-                { text: "Sofortige Erkennung von Papierbelegen und QR-Codes — 100 % offline ohne Cloud-Upload." },
-                { text: "5 kostenlose Belegscans pro Monat inklusive; unbegrenztes Scannen mit Pro.", badge: "pro" }
+                "Automatische Erkennung von MwSt., Steuerbeträgen, Steuernummern sowie Land und Stadt des Einkaufs direkt auf dem Gerät.",
+                "Lokales Händler-Lernen der nächsten Generation merkt sich Ihre bevorzugten Namen und Kategorien.",
+                "Sofortige Erkennung von Papierbelegen und QR-Codes zu 100 % offline (inklusive 5 kostenloser Scans pro Monat).",
+                "Kostenloser CSV-Export persönlicher Transaktionen jederzeit — Ihre Daten bleiben immer portabel.",
+                "Leistungs-, Stabilitäts- und Bedienungsverbesserungen in der gesamten App."
               ]
             }
           ]
@@ -394,27 +315,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Geldbörsen & tägliche Übersicht",
-          description: "Verwalten Sie Bargeld, Karten sowie private und geschäftliche Konten an einem Ort. Blitzschnelle Eingabe, Umbuchungen, Sofortsuche und Filter. Bis zu 3 Geldbörsen kostenlos; unbegrenzt und mit eigenen Farben in Pro.",
+          lead: "Geldbörsen & tägliche Übersicht.",
+          text: "Verwalten Sie Bargeld, Karten sowie private und geschäftliche Konten an einem Ort mit schneller Eingabe, Umbuchungen, Sofortsuche und Filtern (bis zu 3 Geldbörsen kostenlos; unbegrenzt mit Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Smarte Analysen & Einblicke",
-          description: "Verfolgen Sie Ausgabendynamik, Kategorien, Tagestrends und eine Wochentags-Heatmap. Vollständige Historie, Ausgabegewohnheiten und wiederkehrende Abonnements mit Pro.",
+          lead: "Smarte Analysen & Einblicke.",
+          text: "Verfolgen Sie Ausgabendynamik, Kategorien, Tagestrends und eine Wochentags-Heatmap; vollständige Historie, Gewohnheiten und Abonnement-Erkennung mit Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Flexible Kategorien",
-          description: "Starten Sie mit durchdachten Standardkategorien oder erstellen Sie eigene Strukturen. Bis zu 3 eigene Kategorien kostenlos; unbegrenzte Kategorien und Farben in Pro.",
+          lead: "Flexible Kategorien.",
+          text: "Starten Sie mit durchdachten Standardkategorien oder erstellen Sie eigene Strukturen (bis zu 3 eigene Kategorien kostenlos; unbegrenzt und mit eigenen Farben in Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Privatsphäre als Standard",
-          description: "Keine Konten, keine Cloud-Server und keine Tracking-Dienste. Alle Buchungen, Belege, OCR-Erkennung und Abrechnungen bleiben ausschließlich lokal auf Ihrem Gerät — geschützt durch Face ID oder Touch ID."
+          lead: "Privatsphäre als Standard.",
+          text: "Keine Konten, keine Cloud-Server und keine Tracker von Drittanbietern. Alle Buchungen, Belege, OCR-Erkennung und Abrechnungen bleiben ausschließlich lokal auf Ihrem Gerät — geschützt durch Face ID oder Touch ID."
         }
       ]
     },
@@ -422,13 +339,10 @@ window.WALLETLENS_CONTENT = {
     es: {
       pageTitle: "Lista completa de funciones — WalletLens",
       heroTitle: "Lista completa de funciones",
-      heroVersion: "Versión 2.0",
-      heroSubtitle: "Todas las novedades de WalletLens 2.0 y el resumen completo de funciones para finanzas personales, multidivisa e informes de gastos.",
-      whatsNewEyebrow: "Notas de la versión",
-      whatsNewTitle: "Novedades de WalletLens",
-      coreEyebrow: "Plataforma principal",
-      coreTitle: "Todo lo que incluye WalletLens",
-      coreSubtitle: "Diseñado para ofrecer rapidez, claridad y privacidad total, directamente en tu dispositivo.",
+      heroIntro: "WalletLens se actualiza periódicamente con nuevas funciones. Mantén la app al día para disfrutar de todas sus capacidades. A continuación encontrarás las novedades de cada versión y el resumen de las funciones principales.",
+      historyTitle: "Historial de versiones",
+      coreTitle: "Funciones principales",
+      coreIntro: "Todo lo que incluye WalletLens para un control financiero rápido y privado directamente en tu dispositivo.",
       subscriptionFootnote: "Algunas funciones requieren una suscripción a WalletLens Pro o Business.",
       languageLabel: "Idioma",
       footer: {
@@ -439,54 +353,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Versión 2.0",
+          heading: "WalletLens 2.0",
           date: "Diciembre de 2026",
-          summary: "Nuestra mayor actualización hasta ahora: informes completos de gastos de viaje, exportación en PDF y ZIP lista para contabilidad, tipos de cambio actuales e históricos y escáner sin conexión con reconocimiento fiscal.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Viajes e informes de gastos",
+              title: "Funciones para suscriptores de Business",
               badge: "business",
               items: [
-                { text: "Agrupa gastos por viaje de negocios o proyecto con fechas, destinos y estado de liquidación." },
-                { text: "Controla anticipos en efectivo y calcula automáticamente reembolsos y saldos pendientes." },
-                { text: "Crea carteras y tarjetas corporativas para separar gastos de empresa de tus pagos personales." },
-                { text: "Vincula transacciones existentes o escanea nuevos recibos directamente en un informe activo." },
-                { text: "Añade datos contables — centro de costes, código de proyecto e información del empleado — listos para contabilidad." }
+                "Agrupa gastos por viaje de negocios o proyecto con fechas, destinos y estado de liquidación.",
+                "Controla anticipos en efectivo y calcula automáticamente reembolsos y saldos pendientes.",
+                "Crea carteras y tarjetas corporativas para separar gastos de empresa de tus pagos personales.",
+                "Vincula transacciones existentes o escanea nuevos recibos directamente en un informe de gastos activo.",
+                "Añade datos contables (centro de costes, código de proyecto e información del empleado) y exporta informes listos para contabilidad en PDF, ZIP, CSV o AirPrint."
               ]
             },
             {
-              icon: "export",
-              title: "Exportación PDF, ZIP y AirPrint",
+              title: "Funciones para suscriptores de Pro",
               badge: "pro",
               items: [
-                { text: "Genera informes PDF impecables con resumen general, totales por categoría, desglose de IVA/impuestos y recibos numerados." },
-                { text: "Exporta archivos ZIP completos con el informe PDF, registro CSV estructurado y fotos originales de los recibos." },
-                { text: "Imprime informes en un toque directamente desde tu dispositivo con AirPrint." },
-                { text: "Exportación contable y AirPrint adaptados específicamente a los informes de gastos Business.", badge: "business" },
-                { text: "Exporta tus transacciones personales en CSV gratis en cualquier momento: tus datos siempre son tuyos." }
+                "Genera informes PDF impecables con resumen general, totales por categoría, desglose de IVA/impuestos y recibos numerados.",
+                "Exporta archivos ZIP completos con el informe PDF, registro CSV estructurado y fotos originales de los recibos.",
+                "Imprime informes en un toque directamente desde tu dispositivo con AirPrint.",
+                "Convierte gastos automáticamente con tipos de cambio actuales e históricos de la fecha exacta de compra.",
+                "Registra transferencias entre carteras en distintas divisas y consulta analíticas multidivisa en tu moneda principal.",
+                "Desbloquea escaneos ilimitados sin conexión, carteras y categorías personalizadas ilimitadas, colores propios e historial completo de analíticas con hábitos y suscripciones recurrentes."
               ]
             },
             {
-              icon: "currency",
-              title: "Tipos de cambio y conversión",
-              badge: "pro",
+              title: "Funciones para todos los usuarios",
               items: [
-                { text: "Convierte gastos automáticamente con tipos de cambio actuales e históricos de la fecha exacta de compra." },
-                { text: "Registra transferencias entre carteras en distintas divisas con seguimiento transparente del tipo de cambio." },
-                { text: "Consulta analíticas multidivisa unificadas automáticamente en tu moneda principal." },
-                { text: "Obtén tipos de cambio de forma anónima sin enviar nunca datos personales ni financieros." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Escáner más inteligente e impuestos",
-              items: [
-                { text: "Extrae automáticamente IVA, importes fiscales, NIF/ID fiscal del comercio y país o ciudad directamente en tu dispositivo." },
-                { text: "El aprendizaje local de comercios de nueva generación recuerda tus nombres y categorías preferidas." },
-                { text: "Reconocimiento instantáneo de recibos en papel y códigos QR fiscales, 100 % sin conexión." },
-                { text: "Incluye 5 escaneos gratuitos al mes; desbloquea escaneos ilimitados con Pro.", badge: "pro" }
+                "Extrae automáticamente IVA, importes fiscales, NIF/ID fiscal del comercio y país o ciudad directamente en tu dispositivo.",
+                "El aprendizaje local de comercios de nueva generación recuerda tus nombres y categorías preferidas.",
+                "Escanea recibos en papel y códigos QR fiscales 100 % sin conexión (incluye 5 escaneos gratuitos al mes).",
+                "Exporta tus transacciones personales en CSV gratis en cualquier momento: tus datos siempre son tuyos.",
+                "Mejoras de rendimiento, estabilidad y usabilidad en toda la app."
               ]
             }
           ]
@@ -494,27 +394,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Carteras y control diario",
-          description: "Organiza efectivo, tarjetas y cuentas personales o de trabajo en un panel limpio. Añade movimientos y transferencias al instante con búsqueda y filtros. Hasta 3 carteras gratis; ilimitadas y colores personalizados con Pro.",
+          lead: "Carteras y control diario.",
+          text: "Organiza efectivo, tarjetas y cuentas personales o de trabajo en un panel limpio con entrada rápida, transferencias, búsqueda y filtros (hasta 3 carteras gratis; ilimitadas con Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Analíticas e información inteligente",
-          description: "Visualiza dinámica de gastos, desglose por categorías, tendencias diarias y mapa de calor por día de la semana. Historial completo, hábitos y suscripciones recurrentes con Pro.",
+          lead: "Analíticas e información inteligente.",
+          text: "Visualiza dinámica de gastos, desglose por categorías, tendencias diarias y mapa de calor semanal; historial completo, hábitos y suscripciones recurrentes con Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Categorías flexibles",
-          description: "Empieza con categorías integradas o diseña tu propia estructura. Hasta 3 categorías personalizadas gratis; categorías y colores ilimitados con Pro.",
+          lead: "Categorías flexibles.",
+          text: "Empieza con categorías integradas o diseña tu propia estructura (hasta 3 categorías personalizadas gratis; ilimitadas y colores propios con Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Privacidad por defecto",
-          description: "Sin cuentas, sin servidores en la nube y sin rastreadores de terceros. Todo tu historial, recibos, OCR e informes permanecen exclusivamente en tu dispositivo, protegidos con Face ID o Touch ID."
+          lead: "Privacidad por defecto.",
+          text: "Sin cuentas, sin servidores en la nube y sin rastreadores de terceros. Todo tu historial, recibos, OCR e informes permanecen exclusivamente en tu dispositivo, protegidos con Face ID o Touch ID."
         }
       ]
     },
@@ -522,13 +418,10 @@ window.WALLETLENS_CONTENT = {
     fr: {
       pageTitle: "Liste complète des fonctionnalités — WalletLens",
       heroTitle: "Liste complète des fonctionnalités",
-      heroVersion: "Version 2.0",
-      heroSubtitle: "Toutes les nouveautés de WalletLens 2.0 ainsi que l’aperçu complet des fonctionnalités personnelles, multidevises et notes de frais.",
-      whatsNewEyebrow: "Notes de version",
-      whatsNewTitle: "Nouveautés de WalletLens",
-      coreEyebrow: "Fonctionnalités clés",
-      coreTitle: "Tout ce qu’inclut WalletLens",
-      coreSubtitle: "Conçu pour la rapidité, la clarté et une confidentialité absolue — directement sur votre appareil.",
+      heroIntro: "WalletLens est régulièrement mis à jour avec de nouvelles fonctionnalités. Utilisez la dernière version pour profiter de toutes les possibilités. Voici le détail des nouveautés par version ainsi que les fonctionnalités essentielles de WalletLens.",
+      historyTitle: "Historique des versions",
+      coreTitle: "Fonctionnalités essentielles",
+      coreIntro: "Tout ce qu’intègre WalletLens pour un suivi financier rapide et confidentiel directement sur votre appareil.",
       subscriptionFootnote: "Certaines fonctionnalités nécessitent un abonnement WalletLens Pro ou Business.",
       languageLabel: "Langue",
       footer: {
@@ -539,54 +432,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Version 2.0",
+          heading: "WalletLens 2.0",
           date: "Décembre 2026",
-          summary: "Notre plus grande mise à jour : notes de frais professionnelles complètes, exports PDF et ZIP prêts pour la comptabilité, taux de change en direct et historiques, et reconnaissance hors ligne des reçus et taxes nouvelle génération.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Voyages et notes de frais",
+              title: "Fonctionnalités pour les abonnés Business",
               badge: "business",
               items: [
-                { text: "Regroupez vos dépenses par déplacement ou projet avec dates, destinations et statut de règlement." },
-                { text: "Suivez les avances de frais et calculez automatiquement les remboursements et soldes restants." },
-                { text: "Créez des portefeuilles et cartes d’entreprise afin de distinguer frais professionnels et dépenses personnelles." },
-                { text: "Associez des transactions existantes ou numérisez des reçus directement dans une note de frais active." },
-                { text: "Ajoutez vos métadonnées comptables — centre de coûts, code projet et informations collaborateur." }
+                "Regroupez vos dépenses par déplacement ou projet avec dates, destinations et statut de règlement.",
+                "Suivez les avances de frais et calculez automatiquement les remboursements et soldes restants.",
+                "Créez des portefeuilles et cartes d’entreprise afin de distinguer frais professionnels et dépenses personnelles.",
+                "Associez des transactions existantes ou numérisez des reçus directement dans une note de frais active.",
+                "Ajoutez des métadonnées comptables (centre de coûts, code projet, collaborateur) et exportez des notes de frais prêtes pour la comptabilité en PDF, ZIP, CSV ou AirPrint."
               ]
             },
             {
-              icon: "export",
-              title: "Export PDF, ZIP et AirPrint",
+              title: "Fonctionnalités pour les abonnés Pro",
               badge: "pro",
               items: [
-                { text: "Générez des rapports PDF soignés avec synthèse, totaux par catégorie, récapitulatif de TVA/taxes et justificatifs numérotés." },
-                { text: "Exportez des archives ZIP complètes incluant le PDF, le grand livre CSV structuré et les photos originales des reçus." },
-                { text: "Imprimez vos rapports en un geste directement depuis votre appareil via AirPrint." },
-                { text: "Export comptable et impression AirPrint dédiés aux notes de frais Business.", badge: "business" },
-                { text: "Export CSV gratuit de vos transactions personnelles à tout moment : vos données restent toujours portables." }
+                "Générez des rapports PDF soignés avec synthèse, totaux par catégorie, récapitulatif de TVA/taxes et justificatifs numérotés.",
+                "Exportez des archives ZIP complètes incluant le PDF, le grand livre CSV structuré et les photos originales des reçus.",
+                "Imprimez vos rapports en un geste directement depuis votre appareil via AirPrint.",
+                "Convertissez automatiquement vos dépenses aux taux de change actuels et historiques exacts de la date d’achat.",
+                "Enregistrez des virements multidevises entre portefeuilles et consultez des analyses multidevises unifiées dans votre devise principale.",
+                "Numérisation hors ligne illimitée, portefeuilles et catégories personnalisées illimités, couleurs sur mesure et historique analytique complet avec habitudes et abonnements récurrents."
               ]
             },
             {
-              icon: "currency",
-              title: "Taux de change et conversion",
-              badge: "pro",
+              title: "Fonctionnalités pour tous les utilisateurs",
               items: [
-                { text: "Conversion automatique aux taux de change actuels et historiques exacts de la date d’achat." },
-                { text: "Virements multidevises entre portefeuilles avec suivi transparent du taux et des montants." },
-                { text: "Analyses multidevises unifiées automatiquement converties dans votre devise principale." },
-                { text: "Récupération anonyme des taux de change publics sans jamais transmettre de données personnelles ou financières." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Scanner plus intelligent et taxes",
-              items: [
-                { text: "Extraction automatique de la TVA, des montants de taxe, numéros fiscaux et pays/ville d’achat sur l’appareil." },
-                { text: "Apprentissage local nouvelle génération mémorisant vos noms d’enseignes et catégories préférées." },
-                { text: "Reconnaissance instantanée des reçus papier et codes QR fiscaux — 100 % hors ligne, sans envoi vers le cloud." },
-                { text: "5 numérisations de reçus gratuites par mois ; numérisations illimitées avec Pro.", badge: "pro" }
+                "Extraction automatique de la TVA, des montants de taxe, numéros fiscaux et pays/ville d’achat sur l’appareil.",
+                "Apprentissage local nouvelle génération mémorisant vos noms d’enseignes et catégories préférées.",
+                "Reconnaissance instantanée des reçus papier et codes QR fiscaux 100 % hors ligne (5 numérisations gratuites par mois).",
+                "Export CSV gratuit de vos transactions personnelles à tout moment : vos données restent toujours portables.",
+                "Améliorations de performances, de stabilité et d’ergonomie dans toute l’application."
               ]
             }
           ]
@@ -594,27 +473,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Portefeuilles et suivi quotidien",
-          description: "Organisez espèces, cartes et comptes personnels ou professionnels au même endroit. Saisie rapide, virements, recherche instantanée et filtres avancés. Jusqu’à 3 portefeuilles gratuits ; illimités et couleurs personnalisées avec Pro.",
+          lead: "Portefeuilles et suivi quotidien.",
+          text: "Organisez espèces, cartes et comptes personnels ou professionnels au même endroit avec saisie rapide, virements, recherche et filtres (jusqu’à 3 portefeuilles gratuits ; illimités avec Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Analyses intelligentes et tendances",
-          description: "Suivez l’évolution de vos dépenses, la répartition par catégorie, les tendances quotidiennes et la carte thermique hebdomadaire. Historique complet, habitudes et abonnements récurrents avec Pro.",
+          lead: "Analyses intelligentes et tendances.",
+          text: "Suivez l’évolution de vos dépenses, la répartition par catégorie, les tendances quotidiennes et la carte thermique hebdomadaire ; historique complet, habitudes et abonnements récurrents avec Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Catégories flexibles",
-          description: "Commencez avec des catégories soignées ou créez votre propre organisation. Jusqu’à 3 catégories personnalisées gratuites ; illimitées et couleurs personnalisées avec Pro.",
+          lead: "Catégories flexibles.",
+          text: "Commencez avec des catégories prêtes à l’emploi ou créez votre propre organisation (jusqu’à 3 catégories personnalisées gratuites ; illimitées et couleurs personnalisées avec Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Confidentialité par défaut",
-          description: "Aucun compte, aucun serveur cloud et aucun traceur tiers. Toutes vos opérations, reçus, reconnaissance OCR et notes de frais restent exclusivement sur votre appareil, protégés par Face ID ou Touch ID."
+          lead: "Confidentialité par défaut.",
+          text: "Aucun compte, aucun serveur cloud et aucun traceur tiers. Toutes vos opérations, reçus, reconnaissance OCR et notes de frais restent exclusivement sur votre appareil, protégés par Face ID ou Touch ID."
         }
       ]
     },
@@ -622,13 +497,10 @@ window.WALLETLENS_CONTENT = {
     it: {
       pageTitle: "Elenco completo delle funzionalità — WalletLens",
       heroTitle: "Elenco completo delle funzionalità",
-      heroVersion: "Versione 2.0",
-      heroSubtitle: "Tutte le novità di WalletLens 2.0 e la panoramica completa delle funzioni per finanze personali, multivaluta e note spese aziendali.",
-      whatsNewEyebrow: "Note di rilascio",
-      whatsNewTitle: "Novità di WalletLens",
-      coreEyebrow: "Funzionalità principali",
-      coreTitle: "Tutto ciò che offre WalletLens",
-      coreSubtitle: "Progettato per velocità, chiarezza e privacy totale — direttamente sul tuo dispositivo.",
+      heroIntro: "WalletLens viene aggiornato regolarmente con nuove funzioni. Mantieni l’app aggiornata per accedere a tutte le novità. Di seguito trovi l’elenco delle novità introdotte in ogni versione e le funzionalità principali di WalletLens.",
+      historyTitle: "Cronologia delle versioni",
+      coreTitle: "Funzionalità principali",
+      coreIntro: "Tutto ciò che WalletLens offre per una gestione finanziaria rapida e privata direttamente sul tuo dispositivo.",
       subscriptionFootnote: "Alcune funzionalità richiedono un abbonamento a WalletLens Pro o Business.",
       languageLabel: "Lingua",
       footer: {
@@ -639,54 +511,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Versione 2.0",
+          heading: "WalletLens 2.0",
           date: "Dicembre 2026",
-          summary: "Il nostro aggiornamento più importante: note spese complete per viaggi di lavoro, esportazioni PDF e ZIP pronte per la contabilità, tassi di cambio live e storici e riconoscimento offline di ricevute e imposte di nuova generazione.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Viaggi e note spese",
+              title: "Funzionalità per gli abbonati Business",
               badge: "business",
               items: [
-                { text: "Raggruppa le spese per trasferta o progetto con date, destinazioni e stato di rimborso sempre chiaro." },
-                { text: "Registra gli anticipi di cassa e calcola automaticamente rimborsi e saldi residui." },
-                { text: "Crea portafogli e carte aziendali per separare le spese pagate dall’azienda da quelle personali." },
-                { text: "Collega transazioni esistenti o scansiona nuove ricevute direttamente in una nota spese attiva." },
-                { text: "Inserisci metadati contabili — centro di costo, codice progetto e dati del dipendente — pronti per l’amministrazione." }
+                "Raggruppa le spese per trasferta o progetto con date, destinazioni e stato di rimborso sempre chiaro.",
+                "Registra gli anticipi di cassa e calcola automaticamente rimborsi e saldi residui.",
+                "Crea portafogli e carte aziendali per separare le spese pagate dall’azienda da quelle personali.",
+                "Collega transazioni esistenti o scansiona nuove ricevute direttamente in una nota spese attiva.",
+                "Inserisci metadati contabili (centro di costo, codice progetto, dati del dipendente) ed esporta note spese pronte per l’amministrazione in PDF, ZIP, CSV o AirPrint."
               ]
             },
             {
-              icon: "export",
-              title: "Esportazione PDF, ZIP e AirPrint",
+              title: "Funzionalità per gli abbonati Pro",
               badge: "pro",
               items: [
-                { text: "Crea report PDF curati con riepilogo generale, totali per categoria, prospetto IVA/imposte e ricevute numerate." },
-                { text: "Esporta archivi ZIP completi con report PDF, registro CSV strutturato e foto originali delle ricevute." },
-                { text: "Stampa i report con un tocco direttamente dal tuo dispositivo tramite AirPrint." },
-                { text: "Esportazione contabile e AirPrint dedicati alle note spese aziendali.", badge: "business" },
-                { text: "Esportazione CSV gratuita delle transazioni personali in qualsiasi momento: i tuoi dati restano sempre portabili." }
+                "Crea report PDF curati con riepilogo generale, totali per categoria, prospetto IVA/imposte e ricevute numerate.",
+                "Esporta archivi ZIP completi con report PDF, registro CSV strutturato e foto originali delle ricevute.",
+                "Stampa i report con un tocco direttamente dal tuo dispositivo tramite AirPrint.",
+                "Converti automaticamente le spese con tassi di cambio attuali e storici riferiti alla data esatta dell’acquisto.",
+                "Registra trasferimenti tra portafogli in valute diverse e consulta analisi multivaluta unificate nella tua valuta principale.",
+                "Scansioni offline illimitate, portafogli e categorie personalizzate illimitati, colori su misura e cronologia analitica completa con abitudini e abbonamenti ricorrenti."
               ]
             },
             {
-              icon: "currency",
-              title: "Tassi di cambio e conversione",
-              badge: "pro",
+              title: "Funzionalità per tutti gli utenti",
               items: [
-                { text: "Conversione automatica con tassi di cambio attuali e storici riferiti alla data esatta dell’acquisto." },
-                { text: "Trasferimenti tra portafogli in valute diverse con tracciamento trasparente del tasso applicato." },
-                { text: "Analisi multivaluta unificate e convertite automaticamente nella tua valuta principale." },
-                { text: "Richieste anonime ai servizi pubblici di cambio senza mai inviare dati personali o finanziari." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Scanner più smart e tasse",
-              items: [
-                { text: "Estrazione automatica di IVA, imposte, partita IVA dell’esercente e paese/città direttamente sul dispositivo." },
-                { text: "Apprendimento locale di nuova generazione che ricorda nomi e categorie dei tuoi negozi abituali." },
-                { text: "Riconoscimento istantaneo di ricevute cartacee e codici QR fiscali — 100% offline senza caricamenti sul cloud." },
-                { text: "Include 5 scansioni gratuite al mese; scansioni illimitate con Pro.", badge: "pro" }
+                "Estrazione automatica di IVA, imposte, partita IVA dell’esercente e paese/città direttamente sul dispositivo.",
+                "Apprendimento locale di nuova generazione che ricorda nomi e categorie dei tuoi negozi abituali.",
+                "Riconoscimento istantaneo di ricevute cartacee e codici QR fiscali 100% offline (include 5 scansioni gratuite al mese).",
+                "Esportazione CSV gratuita delle transazioni personali in qualsiasi momento: i tuoi dati restano sempre portabili.",
+                "Miglioramenti di prestazioni, stabilità e usabilità in tutta l’app."
               ]
             }
           ]
@@ -694,27 +552,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Portafogli e gestione quotidiana",
-          description: "Organizza contanti, carte e conti personali o di lavoro in un’unica schermata. Inserimento rapido, trasferimenti, ricerca istantanea e filtri. Fino a 3 portafogli gratis; illimitati e colori personalizzati con Pro.",
+          lead: "Portafogli e gestione quotidiana.",
+          text: "Organizza contanti, carte e conti personali o di lavoro in un’unica schermata con inserimento rapido, trasferimenti, ricerca e filtri (fino a 3 portafogli gratis; illimitati con Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Analisi intelligenti e insight",
-          description: "Monitora andamento delle spese, categorie, trend giornalieri e mappa termica settimanale. Cronologia completa, abitudini di spesa e abbonamenti ricorrenti con Pro.",
+          lead: "Analisi intelligenti e insight.",
+          text: "Monitora andamento delle spese, categorie, trend giornalieri e mappa termica settimanale; cronologia completa, abitudini e abbonamenti ricorrenti con Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Categorie flessibili",
-          description: "Inizia con categorie predefinite o personalizza icone e struttura. Fino a 3 categorie personalizzate gratis; illimitate e colori personalizzati con Pro.",
+          lead: "Categorie flessibili.",
+          text: "Inizia con categorie predefinite o personalizza icone e struttura (fino a 3 categorie personalizzate gratis; illimitate e colori personalizzati con Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Privacy per impostazione predefinita",
-          description: "Nessun account, nessun server cloud e nessun tracker di terze parti. Cronologia, ricevute, OCR e note spese rimangono esclusivamente sul tuo dispositivo, protetti da Face ID o Touch ID."
+          lead: "Privacy per impostazione predefinita.",
+          text: "Nessun account, nessun server cloud e nessun tracker di terze parti. Cronologia, ricevute, OCR e note spese rimangono esclusivamente sul tuo dispositivo, protetti da Face ID o Touch ID."
         }
       ]
     },
@@ -722,13 +576,10 @@ window.WALLETLENS_CONTENT = {
     ja: {
       pageTitle: "すべての機能のリスト — WalletLens",
       heroTitle: "すべての機能のリスト",
-      heroVersion: "バージョン 2.0",
-      heroSubtitle: "WalletLens 2.0のすべての新機能と、家計管理・外貨換算・出張経費精算の全機能一覧。",
-      whatsNewEyebrow: "リリースノート",
-      whatsNewTitle: "WalletLensの新機能",
-      coreEyebrow: "基本機能",
-      coreTitle: "WalletLensのすべての機能",
-      coreSubtitle: "スピード、見やすさ、そして完全なプライバシーのために設計 — すべてデバイス上で完結します。",
+      heroIntro: "WalletLensは定期的にアップデートされ、新しい機能が追加されます。最新バージョンをご利用いただくことで、すべての機能にアクセスできます。各バージョンで追加された新機能と基本機能の一覧は以下のとおりです。",
+      historyTitle: "バージョン履歴",
+      coreTitle: "基本機能",
+      coreIntro: "デバイス上で高速かつプライベートに家計・経費を管理するためのWalletLensの中核機能。",
       subscriptionFootnote: "一部の機能にはWalletLens ProまたはBusinessのサブスクリプションが必要です。",
       languageLabel: "言語",
       footer: {
@@ -739,54 +590,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "バージョン 2.0",
+          heading: "WalletLens 2.0",
           date: "2026年12月",
-          summary: "これまでで最大のアップデート。出張・経費精算レポート、経理対応のPDF/ZIPエクスポート、リアルタイムおよび過去の為替レート換算、次世代オフラインレシート・税金認識を搭載しました。",
           groups: [
             {
-              icon: "briefcase",
-              title: "出張・経費精算レポート",
+              title: "Businessサブスクリプション向けの機能",
               badge: "business",
               items: [
-                { text: "出張やプロジェクトごとに経費をまとめ、期間・訪問先・精算ステータスを一目で管理できます。" },
-                { text: "仮払金（前渡金）を記録し、立替精算額や残高を自動計算します。" },
-                { text: "法人カード・会社用ウォレットを作成し、会社決済と個人立替を明確に分離できます。" },
-                { text: "既存の取引をレポートに紐付けたり、レシートをスキャンして直接追加できます。" },
-                { text: "部門コード・プロジェクトコード・社員情報などの会計メタデータを記録できます。" }
+                "出張やプロジェクトごとに経費をまとめ、期間・訪問先・精算ステータスを一目で管理できます。",
+                "仮払金（前渡金）を記録し、立替精算額や残高を自動計算します。",
+                "法人カード・会社用ウォレットを作成し、会社決済と個人立替を明確に分離できます。",
+                "既存の取引をレポートに紐付けたり、レシートをスキャンして直接追加できます。",
+                "部門コード・プロジェクトコード・社員情報などの会計メタデータを記録し、経理対応のPDF・ZIP・CSV書き出しやAirPrint印刷ができます。"
               ]
             },
             {
-              icon: "export",
-              title: "PDF・ZIP・AirPrintエクスポート",
+              title: "Proサブスクリプション向けの機能",
               badge: "pro",
               items: [
-                { text: "集計サマリー、カテゴリ別内訳、消費税/VAT集計、連番付きレシート一覧を備えた美しいPDFレポートを作成。" },
-                { text: "PDFレポート、構造化CSV台帳、オリジナルレシート画像をまとめたZIPアーカイブを書き出し。" },
-                { text: "AirPrint対応で、デバイスからワンタップでそのまま印刷できます。" },
-                { text: "経費精算レポート専用の経理向けエクスポートおよびAirPrint印刷。", badge: "business" },
-                { text: "個人の取引履歴はいつでも無料でCSV書き出し可能 — データの自由を保ちます。" }
+                "集計サマリー、カテゴリ別内訳、消費税/VAT集計、連番付きレシート一覧を備えた美しいPDFレポートを作成できます。",
+                "PDFレポート、構造化CSV台帳、オリジナルレシート画像をまとめたZIPアーカイブを書き出せます。",
+                "AirPrint対応で、デバイスからワンタップでそのまま印刷できます。",
+                "購入日当日の過去レートおよび最新レートを使って支出を自動換算します。",
+                "異なる通貨のウォレット間での振替を記録し、メイン通貨に統一された外貨分析を確認できます。",
+                "無制限のオフラインレシートスキャン、無制限のウォレット・カスタムカテゴリ、カスタムカラー、全期間分析・支出習慣・定期サブスクリプション検出が利用できます。"
               ]
             },
             {
-              icon: "currency",
-              title: "為替レートと自動換算",
-              badge: "pro",
+              title: "すべてのユーザー向けの機能",
               items: [
-                { text: "購入日当日の過去レートおよび最新レートを使って支出を自動換算します。" },
-                { text: "異なる通貨のウォレット間での振替を、適用レートと金額を明確に保ったまま記録。" },
-                { text: "外貨支出を含む分析データを、メイン通貨に統一して自動集計します。" },
-                { text: "個人情報や取引内容を一切送信せず、公開為替サービスから匿名でレートを取得します。" }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "スキャナー強化と税金認識",
-              items: [
-                { text: "消費税・VAT、税額、事業者登録番号、購入国・都市をデバイス上で自動抽出します。" },
-                { text: "次世代ローカル学習エンジンにより、よく使う店舗名やカテゴリを賢く記憶します。" },
-                { text: "紙レシートやQRコードを瞬時に読み取り — クラウド送信なしの100%オフライン処理。" },
-                { text: "毎月5回まで無料でスキャン可能。Proで回数無制限のスキャンを解放できます。", badge: "pro" }
+                "消費税・VAT、税額、事業者登録番号、購入国・都市をデバイス上で自動抽出します。",
+                "次世代ローカル学習エンジンにより、よく使う店舗名やカテゴリを賢く記憶します。",
+                "紙レシートやQRコードを100%オフラインで瞬時に認識します（毎月5回まで無料）。",
+                "個人の取引履歴はいつでも無料でCSV書き出し可能 — データの自由を保ちます。",
+                "アプリ全体のパフォーマンス、安定性、使いやすさを改善しました。"
               ]
             }
           ]
@@ -794,27 +631,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "ウォレットと日々の記録",
-          description: "現金・カード・個人用/仕事用口座をひとつの画面で管理。素早い入力、振替、検索、多彩なフィルターに対応。3ウォレットまで無料、Proで無制限＆カスタムカラー対応。",
+          lead: "ウォレットと日々の記録。",
+          text: "現金・カード・個人用/仕事用口座をひとつの画面で管理。素早い入力、振替、検索、フィルターに対応（3ウォレットまで無料、Proで無制限）。",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "スマート分析とインサイト",
-          description: "支出推移、カテゴリ内訳、日別トレンド、曜日別ヒートマップを視覚化。全期間の履歴、支出習慣、定期サブスクリプション検出はProで利用できます。",
+          lead: "スマート分析とインサイト。",
+          text: "支出推移、カテゴリ内訳、日別トレンド、曜日別ヒートマップを視覚化。全期間履歴、支出習慣、定期サブスクリプション検出はProで利用可能。",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "柔軟なカテゴリ管理",
-          description: "標準カテゴリに加え、独自のカテゴリとアイコンを自由に作成可能。カスタムカテゴリ3件まで無料、Proで無制限＆カスタムカラー対応。",
+          lead: "柔軟なカテゴリ管理。",
+          text: "標準カテゴリに加え、独自のカテゴリとアイコンを作成可能（カスタムカテゴリ3件まで無料、Proで無制限＆カスタムカラー対応）。",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "デフォルトで完全なプライバシー",
-          description: "アカウント登録なし、クラウドサーバーなし、サードパーティ追跡なし。すべての取引、レシート、OCR処理、経費レポートはFace ID / Touch ID保護のもと、デバイス内のみに保存されます。"
+          lead: "デフォルトで完全なプライバシー。",
+          text: "アカウント登録なし、クラウドサーバーなし、サードパーティ追跡なし。すべての取引、レシート、OCR処理、経費レポートはFace ID / Touch ID保護のもとデバイス内のみに保存されます。"
         }
       ]
     },
@@ -822,13 +655,10 @@ window.WALLETLENS_CONTENT = {
     pl: {
       pageTitle: "Pełna lista funkcji — WalletLens",
       heroTitle: "Pełna lista funkcji",
-      heroVersion: "Wersja 2.0",
-      heroSubtitle: "Wszystkie nowości w WalletLens 2.0 oraz pełny przegląd możliwości do finansów osobistych, wielowalutowości i rozliczeń delegacji.",
-      whatsNewEyebrow: "Informacje o wydaniu",
-      whatsNewTitle: "Co nowego w WalletLens",
-      coreEyebrow: "Podstawowe możliwości",
-      coreTitle: "Wszystko w WalletLens",
-      coreSubtitle: "Zaprojektowane z myślą o szybkości, przejrzystości i pełnej prywatności — bezpośrednio na Twoim urządzeniu.",
+      heroIntro: "Aplikacja WalletLens jest regularnie aktualizowana i wzbogacana o nowe możliwości. Korzystaj z najnowszej wersji, aby mieć dostęp do wszystkich funkcji. Poniżej znajdziesz listę nowości w poszczególnych wersjach oraz przegląd funkcji podstawowych.",
+      historyTitle: "Historia wersji",
+      coreTitle: "Podstawowe możliwości",
+      coreIntro: "Wszystko, co oferuje WalletLens do szybkiego i prywatnego zarządzania finansami bezpośrednio na Twoim urządzeniu.",
       subscriptionFootnote: "Niektóre funkcje wymagają subskrypcji WalletLens Pro lub Business.",
       languageLabel: "Język",
       footer: {
@@ -839,54 +669,40 @@ window.WALLETLENS_CONTENT = {
       },
       releases: [
         {
-          version: "2.0",
-          badge: "Wersja 2.0",
+          heading: "WalletLens 2.0",
           date: "Grudzień 2026",
-          summary: "Nasza największa aktualizacja: pełne rozliczenia podróży służbowych, eksport PDF i ZIP gotowy dla księgowości, bieżące i historyczne kursy walut oraz skaner paragonów offline nowej generacji z rozpoznawaniem podatków.",
           groups: [
             {
-              icon: "briefcase",
-              title: "Podróże i rozliczenia wydatków",
+              title: "Funkcje dla subskrybentów Business",
               badge: "business",
               items: [
-                { text: "Grupuj wydatki według podróży służbowej lub projektu z datami, celem wyjazdu i czytelnym statusem rozliczenia." },
-                { text: "Rejestruj zaliczki gotówkowe i automatycznie obliczaj zwroty kosztów oraz pozostałe saldo." },
-                { text: "Twórz portfele i karty firmowe, aby wyraźnie oddzielić wydatki spółki od kosztów własnych." },
-                { text: "Przypisuj istniejące transakcje lub skanuj paragony bezpośrednio do aktywnego raportu wydatków." },
-                { text: "Dodawaj dane księgowe — centrum kosztów, kod projektu i dane pracownika — gotowe do rozliczenia." }
+                "Grupuj wydatki według podróży służbowej lub projektu z datami, celem wyjazdu i czytelnym statusem rozliczenia.",
+                "Rejestruj zaliczki gotówkowe i automatycznie obliczaj zwroty kosztów oraz pozostałe saldo.",
+                "Twórz portfele i karty firmowe, aby wyraźnie oddzielić wydatki spółki od kosztów własnych.",
+                "Przypisuj istniejące transakcje lub skanuj paragony bezpośrednio do aktywnego raportu wydatków.",
+                "Dodawaj dane księgowe (centrum kosztów, kod projektu, dane pracownika) i eksportuj gotowe raporty w formatach PDF, ZIP, CSV lub przez AirPrint."
               ]
             },
             {
-              icon: "export",
-              title: "Eksport PDF, ZIP i AirPrint",
+              title: "Funkcje dla subskrybentów Pro",
               badge: "pro",
               items: [
-                { text: "Twórz przejrzyste raporty PDF z podsumowaniem, podziałem na kategorie, zestawieniem VAT/podatków i ponumerowanymi paragonami." },
-                { text: "Eksportuj kompletne archiwa ZIP z raportem PDF, uporządkowanym plikiem CSV i oryginalnymi zdjęciami paragonów." },
-                { text: "Drukuj raporty jednym stuknięciem prosto z urządzenia przez AirPrint." },
-                { text: "Księgowy eksport i drukowanie AirPrint przygotowane specjalnie dla raportów wydatków Business.", badge: "business" },
-                { text: "Darmowy eksport osobistych transakcji do CSV w dowolnym momencie — Twoje dane zawsze należą do Ciebie." }
+                "Twórz przejrzyste raporty PDF z podsumowaniem, podziałem na kategorie, zestawieniem VAT/podatków i ponumerowanymi paragonami.",
+                "Eksportuj kompletne archiwa ZIP z raportem PDF, uporządkowanym plikiem CSV i oryginalnymi zdjęciami paragonów.",
+                "Drukuj raporty jednym stuknięciem prosto z urządzenia przez AirPrint.",
+                "Automatycznie przeliczaj wydatki według bieżących i historycznych kursów walut z dokładnego dnia zakupu.",
+                "Rejestruj przelewy wielowalutowe między portfelami i korzystaj ze spójnej analityki wielowalutowej w głównej walucie.",
+                "Nielimitowane skanowanie paragonów offline, nieograniczona liczba portfeli i własnych kategorii, własne kolory oraz pełna historia analityki z nawykami i wykrywaniem subskrypcji."
               ]
             },
             {
-              icon: "currency",
-              title: "Kursy walut i przeliczanie",
-              badge: "pro",
+              title: "Funkcje dla wszystkich użytkowników",
               items: [
-                { text: "Automatyczne przeliczanie wydatków według bieżących i historycznych kursów z dokładnego dnia zakupu." },
-                { text: "Przelewy wielowalutowe między portfelami z przejrzystym zapisem kursu i kwot." },
-                { text: "Spójna analityka wielowalutowa automatycznie przeliczana na Twoją główną walutę." },
-                { text: "Anonimowe pobieranie kursów z publicznych źródeł bez przesyłania danych osobowych ani finansowych." }
-              ]
-            },
-            {
-              icon: "scanner",
-              title: "Mądrzejszy skaner i podatki",
-              items: [
-                { text: "Automatyczne odczytywanie VAT, kwot podatku, numeru NIP/ID sprzedawcy oraz kraju i miasta zakupu na urządzeniu." },
-                { text: "Lokalne uczenie sklepów nowej generacji zapamiętuje Twoje ulubione nazwy i kategorie." },
-                { text: "Natychmiastowe rozpoznawanie paragonów papierowych i fiskalnych kodów QR — w 100% offline." },
-                { text: "5 darmowych skanów paragonów miesięcznie; nielimitowane skanowanie w planie Pro.", badge: "pro" }
+                "Automatyczne odczytywanie VAT, kwot podatku, numeru NIP/ID sprzedawcy oraz kraju i miasta zakupu na urządzeniu.",
+                "Lokalne uczenie sklepów nowej generacji zapamiętuje Twoje ulubione nazwy i kategorie.",
+                "Natychmiastowe rozpoznawanie paragonów papierowych i fiskalnych kodów QR w 100% offline (5 darmowych skanów miesięcznie).",
+                "Darmowy eksport osobistych transakcji do CSV w dowolnym momencie — Twoje dane zawsze należą do Ciebie.",
+                "Wprowadzono ulepszenia wydajności, stabilności i wygody korzystania z aplikacji."
               ]
             }
           ]
@@ -894,27 +710,23 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          icon: "wallets",
-          title: "Portfele i codzienne finanse",
-          description: "Prowadź gotówkę, karty oraz konta osobiste i służbowe w jednym miejscu. Szybkie dodawanie operacji, przelewy, błyskawiczne wyszukiwanie i filtry. Do 3 portfeli za darmo; bez limitu i własne kolory w Pro.",
+          lead: "Portfele i codzienne finanse.",
+          text: "Prowadź gotówkę, karty oraz konta osobiste i służbowe w jednym miejscu z szybkim dodawaniem, przelewami, wyszukiwaniem i filtrami (do 3 portfeli za darmo; bez limitu w Pro).",
           badge: "pro"
         },
         {
-          icon: "analytics",
-          title: "Inteligentna analityka i wnioski",
-          description: "Śledź dynamikę wydatków, udział kategorii, trendy dzienne i mapę cieplną dni tygodnia. Pełna historia, nawyki zakupowe i wykrywanie subskrypcji w Pro.",
+          lead: "Inteligentna analityka i wnioski.",
+          text: "Śledź dynamikę wydatków, udział kategorii, trendy dzienne i mapę cieplną dni tygodnia; pełna historia, nawyki i wykrywanie subskrypcji w Pro.",
           badge: "pro"
         },
         {
-          icon: "categories",
-          title: "Elastyczne kategorie",
-          description: "Korzystaj z gotowych kategorii lub stwórz własny podział i ikony. Do 3 własnych kategorii za darmo; bez limitu i własne kolory w Pro.",
+          lead: "Elastyczne kategorie.",
+          text: "Korzystaj z gotowych kategorii lub stwórz własny podział i ikony (do 3 własnych kategorii za darmo; bez limitu i własne kolory w Pro).",
           badge: "pro"
         },
         {
-          icon: "privacy",
-          title: "Prywatność w standardzie",
-          description: "Bez kont, bez serwerów w chmurze i bez zewnętrznych trackerów. Wszystkie transakcje, paragony, OCR i raporty pozostają wyłącznie lokalnie na Twoim urządzeniu, chronione przez Face ID lub Touch ID."
+          lead: "Prywatność w standardzie.",
+          text: "Bez kont, bez serwerów w chmurze i bez zewnętrznych trackerów. Wszystkie transakcje, paragony, OCR i raporty pozostają wyłącznie lokalnie na Twoim urządzeniu, chronione przez Face ID lub Touch ID."
         }
       ]
     }

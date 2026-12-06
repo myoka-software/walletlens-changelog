@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta name="description" content="WalletLens — Complete Feature List & Release Notes">
   <title>Complete Feature List — WalletLens</title>
@@ -15,21 +15,15 @@
 
   <style>
     :root {
-      --bg-page: #F5F5F7;
-      --bg-card: #FFFFFF;
-      --bg-elevated: #FBFBFD;
-      --bg-nav: rgba(245, 245, 247, 0.78);
-      --bg-pill: rgba(88, 86, 214, 0.10);
-      --bg-icon-well: rgba(88, 86, 214, 0.10);
+      --bg-page: #FFFFFF;
+      --bg-nav: rgba(255, 255, 255, 0.82);
+      --bg-control: #F5F5F7;
       --text-primary: #1D1D1F;
       --text-secondary: #6E6E73;
-      --text-tertiary: #86868B;
       --accent: #5856D6;
       --accent-hover: #4745B8;
-      --border-hairline: rgba(0, 0, 0, 0.08);
-      --border-card: rgba(0, 0, 0, 0.06);
-      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.04);
-      --shadow-icon: 0 6px 18px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08);
+      --divider: rgba(0, 0, 0, 0.10);
+      --control-border: rgba(0, 0, 0, 0.10);
 
       --pro-text: #8A5700;
       --pro-bg: rgba(245, 184, 0, 0.20);
@@ -39,28 +33,20 @@
       --business-bg-bottom: #141418;
       --business-border: rgba(245, 197, 66, 0.55);
 
-      --radius-card: 20px;
-      --radius-inner: 12px;
-      --max-width: 740px;
+      --column-width: 680px;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
         --bg-page: #000000;
-        --bg-card: #1C1C1E;
-        --bg-elevated: #242426;
-        --bg-nav: rgba(0, 0, 0, 0.76);
-        --bg-pill: rgba(123, 121, 247, 0.16);
-        --bg-icon-well: rgba(123, 121, 247, 0.16);
+        --bg-nav: rgba(0, 0, 0, 0.80);
+        --bg-control: #1C1C1E;
         --text-primary: #F5F5F7;
         --text-secondary: #A1A1A6;
-        --text-tertiary: #8E8E93;
         --accent: #7B79F7;
         --accent-hover: #9694FA;
-        --border-hairline: rgba(255, 255, 255, 0.10);
-        --border-card: rgba(255, 255, 255, 0.08);
-        --shadow-card: none;
-        --shadow-icon: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.10);
+        --divider: rgba(255, 255, 255, 0.14);
+        --control-border: rgba(255, 255, 255, 0.14);
 
         --pro-text: #F5C542;
         --pro-bg: rgba(245, 197, 66, 0.16);
@@ -79,7 +65,6 @@
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       text-rendering: optimizeLegibility;
-      scroll-behavior: smooth;
     }
 
     body {
@@ -87,8 +72,8 @@
       min-height: 100vh;
       background-color: var(--bg-page);
       color: var(--text-primary);
-      line-height: 1.5;
-      font-size: 15px;
+      font-size: 17px;
+      line-height: 1.53;
     }
 
     /* Sticky frosted top bar */
@@ -99,15 +84,15 @@
       background: var(--bg-nav);
       -webkit-backdrop-filter: saturate(180%) blur(20px);
       backdrop-filter: saturate(180%) blur(20px);
-      border-bottom: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--divider);
       padding-left: env(safe-area-inset-left);
       padding-right: env(safe-area-inset-right);
     }
 
     .topbar-inner {
-      max-width: var(--max-width);
+      max-width: var(--column-width);
       margin: 0 auto;
-      padding: 11px 20px;
+      padding: 11px 22px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -130,7 +115,7 @@
       height: 26px;
       border-radius: 22.37%;
       display: block;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.16);
     }
 
     /* Language picker */
@@ -140,38 +125,31 @@
       align-items: center;
     }
 
-    .lang-globe {
+    .lang-control::after {
+      content: "";
       position: absolute;
-      left: 10px;
-      width: 15px;
-      height: 15px;
-      color: var(--text-secondary);
-      pointer-events: none;
-    }
-
-    .lang-chevron {
-      position: absolute;
-      right: 9px;
-      width: 12px;
-      height: 12px;
-      color: var(--text-secondary);
+      right: 11px;
+      width: 6px;
+      height: 6px;
+      border-right: 1.5px solid var(--text-secondary);
+      border-bottom: 1.5px solid var(--text-secondary);
+      transform: translateY(-2px) rotate(45deg);
       pointer-events: none;
     }
 
     .lang-select {
       appearance: none;
       -webkit-appearance: none;
-      background-color: var(--bg-card);
+      background-color: var(--bg-control);
       color: var(--text-primary);
-      border: 1px solid var(--border-hairline);
+      border: 1px solid var(--control-border);
       border-radius: 999px;
-      padding: 6px 28px 6px 30px;
+      padding: 5px 28px 5px 13px;
       font: inherit;
       font-size: 13px;
       font-weight: 500;
-      line-height: 1.25;
+      line-height: 1.3;
       cursor: pointer;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
     .lang-select:hover {
@@ -183,283 +161,121 @@
       outline-offset: 2px;
     }
 
-    /* Main container */
-    .page {
-      max-width: var(--max-width);
+    /* Main editorial column — Apple Support layout */
+    .article {
+      max-width: var(--column-width);
       margin: 0 auto;
-      padding: 36px 20px calc(48px + env(safe-area-inset-bottom));
+      padding: 36px 22px calc(52px + env(safe-area-inset-bottom));
     }
 
-    /* Hero */
-    .hero {
-      text-align: center;
-      padding: 8px 0 36px;
-    }
-
-    .hero-icon-wrap {
-      display: inline-block;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 68px;
-      height: 68px;
-      border-radius: 22.37%;
-      display: block;
-      box-shadow: var(--shadow-icon);
-    }
-
-    .hero-version-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 12px;
-      border-radius: 999px;
-      background: var(--bg-pill);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: -0.005em;
-      margin-bottom: 12px;
-    }
-
-    .hero h1 {
-      margin: 0 0 12px;
-      font-size: clamp(28px, 5vw, 38px);
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(30px, 5vw, 40px);
       font-weight: 700;
-      letter-spacing: -0.028em;
+      letter-spacing: -0.025em;
       line-height: 1.12;
       text-wrap: balance;
     }
 
-    .hero-subtitle {
-      margin: 0 auto;
-      max-width: 560px;
-      font-size: 16px;
-      line-height: 1.5;
-      color: var(--text-secondary);
+    .lead {
+      margin: 0;
+      color: var(--text-primary);
       text-wrap: pretty;
     }
 
-    /* Section headers */
-    .section {
-      margin-bottom: 40px;
+    hr {
+      border: 0;
+      border-top: 1px solid var(--divider);
+      margin: 34px 0;
     }
 
-    .section-header {
-      margin-bottom: 16px;
-      padding: 0 4px;
-    }
-
-    .section-eyebrow {
-      font-size: 12px;
+    h2 {
+      margin: 0 0 24px;
+      font-size: 26px;
       font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin: 0 0 4px;
-    }
-
-    .section-title {
-      margin: 0;
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: -0.022em;
+      letter-spacing: -0.02em;
       line-height: 1.2;
     }
 
-    .section-subtitle {
-      margin: 6px 0 0;
-      font-size: 15px;
+    .section-intro {
+      margin: -14px 0 22px;
       color: var(--text-secondary);
     }
 
-    /* Release header card */
-    .release-meta {
+    /* Release blocks */
+    .release + .release {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .release-header {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
+      align-items: baseline;
       justify-content: space-between;
-      gap: 8px 14px;
-      margin-bottom: 14px;
-      padding: 16px 20px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-card);
-      border-radius: var(--radius-card);
-      box-shadow: var(--shadow-card);
+      gap: 4px 12px;
+      margin-bottom: 20px;
     }
 
-    .release-meta-top {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      width: 100%;
-      justify-content: space-between;
-    }
-
-    .release-version {
-      font-size: 18px;
-      font-weight: 700;
+    .release-heading {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
       letter-spacing: -0.018em;
+      line-height: 1.25;
     }
 
     .release-date {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--text-tertiary);
-    }
-
-    .release-summary {
-      margin: 4px 0 0;
-      font-size: 15px;
-      line-height: 1.52;
+      font-size: 14px;
       color: var(--text-secondary);
     }
 
-    /* Feature Group Cards */
-    .group-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+    .release-group + .release-group {
+      margin-top: 26px;
     }
 
-    .feature-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-card);
-      border-radius: var(--radius-card);
-      padding: 20px 20px 18px;
-      box-shadow: var(--shadow-card);
-    }
-
-    .feature-card-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .icon-well {
-      width: 38px;
-      height: 38px;
-      flex-shrink: 0;
-      border-radius: 11px;
-      background: var(--bg-icon-well);
-      color: var(--accent);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .icon-well svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .feature-card-title-wrap {
+    .group-heading {
+      margin: 0 0 12px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      min-width: 0;
-    }
-
-    .feature-card-title {
-      margin: 0;
       font-size: 17px;
       font-weight: 600;
-      letter-spacing: -0.015em;
-      line-height: 1.25;
+      letter-spacing: -0.012em;
+      line-height: 1.35;
     }
 
-    /* Bullet list */
-    .feature-list {
+    /* Native Apple-style bullet lists */
+    .bullet-list {
       margin: 0;
-      padding: 0;
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+      padding-left: 22px;
     }
 
-    .feature-item {
-      position: relative;
-      padding-left: 18px;
-      font-size: 14.5px;
-      line-height: 1.5;
+    .bullet-list li {
+      margin-bottom: 12px;
+      padding-left: 4px;
+    }
+
+    .bullet-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .bullet-list li::marker {
       color: var(--text-secondary);
     }
 
-    .feature-item::before {
-      content: "";
-      position: absolute;
-      left: 2px;
-      top: 9px;
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background-color: var(--accent);
-      opacity: 0.72;
+    .core-lead {
+      font-weight: 600;
     }
 
-    .feature-item .tier-badge {
+    .bullet-list .tier-badge {
       margin-left: 6px;
       vertical-align: 1px;
     }
 
-    /* Core Capabilities Grid */
-    .core-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    @media (min-width: 620px) {
-      .core-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    .core-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-card);
-      border-radius: var(--radius-card);
-      padding: 20px;
-      box-shadow: var(--shadow-card);
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .core-card-head {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-
-    .core-card-title-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      min-width: 0;
-    }
-
-    .core-card-title {
-      margin: 0;
-      font-size: 16px;
-      font-weight: 600;
-      letter-spacing: -0.012em;
-      line-height: 1.25;
-    }
-
-    .core-card-desc {
-      margin: 0;
-      font-size: 14px;
-      line-height: 1.52;
-      color: var(--text-secondary);
-    }
-
-    /* Tier Badges — faithful to WalletLens TierBadgeView */
+    /* Tier Badges — exact WalletLens TierBadgeView tokens */
     .tier-badge {
       display: inline-flex;
       align-items: center;
@@ -496,38 +312,29 @@
 
     /* Footnote & Footer */
     .footnote {
-      margin: 0 0 28px;
-      padding: 0 4px;
-      text-align: center;
-      font-size: 13px;
+      margin: 0 0 24px;
+      font-size: 14px;
       line-height: 1.45;
-      color: var(--text-tertiary);
+      color: var(--text-secondary);
     }
 
     .footer {
-      border-top: 1px solid var(--border-hairline);
-      padding-top: 22px;
       display: flex;
       flex-direction: column;
-      align-items: center;
       gap: 10px;
-      text-align: center;
     }
 
     .footer-links {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 6px 18px;
+      gap: 8px 20px;
     }
 
     .footer-links a {
       color: var(--accent);
       text-decoration: none;
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 500;
-      transition: color 0.15s ease;
     }
 
     .footer-links a:hover {
@@ -536,18 +343,8 @@
     }
 
     .footer-copy {
-      font-size: 12.5px;
-      color: var(--text-tertiary);
-    }
-
-    /* Reduced motion & print */
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-      * {
-        transition: none !important;
-      }
+      font-size: 13px;
+      color: var(--text-secondary);
     }
 
     @media print {
@@ -557,11 +354,11 @@
       body, html {
         background: #FFFFFF;
         color: #000000;
+        font-size: 12pt;
       }
-      .feature-card, .core-card, .release-meta {
-        box-shadow: none;
-        border: 1px solid #DCDCDC;
-        break-inside: avoid;
+      .article {
+        max-width: none;
+        padding: 0;
       }
     }
   </style>
@@ -578,50 +375,31 @@
       </a>
 
       <div class="lang-control">
-        <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="9.5"></circle>
-          <path d="M2.5 12h19"></path>
-          <path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19Z"></path>
-        </svg>
         <select id="lang-select" class="lang-select" aria-label="Language"></select>
-        <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="m6 9 6 6 6-6"></path>
-        </svg>
       </div>
     </div>
   </header>
 
-  <main id="top" class="page">
-    <section class="hero">
-      <div class="hero-icon-wrap">
-        <picture>
-          <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
-          <img class="hero-icon" src="assets/app-icon-light.png" alt="WalletLens App Icon" width="68" height="68">
-        </picture>
-      </div>
-      <div>
-        <span id="hero-version" class="hero-version-pill">Version 2.0</span>
-      </div>
-      <h1 id="hero-title">Complete Feature List</h1>
-      <p id="hero-subtitle" class="hero-subtitle"></p>
-    </section>
+  <main id="top" class="article">
+    <h1 id="hero-title">Complete Feature List</h1>
+    <p id="hero-intro" class="lead"></p>
 
-    <section class="section" aria-labelledby="whats-new-heading">
-      <div class="section-header">
-        <p id="whats-new-eyebrow" class="section-eyebrow"></p>
-        <h2 id="whats-new-heading" class="section-title"></h2>
-      </div>
+    <hr>
+
+    <section aria-labelledby="history-heading">
+      <h2 id="history-heading">Version History</h2>
       <div id="releases-root"></div>
     </section>
 
-    <section class="section" aria-labelledby="core-heading">
-      <div class="section-header">
-        <p id="core-eyebrow" class="section-eyebrow"></p>
-        <h2 id="core-heading" class="section-title"></h2>
-        <p id="core-subtitle" class="section-subtitle"></p>
-      </div>
-      <div id="core-root" class="core-grid"></div>
+    <hr>
+
+    <section aria-labelledby="core-heading">
+      <h2 id="core-heading">Core Features</h2>
+      <p id="core-intro" class="section-intro"></p>
+      <ul id="core-root" class="bullet-list"></ul>
     </section>
+
+    <hr>
 
     <p id="subscription-footnote" class="footnote"></p>
 
@@ -642,17 +420,6 @@
       if (!CONTENT || !CONTENT.locales) return;
 
       const SUPPORTED = CONTENT.supportedLocales.map((l) => l.code);
-
-      const ICONS = {
-        briefcase: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"></rect><path d="M8.5 7V5.2A1.7 1.7 0 0 1 10.2 3.5h3.6a1.7 1.7 0 0 1 1.7 1.7V7"></path><path d="M3 12.5h18"></path></svg>',
-        export: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"></path><path d="M14 3v5h5"></path><path d="M12 17v-6"></path><path d="m9.5 13.5 2.5-2.5 2.5 2.5"></path></svg>',
-        currency: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h11l-3-3"></path><path d="M18 7l-3 3"></path><path d="M17 17H6l3 3"></path><path d="M6 17l3-3"></path></svg>',
-        scanner: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2"></path><path d="M16 4h2a2 2 0 0 1 2 2v2"></path><path d="M20 16v2a2 2 0 0 1-2 2h-2"></path><path d="M8 20H6a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path><path d="M9 8.5h6"></path><path d="M9 15.5h4"></path></svg>',
-        wallets: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M3 10h18"></path><circle cx="16.5" cy="14.5" r="1.2" fill="currentColor" stroke="none"></circle></svg>',
-        analytics: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5h16"></path><rect x="5.5" y="12" width="3" height="5" rx="1"></rect><rect x="10.5" y="8" width="3" height="9" rx="1"></rect><rect x="15.5" y="5" width="3" height="12" rx="1"></rect></svg>',
-        categories: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"></rect></svg>',
-        privacy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5.5 5.6v5.7c0 4.5 2.8 8.3 6.5 9.7 3.7-1.4 6.5-5.2 6.5-9.7V5.6L12 3Z"></path><path d="m9.5 12 1.8 1.8 3.4-3.6"></path></svg>'
-      };
 
       function normalizeLocale(raw) {
         if (!raw || typeof raw !== "string") return null;
@@ -698,104 +465,66 @@
         select.value = code;
         select.setAttribute("aria-label", data.languageLabel);
 
-        document.getElementById("hero-version").textContent = data.heroVersion;
         document.getElementById("hero-title").textContent = data.heroTitle;
-        document.getElementById("hero-subtitle").textContent = data.heroSubtitle;
-
-        document.getElementById("whats-new-eyebrow").textContent = data.whatsNewEyebrow;
-        document.getElementById("whats-new-heading").textContent = data.whatsNewTitle;
-
-        document.getElementById("core-eyebrow").textContent = data.coreEyebrow;
+        document.getElementById("hero-intro").textContent = data.heroIntro;
+        document.getElementById("history-heading").textContent = data.historyTitle;
         document.getElementById("core-heading").textContent = data.coreTitle;
-        document.getElementById("core-subtitle").textContent = data.coreSubtitle;
-
+        document.getElementById("core-intro").textContent = data.coreIntro;
         document.getElementById("subscription-footnote").textContent = data.subscriptionFootnote;
         document.getElementById("link-privacy").textContent = data.footer.privacy;
         document.getElementById("link-terms").textContent = data.footer.terms;
         document.getElementById("link-support").textContent = data.footer.support;
         document.getElementById("footer-copy").textContent = data.footer.copyright;
 
-        // Render releases
+        // Render releases (Apple Support Version History style)
         const releasesRoot = document.getElementById("releases-root");
         releasesRoot.textContent = "";
 
         data.releases.forEach((release) => {
           const article = document.createElement("article");
-          article.className = "release-block";
+          article.className = "release";
 
-          const meta = document.createElement("div");
-          meta.className = "release-meta";
+          const header = document.createElement("div");
+          header.className = "release-header";
 
-          const metaTop = document.createElement("div");
-          metaTop.className = "release-meta-top";
+          const h3 = document.createElement("h3");
+          h3.className = "release-heading";
+          h3.textContent = release.heading;
+          header.appendChild(h3);
 
-          const verEl = document.createElement("span");
-          verEl.className = "release-version";
-          verEl.textContent = release.badge;
-
-          const dateEl = document.createElement("span");
-          dateEl.className = "release-date";
-          dateEl.textContent = release.date;
-
-          metaTop.appendChild(verEl);
-          metaTop.appendChild(dateEl);
-          meta.appendChild(metaTop);
-
-          if (release.summary) {
-            const sumEl = document.createElement("p");
-            sumEl.className = "release-summary";
-            sumEl.textContent = release.summary;
-            meta.appendChild(sumEl);
+          if (release.date) {
+            const dateEl = document.createElement("span");
+            dateEl.className = "release-date";
+            dateEl.textContent = release.date;
+            header.appendChild(dateEl);
           }
 
-          article.appendChild(meta);
-
-          const groupStack = document.createElement("div");
-          groupStack.className = "group-stack";
+          article.appendChild(header);
 
           release.groups.forEach((group) => {
-            const card = document.createElement("div");
-            card.className = "feature-card";
+            const groupEl = document.createElement("div");
+            groupEl.className = "release-group";
 
-            const header = document.createElement("div");
-            header.className = "feature-card-header";
-
-            const iconWell = document.createElement("div");
-            iconWell.className = "icon-well";
-            iconWell.innerHTML = ICONS[group.icon] || ICONS.wallets;
-
-            const titleWrap = document.createElement("div");
-            titleWrap.className = "feature-card-title-wrap";
-
-            const h3 = document.createElement("h3");
-            h3.className = "feature-card-title";
-            h3.textContent = group.title;
-            titleWrap.appendChild(h3);
-
-            const groupBadge = createTierBadge(group.badge);
-            if (groupBadge) titleWrap.appendChild(groupBadge);
-
-            header.appendChild(iconWell);
-            header.appendChild(titleWrap);
-            card.appendChild(header);
+            const h4 = document.createElement("h4");
+            h4.className = "group-heading";
+            h4.appendChild(document.createTextNode(group.title));
+            const badge = createTierBadge(group.badge);
+            if (badge) h4.appendChild(badge);
+            groupEl.appendChild(h4);
 
             const ul = document.createElement("ul");
-            ul.className = "feature-list";
+            ul.className = "bullet-list";
 
-            group.items.forEach((item) => {
+            group.items.forEach((text) => {
               const li = document.createElement("li");
-              li.className = "feature-item";
-              li.appendChild(document.createTextNode(item.text));
-              const itemBadge = createTierBadge(item.badge);
-              if (itemBadge) li.appendChild(itemBadge);
+              li.textContent = text;
               ul.appendChild(li);
             });
 
-            card.appendChild(ul);
-            groupStack.appendChild(card);
+            groupEl.appendChild(ul);
+            article.appendChild(groupEl);
           });
 
-          article.appendChild(groupStack);
           releasesRoot.appendChild(article);
         });
 
@@ -804,41 +533,22 @@
         coreRoot.textContent = "";
 
         data.coreFeatures.forEach((feat) => {
-          const card = document.createElement("div");
-          card.className = "core-card";
+          const li = document.createElement("li");
 
-          const head = document.createElement("div");
-          head.className = "core-card-head";
+          const lead = document.createElement("span");
+          lead.className = "core-lead";
+          lead.textContent = feat.lead + " ";
+          li.appendChild(lead);
 
-          const iconWell = document.createElement("div");
-          iconWell.className = "icon-well";
-          iconWell.innerHTML = ICONS[feat.icon] || ICONS.wallets;
+          li.appendChild(document.createTextNode(feat.text));
 
-          const titleWrap = document.createElement("div");
-          titleWrap.className = "core-card-title-wrap";
+          const badge = createTierBadge(feat.badge);
+          if (badge) li.appendChild(badge);
 
-          const h3 = document.createElement("h3");
-          h3.className = "core-card-title";
-          h3.textContent = feat.title;
-          titleWrap.appendChild(h3);
-
-          const featBadge = createTierBadge(feat.badge);
-          if (featBadge) titleWrap.appendChild(featBadge);
-
-          head.appendChild(iconWell);
-          head.appendChild(titleWrap);
-
-          const p = document.createElement("p");
-          p.className = "core-card-desc";
-          p.textContent = feat.description;
-
-          card.appendChild(head);
-          card.appendChild(p);
-          coreRoot.appendChild(card);
+          coreRoot.appendChild(li);
         });
       }
 
-      // Populate language selector
       const select = document.getElementById("lang-select");
       CONTENT.supportedLocales.forEach((loc) => {
         const opt = document.createElement("option");
