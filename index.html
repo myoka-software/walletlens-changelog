@@ -1,13 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="WalletLens — Complete Feature List & Release Notes">
+
   <title>Complete Feature List — WalletLens</title>
+  <meta name="description" content="Explore what’s new in WalletLens 2.0 and the complete feature list for personal finance, multi-currency tracking, and business expense reports.">
+  <link rel="canonical" href="https://myoka-software.github.io/walletlens-changelog/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="WalletLens">
+  <meta property="og:title" content="WalletLens — Complete Feature List &amp; Release Notes">
+  <meta property="og:description" content="Explore what’s new in WalletLens 2.0: trips &amp; expense reports, PDF/ZIP/AirPrint export, live &amp; historical exchange rates, and smarter offline receipt scanning.">
+  <meta property="og:url" content="https://myoka-software.github.io/walletlens-changelog/">
+  <meta property="og:image" content="https://myoka-software.github.io/walletlens-changelog/assets/app-icon-light.png">
 
   <link rel="icon" type="image/png" href="assets/app-icon-light.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
@@ -161,7 +170,7 @@
       outline-offset: 2px;
     }
 
-    /* Main editorial column — Apple Support layout */
+    /* Main Apple Support editorial column */
     .article {
       max-width: var(--column-width);
       margin: 0 auto;
@@ -186,26 +195,73 @@
     hr {
       border: 0;
       border-top: 1px solid var(--divider);
-      margin: 34px 0;
+      margin: 32px 0;
     }
 
-    h2 {
-      margin: 0 0 24px;
+    /* Collapsible Apple Task disclosure (<details>) */
+    .task {
+      margin: 0;
+    }
+
+    .task-summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      padding: 2px 0;
+    }
+
+    .task-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .task-summary::after {
+      content: "";
+      flex-shrink: 0;
+      width: 9px;
+      height: 9px;
+      margin-right: 4px;
+      border-right: 1.8px solid var(--text-secondary);
+      border-bottom: 1.8px solid var(--text-secondary);
+      transform: translateY(-2px) rotate(45deg);
+      transition: transform 0.18s ease;
+    }
+
+    .task[open] > .task-summary::after {
+      transform: translateY(2px) rotate(-135deg);
+    }
+
+    .task-summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+
+    .task-summary h2 {
+      margin: 0;
       font-size: 26px;
       font-weight: 600;
       letter-spacing: -0.02em;
       line-height: 1.2;
     }
 
+    .task-body {
+      padding-top: 22px;
+    }
+
     .section-intro {
-      margin: -14px 0 22px;
+      margin: 0 0 20px;
       color: var(--text-secondary);
     }
 
-    /* Release blocks */
-    .release + .release {
-      margin-top: 40px;
-      padding-top: 32px;
+    /* Release blocks (Apple Subhead pattern) */
+    .subhead + .subhead {
+      margin-top: 38px;
+      padding-top: 30px;
       border-top: 1px solid var(--divider);
     }
 
@@ -215,7 +271,7 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 4px 12px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .release-heading {
@@ -232,19 +288,20 @@
     }
 
     .release-group + .release-group {
-      margin-top: 26px;
+      margin-top: 24px;
     }
 
-    .group-heading {
+    /* Apple-authentic regular weight subgroup label above bullet lists */
+    .group-label {
       margin: 0 0 12px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
       font-size: 17px;
-      font-weight: 600;
-      letter-spacing: -0.012em;
-      line-height: 1.35;
+      font-weight: 400;
+      line-height: 1.4;
+      color: var(--text-primary);
     }
 
     /* Native Apple-style bullet lists */
@@ -263,7 +320,11 @@
     }
 
     .bullet-list li::marker {
-      color: var(--text-secondary);
+      color: var(--text-primary);
+    }
+
+    .bullet-list p {
+      margin: 0;
     }
 
     .core-lead {
@@ -347,8 +408,23 @@
       color: var(--text-secondary);
     }
 
+    .noscript-note {
+      margin-top: 16px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .task-summary::after {
+        transition: none;
+      }
+    }
+
     @media print {
       .topbar {
+        display: none;
+      }
+      .task-summary::after {
         display: none;
       }
       body, html {
@@ -380,31 +456,48 @@
     </div>
   </header>
 
-  <main id="top" class="article">
-    <h1 id="hero-title">Complete Feature List</h1>
-    <p id="hero-intro" class="lead"></p>
+  <main id="top" class="article" itemscope itemtype="https://schema.org/TechArticle">
+    <h1 id="hero-title" itemprop="headline">Complete Feature List</h1>
+    <p id="hero-intro" class="lead" itemprop="description">WalletLens is updated regularly with new capabilities. Keep the app up to date to get the latest features.</p>
+
+    <noscript>
+      <p class="noscript-note">JavaScript is disabled in your browser. Showing summary in English:</p>
+      <h2>WalletLens 2.0</h2>
+      <ul class="bullet-list">
+        <li><p><strong>Trips &amp; Expense Reports (Business):</strong> Group business trip and project expenses, track cash advances, separate corporate cards, calculate reimbursements, and export audit-ready reports.</p></li>
+        <li><p><strong>PDF, ZIP &amp; AirPrint Export (Pro):</strong> Generate PDF reports with numbered receipts and VAT summary, export ZIP archives, and print via AirPrint.</p></li>
+        <li><p><strong>Exchange Rates &amp; Conversion (Pro):</strong> Automatic live and historical conversion for the exact purchase date, cross-currency transfers, and multi-currency analytics.</p></li>
+        <li><p><strong>Smarter Offline Scanner &amp; Taxes:</strong> On-device VAT, tax ID, and purchase country recognition with next-generation local merchant learning.</p></li>
+      </ul>
+    </noscript>
 
     <hr>
 
-    <section aria-labelledby="history-heading">
-      <h2 id="history-heading">Version History</h2>
-      <div id="releases-root"></div>
-    </section>
+    <details class="task" open>
+      <summary class="task-summary">
+        <h2 id="history-heading">Version History</h2>
+      </summary>
+      <div id="releases-root" class="task-body"></div>
+    </details>
 
     <hr>
 
-    <section aria-labelledby="core-heading">
-      <h2 id="core-heading">Core Features</h2>
-      <p id="core-intro" class="section-intro"></p>
-      <ul id="core-root" class="bullet-list"></ul>
-    </section>
+    <details class="task" open>
+      <summary class="task-summary">
+        <h2 id="core-heading">Core Features</h2>
+      </summary>
+      <div class="task-body">
+        <p id="core-intro" class="section-intro"></p>
+        <ul id="core-root" class="bullet-list"></ul>
+      </div>
+    </details>
 
     <hr>
 
-    <p id="subscription-footnote" class="footnote"></p>
+    <p id="subscription-footnote" class="footnote">Some features require a WalletLens Pro or Business subscription.</p>
 
     <footer class="footer">
-      <nav class="footer-links" aria-label="Legal & Support">
+      <nav class="footer-links" aria-label="Legal &amp; Support">
         <a id="link-privacy" href="https://myoka-software.github.io/walletlens-privacy/" rel="noopener noreferrer">Privacy Policy</a>
         <a id="link-terms" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use</a>
         <a id="link-support" href="mailto:myoka.help@gmail.com">Support</a>
@@ -476,13 +569,13 @@
         document.getElementById("link-support").textContent = data.footer.support;
         document.getElementById("footer-copy").textContent = data.footer.copyright;
 
-        // Render releases (Apple Support Version History style)
+        // Render releases (Apple Support Subhead pattern)
         const releasesRoot = document.getElementById("releases-root");
         releasesRoot.textContent = "";
 
         data.releases.forEach((release) => {
-          const article = document.createElement("article");
-          article.className = "release";
+          const section = document.createElement("article");
+          section.className = "subhead";
 
           const header = document.createElement("div");
           header.className = "release-header";
@@ -499,33 +592,35 @@
             header.appendChild(dateEl);
           }
 
-          article.appendChild(header);
+          section.appendChild(header);
 
           release.groups.forEach((group) => {
             const groupEl = document.createElement("div");
             groupEl.className = "release-group";
 
-            const h4 = document.createElement("h4");
-            h4.className = "group-heading";
-            h4.appendChild(document.createTextNode(group.title));
+            const label = document.createElement("p");
+            label.className = "group-label";
+            label.appendChild(document.createTextNode(group.title));
             const badge = createTierBadge(group.badge);
-            if (badge) h4.appendChild(badge);
-            groupEl.appendChild(h4);
+            if (badge) label.appendChild(badge);
+            groupEl.appendChild(label);
 
             const ul = document.createElement("ul");
             ul.className = "bullet-list";
 
             group.items.forEach((text) => {
               const li = document.createElement("li");
-              li.textContent = text;
+              const p = document.createElement("p");
+              p.textContent = text;
+              li.appendChild(p);
               ul.appendChild(li);
             });
 
             groupEl.appendChild(ul);
-            article.appendChild(groupEl);
+            section.appendChild(groupEl);
           });
 
-          releasesRoot.appendChild(article);
+          releasesRoot.appendChild(section);
         });
 
         // Render core features
@@ -534,17 +629,19 @@
 
         data.coreFeatures.forEach((feat) => {
           const li = document.createElement("li");
+          const p = document.createElement("p");
 
-          const lead = document.createElement("span");
+          const lead = document.createElement("strong");
           lead.className = "core-lead";
           lead.textContent = feat.lead + " ";
-          li.appendChild(lead);
+          p.appendChild(lead);
 
-          li.appendChild(document.createTextNode(feat.text));
+          p.appendChild(document.createTextNode(feat.text));
 
           const badge = createTierBadge(feat.badge);
-          if (badge) li.appendChild(badge);
+          if (badge) p.appendChild(badge);
 
+          li.appendChild(p);
           coreRoot.appendChild(li);
         });
       }
