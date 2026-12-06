@@ -44,11 +44,11 @@ window.WALLETLENS_CONTENT = {
               title: "Features for Business subscribers",
               badge: "business",
               items: [
-                "Group expenses by business trip or project with dates, destinations, and clear settlement status.",
-                "Track cash advances and automatically calculate reimbursements and remaining balances.",
+                "Group expenses by business trip or project with dates, reporting currency, and clear settlement status.",
+                "Track cash advances, automatically calculate reimbursements, and deposit received reimbursements directly into a chosen wallet.",
                 "Create corporate wallets and cards to separate company-paid expenses from out-of-pocket costs.",
                 "Link existing transactions or scan new receipts directly into an active expense report.",
-                "Add accounting metadata — cost center, project code, and employee details — and export audit-ready PDF, ZIP, CSV, or AirPrint expense reports."
+                "Add accounting details (employee name and company or client) and export audit-ready PDF reports, complete ZIP archives, or print via AirPrint."
               ]
             },
             {
@@ -58,7 +58,7 @@ window.WALLETLENS_CONTENT = {
                 "Generate polished PDF reports with a summary, category breakdown, VAT/tax table, and numbered receipt attachments.",
                 "Export complete ZIP archives bundling the PDF report, structured CSV ledger, and original receipt photos.",
                 "Print reports in one tap directly from your device with AirPrint.",
-                "Convert expenses automatically using live and historical exchange rates for the exact purchase date.",
+                "Automatically convert transactions using live or historical exchange rates for the purchase date.",
                 "Record cross-currency transfers between wallets and view unified multi-currency analytics in your primary currency.",
                 "Unlock unlimited offline receipt scanning, unlimited wallets and custom categories, custom colors, and full analytics history with spending habits and recurring subscriptions."
               ]
@@ -123,11 +123,11 @@ window.WALLETLENS_CONTENT = {
               title: "Функции для подписчиков Business",
               badge: "business",
               items: [
-                "Объединяйте расходы по командировкам и проектам с датами, направлением и наглядным статусом расчёта.",
-                "Учитывайте выданные авансы и автоматически рассчитывайте сумму к возмещению или остаток.",
+                "Объединяйте расходы по командировкам и проектам с датами, валютой отчёта и наглядным статусом расчёта.",
+                "Учитывайте выданные авансы, автоматически рассчитывайте сумму к возмещению и зачисляйте её напрямую в выбранный кошелёк.",
                 "Создавайте корпоративные кошельки и карты, чтобы чётко отделять расходы компании от личных средств.",
                 "Привязывайте существующие транзакции или сканируйте новые чеки сразу в активный авансовый отчёт.",
-                "Добавляйте бухгалтерские реквизиты (центр затрат, код проекта, данные сотрудника) и выгружайте готовые для бухгалтерии отчёты в PDF, ZIP, CSV или на печать через AirPrint."
+                "Указывайте реквизиты для бухгалтерии (ФИО сотрудника и компанию или заказчика) и выгружайте готовые PDF-отчёты, полные ZIP-архивы или печатайте через AirPrint."
               ]
             },
             {
@@ -137,7 +137,7 @@ window.WALLETLENS_CONTENT = {
                 "Формируйте аккуратные PDF-отчёты с итоговой сводкой, разбивкой по категориям, налоговой таблицей (НДС) и пронумерованными чеками.",
                 "Выгружайте полные ZIP-архивы: PDF-отчёт, структурированный CSV-реестр и оригиналы фотографий чеков.",
                 "Печатайте отчёты в одно касание прямо с устройства через AirPrint.",
-                "Автоматически пересчитывайте расходы по актуальному и историческому курсу валют на точную дату покупки.",
+                "Автоматически конвертируйте операции по актуальному или историческому курсу валют на дату покупки.",
                 "Ведите кросс-валютные переводы между счетами и смотрите единую мультивалютную аналитику в основной валюте.",
                 "Безлимитное офлайн-сканирование чеков, неограниченное число кошельков и категорий, выбор цветов, полная история аналитики, анализ привычек и регулярных подписок."
               ]
@@ -202,11 +202,11 @@ window.WALLETLENS_CONTENT = {
               title: "Функції для підписників Business",
               badge: "business",
               items: [
-                "Об’єднуйте витрати за відрядженнями та проєктами з датами, напрямками й прозорим статусом розрахунку.",
-                "Ведіть облік виданих авансів та автоматично розраховуйте суму до відшкодування або залишок.",
+                "Об’єднуйте витрати за відрядженнями та проєктами з датами, валютою звіту й прозорим статусом розрахунку.",
+                "Ведіть облік виданих авансів, автоматично розраховуйте суму до відшкодування та зараховуйте її напряму на обраний гаманець.",
                 "Створюйте корпоративні гаманці й картки, щоб чітко відокремлювати витрати компанії від власних коштів.",
                 "Прив’язуйте наявні транзакції або скануйте нові чеки одразу до активного авансового звіту.",
-                "Додавайте бухгалтерські реквізити (центр витрат, код проєкту, дані працівника) та експортуйте готові для бухгалтерії звіти у PDF, ZIP, CSV або через AirPrint."
+                "Вказуйте реквізити для бухгалтерії (ПІБ працівника та компанію або замовника) й експортуйте готові PDF-звіти, повні ZIP-архіви або друкуйте через AirPrint."
               ]
             },
             {
@@ -216,7 +216,7 @@ window.WALLETLENS_CONTENT = {
                 "Створюйте охайні PDF-звіти з підсумками, розбивкою за категоріями, податковою таблицею (ПДВ) і пронумерованими чеками.",
                 "Вивантажуйте повні ZIP-архіви: PDF-звіт, структурований CSV-реєстр та оригінали фото чеків.",
                 "Друкуйте звіти в один дотик просто з пристрою через AirPrint.",
-                "Автоматично перераховуйте витрати за актуальним та історичним курсом валют на точну дату покупки.",
+                "Автоматично конвертуйте операції за актуальним або історичним курсом валют на дату покупки.",
                 "Виконуйте крос-валютні перекази між гаманцями та переглядайте єдину мультивалютну аналітику в основній валюті.",
                 "Безлімітне офлайн-сканування чеків, необмежена кількість гаманців і категорій, власні кольори, повна історія аналітики, аналіз звичок і регулярних підписок."
               ]
@@ -281,11 +281,11 @@ window.WALLETLENS_CONTENT = {
               title: "Funktionen für Business-Abonnenten",
               badge: "business",
               items: [
-                "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Reiseziel und Abrechnungsstatus.",
-                "Verwalten Sie Barvorschüsse und berechnen Sie Erstattungen sowie Restsalden automatisch.",
+                "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Berichtswährung und Abrechnungsstatus.",
+                "Verwalten Sie Barvorschüsse, berechnen Sie Erstattungen automatisch und buchen Sie erhaltene Erstattungen direkt auf eine gewählte Geldbörse.",
                 "Trennen Sie Firmenkarten und Geschäftskonten sauber von privat ausgelegten Kosten.",
                 "Verknüpfen Sie bestehende Transaktionen oder scannen Sie neue Belege direkt in eine aktive Spesenabrechnung.",
-                "Ergänzen Sie Buchhaltungsdaten (Kostenstelle, Projektcode, Mitarbeiterangaben) und exportieren Sie prüfungsfertige PDF-, ZIP-, CSV- oder AirPrint-Berichte."
+                "Ergänzen Sie Buchhaltungsangaben (Name des Mitarbeiters sowie Unternehmen oder Kunde) und exportieren Sie prüfungsfertige PDF-Berichte, komplette ZIP-Archive oder drucken Sie per AirPrint."
               ]
             },
             {
@@ -295,7 +295,7 @@ window.WALLETLENS_CONTENT = {
                 "Erstellen Sie strukturierte PDF-Berichte mit Gesamtübersicht, Kategoriesummen, MwSt.-/Steueraufstellung und nummerierten Belegen.",
                 "Exportieren Sie komplette ZIP-Archive mit PDF-Bericht, CSV-Tabelle und Original-Belegfotos.",
                 "Drucken Sie Berichte mit einem Tippen direkt über AirPrint.",
-                "Rechnen Sie Ausgaben automatisch mit aktuellen und historischen Wechselkursen exakt zum Kaufdatum um.",
+                "Rechnen Sie Buchungen automatisch mit aktuellen oder historischen Wechselkursen zum Kaufdatum um.",
                 "Erfassen Sie währungsübergreifende Umbuchungen und sehen Sie einheitliche Mehrwährungs-Analysen in Ihrer Hauptwährung.",
                 "Unbegrenztes Offline-Belegscannen, unbegrenzte Geldbörsen und eigene Kategorien, individuelle Farben sowie voller Analyseverlauf mit Ausgabegewohnheiten und wiederkehrenden Abonnements."
               ]
@@ -360,11 +360,11 @@ window.WALLETLENS_CONTENT = {
               title: "Funciones para suscriptores de Business",
               badge: "business",
               items: [
-                "Agrupa gastos por viaje de negocios o proyecto con fechas, destinos y estado de liquidación.",
-                "Controla anticipos en efectivo y calcula automáticamente reembolsos y saldos pendientes.",
+                "Agrupa gastos por viaje de negocios o proyecto con fechas, divisa del informe y estado de liquidación.",
+                "Controla anticipos en efectivo, calcula reembolsos automáticamente e ingresa el reembolso recibido directamente en la cartera elegida.",
                 "Crea carteras y tarjetas corporativas para separar gastos de empresa de tus pagos personales.",
                 "Vincula transacciones existentes o escanea nuevos recibos directamente en un informe de gastos activo.",
-                "Añade datos contables (centro de costes, código de proyecto e información del empleado) y exporta informes listos para contabilidad en PDF, ZIP, CSV o AirPrint."
+                "Añade datos contables (nombre del empleado y empresa o cliente) y exporta informes PDF listos para contabilidad, archivos ZIP completos o imprime con AirPrint."
               ]
             },
             {
@@ -374,7 +374,7 @@ window.WALLETLENS_CONTENT = {
                 "Genera informes PDF impecables con resumen general, totales por categoría, desglose de IVA/impuestos y recibos numerados.",
                 "Exporta archivos ZIP completos con el informe PDF, registro CSV estructurado y fotos originales de los recibos.",
                 "Imprime informes en un toque directamente desde tu dispositivo con AirPrint.",
-                "Convierte gastos automáticamente con tipos de cambio actuales e históricos de la fecha exacta de compra.",
+                "Convierte operaciones automáticamente con tipos de cambio actuales o históricos de la fecha de compra.",
                 "Registra transferencias entre carteras en distintas divisas y consulta analíticas multidivisa en tu moneda principal.",
                 "Desbloquea escaneos ilimitados sin conexión, carteras y categorías personalizadas ilimitadas, colores propios e historial completo de analíticas con hábitos y suscripciones recurrentes."
               ]
@@ -439,11 +439,11 @@ window.WALLETLENS_CONTENT = {
               title: "Fonctionnalités pour les abonnés Business",
               badge: "business",
               items: [
-                "Regroupez vos dépenses par déplacement ou projet avec dates, destinations et statut de règlement.",
-                "Suivez les avances de frais et calculez automatiquement les remboursements et soldes restants.",
+                "Regroupez vos dépenses par déplacement ou projet avec dates, devise du rapport et statut de règlement.",
+                "Suivez les avances de frais, calculez automatiquement les remboursements et créditez le remboursement reçu directement sur le portefeuille de votre choix.",
                 "Créez des portefeuilles et cartes d’entreprise afin de distinguer frais professionnels et dépenses personnelles.",
                 "Associez des transactions existantes ou numérisez des reçus directement dans une note de frais active.",
-                "Ajoutez des métadonnées comptables (centre de coûts, code projet, collaborateur) et exportez des notes de frais prêtes pour la comptabilité en PDF, ZIP, CSV ou AirPrint."
+                "Indiquez vos informations comptables (nom du collaborateur et entreprise ou client) et exportez des rapports PDF, des archives ZIP complètes ou imprimez via AirPrint."
               ]
             },
             {
@@ -453,7 +453,7 @@ window.WALLETLENS_CONTENT = {
                 "Générez des rapports PDF soignés avec synthèse, totaux par catégorie, récapitulatif de TVA/taxes et justificatifs numérotés.",
                 "Exportez des archives ZIP complètes incluant le PDF, le grand livre CSV structuré et les photos originales des reçus.",
                 "Imprimez vos rapports en un geste directement depuis votre appareil via AirPrint.",
-                "Convertissez automatiquement vos dépenses aux taux de change actuels et historiques exacts de la date d’achat.",
+                "Convertissez automatiquement vos opérations aux taux de change actuels ou historiques de la date d’achat.",
                 "Enregistrez des virements multidevises entre portefeuilles et consultez des analyses multidevises unifiées dans votre devise principale.",
                 "Numérisation hors ligne illimitée, portefeuilles et catégories personnalisées illimités, couleurs sur mesure et historique analytique complet avec habitudes et abonnements récurrents."
               ]
@@ -518,11 +518,11 @@ window.WALLETLENS_CONTENT = {
               title: "Funzionalità per gli abbonati Business",
               badge: "business",
               items: [
-                "Raggruppa le spese per trasferta o progetto con date, destinazioni e stato di rimborso sempre chiaro.",
-                "Registra gli anticipi di cassa e calcola automaticamente rimborsi e saldi residui.",
+                "Raggruppa le spese per trasferta o progetto con date, valuta del report e stato di rimborso sempre chiaro.",
+                "Registra gli anticipi di cassa, calcola automaticamente i rimborsi e accredita l’importo rimborsato direttamente nel portafoglio scelto.",
                 "Crea portafogli e carte aziendali per separare le spese pagate dall’azienda da quelle personali.",
                 "Collega transazioni esistenti o scansiona nuove ricevute direttamente in una nota spese attiva.",
-                "Inserisci metadati contabili (centro di costo, codice progetto, dati del dipendente) ed esporta note spese pronte per l’amministrazione in PDF, ZIP, CSV o AirPrint."
+                "Inserisci i dati contabili (nome del dipendente e azienda o cliente) ed esporta report PDF pronti per la contabilità, archivi ZIP completi o stampa con AirPrint."
               ]
             },
             {
@@ -532,7 +532,7 @@ window.WALLETLENS_CONTENT = {
                 "Crea report PDF curati con riepilogo generale, totali per categoria, prospetto IVA/imposte e ricevute numerate.",
                 "Esporta archivi ZIP completi con report PDF, registro CSV strutturato e foto originali delle ricevute.",
                 "Stampa i report con un tocco direttamente dal tuo dispositivo tramite AirPrint.",
-                "Converti automaticamente le spese con tassi di cambio attuali e storici riferiti alla data esatta dell’acquisto.",
+                "Converti automaticamente le operazioni con tassi di cambio attuali o storici riferiti alla data d’acquisto.",
                 "Registra trasferimenti tra portafogli in valute diverse e consulta analisi multivaluta unificate nella tua valuta principale.",
                 "Scansioni offline illimitate, portafogli e categorie personalizzate illimitati, colori su misura e cronologia analitica completa con abitudini e abbonamenti ricorrenti."
               ]
@@ -597,11 +597,11 @@ window.WALLETLENS_CONTENT = {
               title: "Businessサブスクリプション向けの機能",
               badge: "business",
               items: [
-                "出張やプロジェクトごとに経費をまとめ、期間・訪問先・精算ステータスを一目で管理できます。",
-                "仮払金（前渡金）を記録し、立替精算額や残高を自動計算します。",
+                "出張やプロジェクトごとに経費をまとめ、期間・レポート通貨・精算ステータスを一目で管理できます。",
+                "仮払金（前渡金）を記録して精算額を自動計算し、受け取った精算金を選択したウォレットに直接入金記録できます。",
                 "法人カード・会社用ウォレットを作成し、会社決済と個人立替を明確に分離できます。",
                 "既存の取引をレポートに紐付けたり、レシートをスキャンして直接追加できます。",
-                "部門コード・プロジェクトコード・社員情報などの会計メタデータを記録し、経理対応のPDF・ZIP・CSV書き出しやAirPrint印刷ができます。"
+                "経理用情報（氏名および会社名／取引先）を設定し、提出用のPDFレポート、ZIPアーカイブ出力、AirPrint印刷ができます。"
               ]
             },
             {
@@ -611,7 +611,7 @@ window.WALLETLENS_CONTENT = {
                 "集計サマリー、カテゴリ別内訳、消費税/VAT集計、連番付きレシート一覧を備えた美しいPDFレポートを作成できます。",
                 "PDFレポート、構造化CSV台帳、オリジナルレシート画像をまとめたZIPアーカイブを書き出せます。",
                 "AirPrint対応で、デバイスからワンタップでそのまま印刷できます。",
-                "購入日当日の過去レートおよび最新レートを使って支出を自動換算します。",
+                "購入日の最新または過去の為替レートを使って取引を自動換算します。",
                 "異なる通貨のウォレット間での振替を記録し、メイン通貨に統一された外貨分析を確認できます。",
                 "無制限のオフラインレシートスキャン、無制限のウォレット・カスタムカテゴリ、カスタムカラー、全期間分析・支出習慣・定期サブスクリプション検出が利用できます。"
               ]
@@ -676,11 +676,11 @@ window.WALLETLENS_CONTENT = {
               title: "Funkcje dla subskrybentów Business",
               badge: "business",
               items: [
-                "Grupuj wydatki według podróży służbowej lub projektu z datami, celem wyjazdu i czytelnym statusem rozliczenia.",
-                "Rejestruj zaliczki gotówkowe i automatycznie obliczaj zwroty kosztów oraz pozostałe saldo.",
+                "Grupuj wydatki według podróży służbowej lub projektu z datami, walutą raportu i czytelnym statusem rozliczenia.",
+                "Rejestruj zaliczki gotówkowe, automatycznie obliczaj zwroty kosztów i księguj otrzymany zwrot bezpośrednio na wybranym portfelu.",
                 "Twórz portfele i karty firmowe, aby wyraźnie oddzielić wydatki spółki od kosztów własnych.",
                 "Przypisuj istniejące transakcje lub skanuj paragony bezpośrednio do aktywnego raportu wydatków.",
-                "Dodawaj dane księgowe (centrum kosztów, kod projektu, dane pracownika) i eksportuj gotowe raporty w formatach PDF, ZIP, CSV lub przez AirPrint."
+                "Dodawaj dane księgowe (imię i nazwisko pracownika oraz firmę lub klienta) i eksportuj gotowe raporty PDF, pełne archiwa ZIP lub drukuj przez AirPrint."
               ]
             },
             {
@@ -690,7 +690,7 @@ window.WALLETLENS_CONTENT = {
                 "Twórz przejrzyste raporty PDF z podsumowaniem, podziałem na kategorie, zestawieniem VAT/podatków i ponumerowanymi paragonami.",
                 "Eksportuj kompletne archiwa ZIP z raportem PDF, uporządkowanym plikiem CSV i oryginalnymi zdjęciami paragonów.",
                 "Drukuj raporty jednym stuknięciem prosto z urządzenia przez AirPrint.",
-                "Automatycznie przeliczaj wydatki według bieżących i historycznych kursów walut z dokładnego dnia zakupu.",
+                "Automatycznie przeliczaj operacje według bieżącego lub historycznego kursu walut z dnia zakupu.",
                 "Rejestruj przelewy wielowalutowe między portfelami i korzystaj ze spójnej analityki wielowalutowej w głównej walucie.",
                 "Nielimitowane skanowanie paragonów offline, nieograniczona liczba portfeli i własnych kategorii, własne kolory oraz pełna historia analityki z nawykami i wykrywaniem subskrypcji."
               ]
