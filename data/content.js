@@ -79,7 +79,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Wallets & Everyday Tracking.",
-          text: "Manage cash, debit and credit cards, and personal or work accounts in one clean dashboard with instant search, transfers, and rich filters (up to 3 wallets free; unlimited with Pro).",
+          text: "Manage cash, debit and credit cards, personal wallets, and savings in one clean dashboard with instant search, transfers, and rich filters (up to 3 wallets free; unlimited with Pro).",
           badge: "pro"
         },
         {
@@ -138,7 +138,7 @@ window.WALLETLENS_CONTENT = {
                 "Выгружайте полные ZIP-архивы: PDF-отчёт, структурированный CSV-реестр и оригиналы фотографий чеков.",
                 "Печатайте отчёты в одно касание прямо с устройства через AirPrint.",
                 "Автоматически конвертируйте операции по актуальному или историческому курсу валют на дату покупки.",
-                "Ведите кросс-валютные переводы между счетами и смотрите единую мультивалютную аналитику в основной валюте.",
+                "Ведите кросс-валютные переводы между кошельками и смотрите единую мультивалютную аналитику в основной валюте.",
                 "Безлимитное офлайн-сканирование чеков, неограниченное число кошельков и категорий, выбор цветов, полная история аналитики, анализ привычек и регулярных подписок."
               ]
             },
@@ -158,7 +158,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Кошельки и ежедневный учёт.",
-          text: "Ведите наличные, банковские карты, личные и рабочие счета на одном экране с быстрым вводом, переводами, поиском и фильтрами (до 3 кошельков бесплатно; безлимит в Pro).",
+          text: "Ведите наличные, банковские карты, личные кошельки и накопления на одном экране с быстрым вводом, переводами, поиском и фильтрами (до 3 кошельков бесплатно; безлимит в Pro).",
           badge: "pro"
         },
         {
@@ -237,7 +237,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Гаманці та щоденний облік.",
-          text: "Керуйте готівкою, картками, особистими й робочими рахунками на одному екрані зі швидким додаванням, переказами, пошуком і фільтрами (до 3 гаманців безкоштовно; безліміт у Pro).",
+          text: "Керуйте готівкою, картками, особистими гаманцями й заощадженнями на одному екрані зі швидким додаванням, переказами, пошуком і фільтрами (до 3 гаманців безкоштовно; безліміт у Pro).",
           badge: "pro"
         },
         {
@@ -282,8 +282,8 @@ window.WALLETLENS_CONTENT = {
               badge: "business",
               items: [
                 "Bündeln Sie Ausgaben nach Geschäftsreise oder Projekt inklusive Zeitraum, Berichtswährung und Abrechnungsstatus.",
-                "Verwalten Sie Barvorschüsse, berechnen Sie Erstattungen automatisch und buchen Sie erhaltene Erstattungen direkt auf eine gewählte Geldbörse.",
-                "Trennen Sie Firmenkarten und Geschäftskonten sauber von privat ausgelegten Kosten.",
+                "Verwalten Sie Barvorschüsse, berechnen Sie Erstattungen automatisch und buchen Sie erhaltene Erstattungen direkt in ein gewähltes Wallet.",
+                "Erstellen Sie Firmen-Wallets und Firmenkarten, um Unternehmensausgaben klar von privat ausgelegten Kosten zu trennen.",
                 "Verknüpfen Sie bestehende Transaktionen oder scannen Sie neue Belege direkt in eine aktive Spesenabrechnung.",
                 "Ergänzen Sie Buchhaltungsangaben (Name des Mitarbeiters sowie Unternehmen oder Kunde) und exportieren Sie prüfungsfertige PDF-Berichte, komplette ZIP-Archive oder drucken Sie per AirPrint."
               ]
@@ -297,7 +297,7 @@ window.WALLETLENS_CONTENT = {
                 "Drucken Sie Berichte mit einem Tippen direkt über AirPrint.",
                 "Rechnen Sie Buchungen automatisch mit aktuellen oder historischen Wechselkursen zum Kaufdatum um.",
                 "Erfassen Sie währungsübergreifende Umbuchungen und sehen Sie einheitliche Mehrwährungs-Analysen in Ihrer Hauptwährung.",
-                "Unbegrenztes Offline-Belegscannen, unbegrenzte Geldbörsen und eigene Kategorien, individuelle Farben sowie voller Analyseverlauf mit Ausgabegewohnheiten und wiederkehrenden Abonnements."
+                "Unbegrenztes Offline-Belegscannen, unbegrenzte Wallets und eigene Kategorien, individuelle Farben sowie voller Analyseverlauf mit Ausgabegewohnheiten und wiederkehrenden Abonnements."
               ]
             },
             {
@@ -315,8 +315,8 @@ window.WALLETLENS_CONTENT = {
       ],
       coreFeatures: [
         {
-          lead: "Geldbörsen & tägliche Übersicht.",
-          text: "Verwalten Sie Bargeld, Karten sowie private und geschäftliche Konten an einem Ort mit schneller Eingabe, Umbuchungen, Sofortsuche und Filtern (bis zu 3 Geldbörsen kostenlos; unbegrenzt mit Pro).",
+          lead: "Wallets & tägliche Übersicht.",
+          text: "Verwalten Sie Bargeld, Karten, persönliche Wallets und Ersparnisse an einem Ort mit schneller Eingabe, Umbuchungen, Sofortsuche und Filtern (bis zu 3 Wallets kostenlos; unbegrenzt mit Pro).",
           badge: "pro"
         },
         {
@@ -395,7 +395,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Carteras y control diario.",
-          text: "Organiza efectivo, tarjetas y cuentas personales o de trabajo en un panel limpio con entrada rápida, transferencias, búsqueda y filtros (hasta 3 carteras gratis; ilimitadas con Pro).",
+          text: "Organiza efectivo, tarjetas, carteras personales y ahorros en un panel limpio con entrada rápida, transferencias, búsqueda y filtros (hasta 3 carteras gratis; ilimitadas con Pro).",
           badge: "pro"
         },
         {
@@ -474,7 +474,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Portefeuilles et suivi quotidien.",
-          text: "Organisez espèces, cartes et comptes personnels ou professionnels au même endroit avec saisie rapide, virements, recherche et filtres (jusqu’à 3 portefeuilles gratuits ; illimités avec Pro).",
+          text: "Organisez espèces, cartes, portefeuilles personnels et épargne au même endroit avec saisie rapide, virements, recherche et filtres (jusqu’à 3 portefeuilles gratuits ; illimités avec Pro).",
           badge: "pro"
         },
         {
@@ -553,7 +553,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Portafogli e gestione quotidiana.",
-          text: "Organizza contanti, carte e conti personali o di lavoro in un’unica schermata con inserimento rapido, trasferimenti, ricerca e filtri (fino a 3 portafogli gratis; illimitati con Pro).",
+          text: "Organizza contanti, carte, portafogli personali e risparmi in un’unica schermata con inserimento rapido, trasferimenti, ricerca e filtri (fino a 3 portafogli gratis; illimitati con Pro).",
           badge: "pro"
         },
         {
@@ -632,7 +632,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "ウォレットと日々の記録。",
-          text: "現金・カード・個人用/仕事用口座をひとつの画面で管理。素早い入力、振替、検索、フィルターに対応（3ウォレットまで無料、Proで無制限）。",
+          text: "現金・カード・個人用ウォレットや貯蓄をひとつの画面で管理。素早い入力、振替、検索、フィルターに対応（3ウォレットまで無料、Proで無制限）。",
           badge: "pro"
         },
         {
@@ -711,7 +711,7 @@ window.WALLETLENS_CONTENT = {
       coreFeatures: [
         {
           lead: "Portfele i codzienne finanse.",
-          text: "Prowadź gotówkę, karty oraz konta osobiste i służbowe w jednym miejscu z szybkim dodawaniem, przelewami, wyszukiwaniem i filtrami (do 3 portfeli za darmo; bez limitu w Pro).",
+          text: "Prowadź gotówkę, karty, portfele osobiste i oszczędności w jednym miejscu z szybkim dodawaniem, przelewami, wyszukiwaniem i filtrami (do 3 portfeli za darmo; bez limitu w Pro).",
           badge: "pro"
         },
         {
