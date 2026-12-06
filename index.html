@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="WalletLens — Complete Feature List & Release Notes">
+  <title>Complete Feature List — WalletLens</title>
+
+  <link rel="icon" type="image/png" href="assets/app-icon-light.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="assets/app-icon-light.png">
+
+  <style>
+    :root {
+      --bg-page: #F5F5F7;
+      --bg-card: #FFFFFF;
+      --bg-elevated: #FBFBFD;
+      --bg-nav: rgba(245, 245, 247, 0.78);
+      --bg-pill: rgba(88, 86, 214, 0.10);
+      --bg-icon-well: rgba(88, 86, 214, 0.10);
+      --text-primary: #1D1D1F;
+      --text-secondary: #6E6E73;
+      --text-tertiary: #86868B;
+      --accent: #5856D6;
+      --accent-hover: #4745B8;
+      --border-hairline: rgba(0, 0, 0, 0.08);
+      --border-card: rgba(0, 0, 0, 0.06);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.04);
+      --shadow-icon: 0 6px 18px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08);
+
+      --pro-text: #8A5700;
+      --pro-bg: rgba(245, 184, 0, 0.20);
+      --pro-border: rgba(217, 155, 22, 0.50);
+
+      --business-bg-top: #26252B;
+      --business-bg-bottom: #141418;
+      --business-border: rgba(245, 197, 66, 0.55);
+
+      --radius-card: 20px;
+      --radius-inner: 12px;
+      --max-width: 740px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #000000;
+        --bg-card: #1C1C1E;
+        --bg-elevated: #242426;
+        --bg-nav: rgba(0, 0, 0, 0.76);
+        --bg-pill: rgba(123, 121, 247, 0.16);
+        --bg-icon-well: rgba(123, 121, 247, 0.16);
+        --text-primary: #F5F5F7;
+        --text-secondary: #A1A1A6;
+        --text-tertiary: #8E8E93;
+        --accent: #7B79F7;
+        --accent-hover: #9694FA;
+        --border-hairline: rgba(255, 255, 255, 0.10);
+        --border-card: rgba(255, 255, 255, 0.08);
+        --shadow-card: none;
+        --shadow-icon: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.10);
+
+        --pro-text: #F5C542;
+        --pro-bg: rgba(245, 197, 66, 0.16);
+        --pro-border: rgba(245, 197, 66, 0.42);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.5;
+      font-size: 15px;
+    }
+
+    /* Sticky frosted top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--bg-nav);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 11px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -0.015em;
+    }
+
+    .brand-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 22.37%;
+      display: block;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+    }
+
+    /* Language picker */
+    .lang-control {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .lang-globe {
+      position: absolute;
+      left: 10px;
+      width: 15px;
+      height: 15px;
+      color: var(--text-secondary);
+      pointer-events: none;
+    }
+
+    .lang-chevron {
+      position: absolute;
+      right: 9px;
+      width: 12px;
+      height: 12px;
+      color: var(--text-secondary);
+      pointer-events: none;
+    }
+
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 6px 28px 6px 30px;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.25;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .lang-select:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Main container */
+    .page {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 36px 20px calc(48px + env(safe-area-inset-bottom));
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 8px 0 36px;
+    }
+
+    .hero-icon-wrap {
+      display: inline-block;
+      margin-bottom: 18px;
+    }
+
+    .hero-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 22.37%;
+      display: block;
+      box-shadow: var(--shadow-icon);
+    }
+
+    .hero-version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--bg-pill);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 5vw, 38px);
+      font-weight: 700;
+      letter-spacing: -0.028em;
+      line-height: 1.12;
+      text-wrap: balance;
+    }
+
+    .hero-subtitle {
+      margin: 0 auto;
+      max-width: 560px;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      text-wrap: pretty;
+    }
+
+    /* Section headers */
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .section-header {
+      margin-bottom: 16px;
+      padding: 0 4px;
+    }
+
+    .section-eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin: 0 0 4px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.022em;
+      line-height: 1.2;
+    }
+
+    .section-subtitle {
+      margin: 6px 0 0;
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    /* Release header card */
+    .release-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      margin-bottom: 14px;
+      padding: 16px 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+    }
+
+    .release-meta-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      justify-content: space-between;
+    }
+
+    .release-version {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.018em;
+    }
+
+    .release-date {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-tertiary);
+    }
+
+    .release-summary {
+      margin: 4px 0 0;
+      font-size: 15px;
+      line-height: 1.52;
+      color: var(--text-secondary);
+    }
+
+    /* Feature Group Cards */
+    .group-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-card);
+      padding: 20px 20px 18px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .feature-card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .icon-well {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 11px;
+      background: var(--bg-icon-well);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .icon-well svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .feature-card-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .feature-card-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.25;
+    }
+
+    /* Bullet list */
+    .feature-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .feature-item {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .feature-item::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      opacity: 0.72;
+    }
+
+    .feature-item .tier-badge {
+      margin-left: 6px;
+      vertical-align: 1px;
+    }
+
+    /* Core Capabilities Grid */
+    .core-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 620px) {
+      .core-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .core-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: var(--radius-card);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .core-card-head {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .core-card-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .core-card-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.012em;
+      line-height: 1.25;
+    }
+
+    .core-card-desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.52;
+      color: var(--text-secondary);
+    }
+
+    /* Tier Badges — faithful to WalletLens TierBadgeView */
+    .tier-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      line-height: 1.35;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .tier-badge--pro {
+      color: var(--pro-text);
+      background: var(--pro-bg);
+      border: 1px solid var(--pro-border);
+    }
+
+    .tier-badge--business {
+      background: linear-gradient(135deg, var(--business-bg-top), var(--business-bg-bottom));
+      border: 1px solid var(--business-border);
+    }
+
+    .tier-badge--business span {
+      background: linear-gradient(135deg, #FFF0B3 0%, #F5C542 52%, #D99B16 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #F5C542;
+    }
+
+    /* Footnote & Footer */
+    .footnote {
+      margin: 0 0 28px;
+      padding: 0 4px;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--text-tertiary);
+    }
+
+    .footer {
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 6px 18px;
+    }
+
+    .footer-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .footer-copy {
+      font-size: 12.5px;
+      color: var(--text-tertiary);
+    }
+
+    /* Reduced motion & print */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      * {
+        transition: none !important;
+      }
+    }
+
+    @media print {
+      .topbar {
+        display: none;
+      }
+      body, html {
+        background: #FFFFFF;
+        color: #000000;
+      }
+      .feature-card, .core-card, .release-meta {
+        box-shadow: none;
+        border: 1px solid #DCDCDC;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="WalletLens">
+        <picture>
+          <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="assets/app-icon-light.png" alt="WalletLens" width="26" height="26">
+        </picture>
+        <span>WalletLens</span>
+      </a>
+
+      <div class="lang-control">
+        <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5"></circle>
+          <path d="M2.5 12h19"></path>
+          <path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19Z"></path>
+        </svg>
+        <select id="lang-select" class="lang-select" aria-label="Language"></select>
+        <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page">
+    <section class="hero">
+      <div class="hero-icon-wrap">
+        <picture>
+          <source srcset="assets/app-icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img class="hero-icon" src="assets/app-icon-light.png" alt="WalletLens App Icon" width="68" height="68">
+        </picture>
+      </div>
+      <div>
+        <span id="hero-version" class="hero-version-pill">Version 2.0</span>
+      </div>
+      <h1 id="hero-title">Complete Feature List</h1>
+      <p id="hero-subtitle" class="hero-subtitle"></p>
+    </section>
+
+    <section class="section" aria-labelledby="whats-new-heading">
+      <div class="section-header">
+        <p id="whats-new-eyebrow" class="section-eyebrow"></p>
+        <h2 id="whats-new-heading" class="section-title"></h2>
+      </div>
+      <div id="releases-root"></div>
+    </section>
+
+    <section class="section" aria-labelledby="core-heading">
+      <div class="section-header">
+        <p id="core-eyebrow" class="section-eyebrow"></p>
+        <h2 id="core-heading" class="section-title"></h2>
+        <p id="core-subtitle" class="section-subtitle"></p>
+      </div>
+      <div id="core-root" class="core-grid"></div>
+    </section>
+
+    <p id="subscription-footnote" class="footnote"></p>
+
+    <footer class="footer">
+      <nav class="footer-links" aria-label="Legal & Support">
+        <a id="link-privacy" href="https://myoka-software.github.io/walletlens-privacy/" rel="noopener noreferrer">Privacy Policy</a>
+        <a id="link-terms" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Terms of Use</a>
+        <a id="link-support" href="mailto:myoka.help@gmail.com">Support</a>
+      </nav>
+      <div id="footer-copy" class="footer-copy">© 2026 Myoka Software</div>
+    </footer>
+  </main>
+
+  <script src="data/content.js"></script>
+  <script>
+    (function () {
+      const CONTENT = window.WALLETLENS_CONTENT;
+      if (!CONTENT || !CONTENT.locales) return;
+
+      const SUPPORTED = CONTENT.supportedLocales.map((l) => l.code);
+
+      const ICONS = {
+        briefcase: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"></rect><path d="M8.5 7V5.2A1.7 1.7 0 0 1 10.2 3.5h3.6a1.7 1.7 0 0 1 1.7 1.7V7"></path><path d="M3 12.5h18"></path></svg>',
+        export: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"></path><path d="M14 3v5h5"></path><path d="M12 17v-6"></path><path d="m9.5 13.5 2.5-2.5 2.5 2.5"></path></svg>',
+        currency: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h11l-3-3"></path><path d="M18 7l-3 3"></path><path d="M17 17H6l3 3"></path><path d="M6 17l3-3"></path></svg>',
+        scanner: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2"></path><path d="M16 4h2a2 2 0 0 1 2 2v2"></path><path d="M20 16v2a2 2 0 0 1-2 2h-2"></path><path d="M8 20H6a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path><path d="M9 8.5h6"></path><path d="M9 15.5h4"></path></svg>',
+        wallets: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M3 10h18"></path><circle cx="16.5" cy="14.5" r="1.2" fill="currentColor" stroke="none"></circle></svg>',
+        analytics: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5h16"></path><rect x="5.5" y="12" width="3" height="5" rx="1"></rect><rect x="10.5" y="8" width="3" height="9" rx="1"></rect><rect x="15.5" y="5" width="3" height="12" rx="1"></rect></svg>',
+        categories: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"></rect><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"></rect></svg>',
+        privacy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5.5 5.6v5.7c0 4.5 2.8 8.3 6.5 9.7 3.7-1.4 6.5-5.2 6.5-9.7V5.6L12 3Z"></path><path d="m9.5 12 1.8 1.8 3.4-3.6"></path></svg>'
+      };
+
+      function normalizeLocale(raw) {
+        if (!raw || typeof raw !== "string") return null;
+        const base = raw.trim().toLowerCase().split(/[-_]/)[0];
+        return SUPPORTED.includes(base) ? base : null;
+      }
+
+      function detectInitialLocale() {
+        const params = new URLSearchParams(window.location.search);
+        const fromQuery = normalizeLocale(params.get("lang"));
+        if (fromQuery) return fromQuery;
+
+        const browserLangs = Array.isArray(navigator.languages) && navigator.languages.length
+          ? navigator.languages
+          : [navigator.language];
+        for (const lang of browserLangs) {
+          const match = normalizeLocale(lang);
+          if (match) return match;
+        }
+        return "en";
+      }
+
+      function createTierBadge(tier) {
+        if (!tier) return null;
+        const badge = document.createElement("span");
+        badge.className = "tier-badge tier-badge--" + tier;
+        if (tier === "business") {
+          const inner = document.createElement("span");
+          inner.textContent = "BUSINESS";
+          badge.appendChild(inner);
+        } else {
+          badge.textContent = "PRO";
+        }
+        return badge;
+      }
+
+      function renderLocale(code) {
+        const data = CONTENT.locales[code] || CONTENT.locales.en;
+        document.documentElement.lang = code;
+        document.title = data.pageTitle;
+
+        const select = document.getElementById("lang-select");
+        select.value = code;
+        select.setAttribute("aria-label", data.languageLabel);
+
+        document.getElementById("hero-version").textContent = data.heroVersion;
+        document.getElementById("hero-title").textContent = data.heroTitle;
+        document.getElementById("hero-subtitle").textContent = data.heroSubtitle;
+
+        document.getElementById("whats-new-eyebrow").textContent = data.whatsNewEyebrow;
+        document.getElementById("whats-new-heading").textContent = data.whatsNewTitle;
+
+        document.getElementById("core-eyebrow").textContent = data.coreEyebrow;
+        document.getElementById("core-heading").textContent = data.coreTitle;
+        document.getElementById("core-subtitle").textContent = data.coreSubtitle;
+
+        document.getElementById("subscription-footnote").textContent = data.subscriptionFootnote;
+        document.getElementById("link-privacy").textContent = data.footer.privacy;
+        document.getElementById("link-terms").textContent = data.footer.terms;
+        document.getElementById("link-support").textContent = data.footer.support;
+        document.getElementById("footer-copy").textContent = data.footer.copyright;
+
+        // Render releases
+        const releasesRoot = document.getElementById("releases-root");
+        releasesRoot.textContent = "";
+
+        data.releases.forEach((release) => {
+          const article = document.createElement("article");
+          article.className = "release-block";
+
+          const meta = document.createElement("div");
+          meta.className = "release-meta";
+
+          const metaTop = document.createElement("div");
+          metaTop.className = "release-meta-top";
+
+          const verEl = document.createElement("span");
+          verEl.className = "release-version";
+          verEl.textContent = release.badge;
+
+          const dateEl = document.createElement("span");
+          dateEl.className = "release-date";
+          dateEl.textContent = release.date;
+
+          metaTop.appendChild(verEl);
+          metaTop.appendChild(dateEl);
+          meta.appendChild(metaTop);
+
+          if (release.summary) {
+            const sumEl = document.createElement("p");
+            sumEl.className = "release-summary";
+            sumEl.textContent = release.summary;
+            meta.appendChild(sumEl);
+          }
+
+          article.appendChild(meta);
+
+          const groupStack = document.createElement("div");
+          groupStack.className = "group-stack";
+
+          release.groups.forEach((group) => {
+            const card = document.createElement("div");
+            card.className = "feature-card";
+
+            const header = document.createElement("div");
+            header.className = "feature-card-header";
+
+            const iconWell = document.createElement("div");
+            iconWell.className = "icon-well";
+            iconWell.innerHTML = ICONS[group.icon] || ICONS.wallets;
+
+            const titleWrap = document.createElement("div");
+            titleWrap.className = "feature-card-title-wrap";
+
+            const h3 = document.createElement("h3");
+            h3.className = "feature-card-title";
+            h3.textContent = group.title;
+            titleWrap.appendChild(h3);
+
+            const groupBadge = createTierBadge(group.badge);
+            if (groupBadge) titleWrap.appendChild(groupBadge);
+
+            header.appendChild(iconWell);
+            header.appendChild(titleWrap);
+            card.appendChild(header);
+
+            const ul = document.createElement("ul");
+            ul.className = "feature-list";
+
+            group.items.forEach((item) => {
+              const li = document.createElement("li");
+              li.className = "feature-item";
+              li.appendChild(document.createTextNode(item.text));
+              const itemBadge = createTierBadge(item.badge);
+              if (itemBadge) li.appendChild(itemBadge);
+              ul.appendChild(li);
+            });
+
+            card.appendChild(ul);
+            groupStack.appendChild(card);
+          });
+
+          article.appendChild(groupStack);
+          releasesRoot.appendChild(article);
+        });
+
+        // Render core features
+        const coreRoot = document.getElementById("core-root");
+        coreRoot.textContent = "";
+
+        data.coreFeatures.forEach((feat) => {
+          const card = document.createElement("div");
+          card.className = "core-card";
+
+          const head = document.createElement("div");
+          head.className = "core-card-head";
+
+          const iconWell = document.createElement("div");
+          iconWell.className = "icon-well";
+          iconWell.innerHTML = ICONS[feat.icon] || ICONS.wallets;
+
+          const titleWrap = document.createElement("div");
+          titleWrap.className = "core-card-title-wrap";
+
+          const h3 = document.createElement("h3");
+          h3.className = "core-card-title";
+          h3.textContent = feat.title;
+          titleWrap.appendChild(h3);
+
+          const featBadge = createTierBadge(feat.badge);
+          if (featBadge) titleWrap.appendChild(featBadge);
+
+          head.appendChild(iconWell);
+          head.appendChild(titleWrap);
+
+          const p = document.createElement("p");
+          p.className = "core-card-desc";
+          p.textContent = feat.description;
+
+          card.appendChild(head);
+          card.appendChild(p);
+          coreRoot.appendChild(card);
+        });
+      }
+
+      // Populate language selector
+      const select = document.getElementById("lang-select");
+      CONTENT.supportedLocales.forEach((loc) => {
+        const opt = document.createElement("option");
+        opt.value = loc.code;
+        opt.textContent = loc.label;
+        select.appendChild(opt);
+      });
+
+      select.addEventListener("change", function (event) {
+        const nextLocale = normalizeLocale(event.target.value) || "en";
+        renderLocale(nextLocale);
+        if (window.history && typeof window.history.replaceState === "function") {
+          const url = new URL(window.location.href);
+          url.searchParams.set("lang", nextLocale);
+          window.history.replaceState(null, "", url.toString());
+        }
+      });
+
+      renderLocale(detectInitialLocale());
+    })();
+  </script>
+</body>
+</html>
