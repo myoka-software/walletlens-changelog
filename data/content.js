@@ -13,8 +13,8 @@ window.WALLETLENS_CONTENT = {
   meta: {
     appName: "WalletLens",
     latestVersion: "2.0",
-    minIOS: "17",
-    minIPadOS: "17",
+    minIOS: "18",
+    minIPadOS: "18",
     copyrightYear: "2026",
     company: "Myoka Software",
     links: {

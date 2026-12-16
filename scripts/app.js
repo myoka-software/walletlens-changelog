@@ -192,8 +192,8 @@
     const templateTokens = {
       appName: META.appName || "WalletLens",
       version: META.latestVersion || "",
-      minIOS: META.minIOS || "17",
-      minIPadOS: META.minIPadOS || "17",
+      minIOS: META.minIOS || "18",
+      minIPadOS: META.minIPadOS || "18",
       year: META.copyrightYear || "2026",
       company: META.company || "Myoka Software"
     };
