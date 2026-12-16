@@ -116,7 +116,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "WalletLens {version} for iPhone and iPad requires iOS {minIOS}, iPadOS {minIPadOS}, or later. WalletLens is available on the App Store and requires an Apple Account to download. Features are subject to change, and some may require internet access. Additional fees and terms may apply.",
+        "WalletLens for iPhone and iPad requires iOS {minIOS}, iPadOS {minIPadOS}, or later. WalletLens is available on the App Store and requires an Apple Account to download. Features are subject to change, and some may require internet access. Additional fees and terms may apply.",
       footer: {
         privacy: "Privacy Policy",
         terms: "Terms of Use",
@@ -203,7 +203,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "Для WalletLens {version} на iPhone и iPad требуется iOS {minIOS}, iPadOS {minIPadOS} или новее. Приложение WalletLens доступно в App Store. Для его загрузки требуется Аккаунт Apple. Функции приложения могут меняться. Для некоторых функций может требоваться доступ к интернету. За их использование может взиматься дополнительная плата и требоваться соблюдение условий.",
+        "Для использования WalletLens на iPhone и iPad требуется iOS {minIOS}, iPadOS {minIPadOS} или новее. Приложение WalletLens доступно в App Store. Для его загрузки требуется Аккаунт Apple. Функции приложения могут меняться. Для некоторых функций может требоваться доступ к интернету. За их использование может взиматься дополнительная плата и действовать отдельные условия.",
       footer: {
         privacy: "Политика конфиденциальности",
         terms: "Условия использования",
@@ -290,7 +290,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "Для WalletLens {version} на iPhone та iPad потрібна iOS {minIOS}, iPadOS {minIPadOS} або новіша версія. Програма WalletLens доступна в App Store. Для її завантаження потрібен Обліковий запис Apple. Функції програми можуть змінюватися. Для деяких функцій може знадобитися доступ до інтернету. За їх використання може стягуватися додаткова плата та вимагатися дотримання умов.",
+        "Для використання WalletLens на iPhone та iPad потрібна iOS {minIOS}, iPadOS {minIPadOS} або новіша версія. Програма WalletLens доступна в App Store. Для її завантаження потрібен Обліковий запис Apple. Функції програми можуть змінюватися. Для деяких функцій може знадобитися доступ до інтернету. За їх використання може стягуватися додаткова плата та вимагатися дотримання умов.",
       footer: {
         privacy: "Політика конфіденційності",
         terms: "Умови використання",
@@ -377,7 +377,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "WalletLens {version} für iPhone und iPad erfordert iOS {minIOS}, iPadOS {minIPadOS} oder neuer. WalletLens ist im App Store verfügbar und erfordert zum Laden einen Apple Account. Änderungen der Funktionen vorbehalten; für einige Funktionen ist möglicherweise eine Internetverbindung erforderlich. Möglicherweise fallen zusätzliche Gebühren an und es gelten zusätzliche Bedingungen.",
+        "WalletLens für iPhone und iPad erfordert iOS {minIOS}, iPadOS {minIPadOS} oder neuer. WalletLens ist im App Store verfügbar und erfordert zum Laden einen Apple Account. Änderungen der Funktionen vorbehalten; für einige Funktionen ist möglicherweise eine Internetverbindung erforderlich. Möglicherweise fallen zusätzliche Gebühren an und es gelten zusätzliche Bedingungen.",
       footer: {
         privacy: "Datenschutz",
         terms: "Nutzungsbedingungen",
@@ -464,7 +464,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "WalletLens {version} para iPhone y iPad requiere iOS {minIOS}, iPadOS {minIPadOS} o posterior. WalletLens está disponible en el App Store y requiere una cuenta de Apple para su descarga. Las funciones están sujetas a cambios y algunas pueden requerir conexión a internet. Pueden aplicarse tarifas y condiciones adicionales.",
+        "WalletLens para iPhone y iPad requiere iOS {minIOS}, iPadOS {minIPadOS} o posterior. WalletLens está disponible en el App Store y requiere una cuenta de Apple para su descarga. Las funciones están sujetas a cambios y algunas pueden requerir conexión a internet. Pueden aplicarse tarifas y condiciones adicionales.",
       footer: {
         privacy: "Política de privacidad",
         terms: "Términos de uso",
@@ -551,7 +551,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "WalletLens {version} pour iPhone et iPad nécessite iOS {minIOS}, iPadOS {minIPadOS} ou version ultérieure. WalletLens est disponible dans l’App Store et nécessite un compte Apple pour le téléchargement. Les fonctionnalités peuvent être modifiées et certaines peuvent nécessiter un accès à Internet. Des frais et conditions supplémentaires peuvent s’appliquer.",
+        "WalletLens pour iPhone et iPad nécessite iOS {minIOS}, iPadOS {minIPadOS} ou version ultérieure. WalletLens est disponible dans l’App Store et nécessite un compte Apple pour le téléchargement. Les fonctionnalités peuvent être modifiées et certaines peuvent nécessiter un accès à Internet. Des frais et conditions supplémentaires peuvent s’appliquer.",
       footer: {
         privacy: "Politique de confidentialité",
         terms: "Conditions d’utilisation",
@@ -638,7 +638,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "WalletLens {version} per iPhone e iPad richiede iOS {minIOS}, iPadOS {minIPadOS} o versioni successive. WalletLens è disponibile su App Store e richiede un Apple Account per il download. Le funzionalità sono soggette a modifiche e alcune potrebbero richiedere una connessione a internet. Potrebbero essere applicati costi e termini aggiuntivi.",
+        "WalletLens per iPhone e iPad richiede iOS {minIOS}, iPadOS {minIPadOS} o versioni successive. WalletLens è disponibile su App Store e richiede un Apple Account per il download. Le funzionalità sono soggette a modifiche e alcune potrebbero richiedere una connessione a internet. Potrebbero essere applicati costi e termini aggiuntivi.",
       footer: {
         privacy: "Informativa sulla privacy",
         terms: "Termini di utilizzo",
@@ -725,7 +725,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "iPhoneおよびiPad用のWalletLens {version}には、iOS {minIOS}またはiPadOS {minIPadOS}以降が必要です。WalletLensはApp Storeから入手でき、ダウンロードにはApple Accountが必要です。機能は変更される場合があり、一部はインターネットアクセスが必要になることがあります。追加の料金や利用条件が適用される場合があります。",
+        "iPhoneおよびiPad用のWalletLensには、iOS {minIOS}またはiPadOS {minIPadOS}以降が必要です。WalletLensはApp Storeから入手でき、ダウンロードにはApple Accountが必要です。機能は変更される場合があり、一部はインターネットアクセスが必要になることがあります。追加の料金や利用条件が適用される場合があります。",
       footer: {
         privacy: "プライバシーポリシー",
         terms: "利用規約",
@@ -812,7 +812,7 @@ window.WALLETLENS_CONTENT = {
         ]
       },
       requirements:
-        "WalletLens {version} dla iPhone’a i iPada wymaga systemu iOS {minIOS}, iPadOS {minIPadOS} lub nowszego. Aplikacja WalletLens jest dostępna w App Store i do jej pobrania wymagane jest konto Apple. Funkcje mogą ulec zmianie, a niektóre z nich mogą wymagać dostępu do internetu. Mogą obowiązywać dodatkowe opłaty i warunki.",
+        "WalletLens dla iPhone’a i iPada wymaga systemu iOS {minIOS}, iPadOS {minIPadOS} lub nowszego. Aplikacja WalletLens jest dostępna w App Store i do jej pobrania wymagane jest konto Apple. Funkcje mogą ulec zmianie, a niektóre z nich mogą wymagać dostępu do internetu. Mogą obowiązywać dodatkowe opłaty i warunki.",
       footer: {
         privacy: "Polityka prywatności",
         terms: "Warunki korzystania",

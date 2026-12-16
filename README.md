@@ -18,7 +18,7 @@ Supports all 9 WalletLens languages via `?lang=` (with browser fallback and Engl
 ## Adding Future Releases (e.g. 2.1)
 
 1. Open `data/content.js`.
-2. Update `meta.latestVersion` (and `minIOS` / `minIPadOS` if minimum OS requirements change) — this updates the system requirements block across all 9 locales automatically.
+2. Update `meta.latestVersion` to update localized meta descriptions across all 9 locales, and update `meta.minIOS` / `meta.minIPadOS` if minimum OS requirements change — this updates the system requirements block across all 9 locales automatically.
 3. Prepend a new release object to each locale’s `releases` array:
    - `version`: `"2.1"` (or optional custom `heading`)
    - `date` and optional `isoDate`
